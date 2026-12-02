@@ -1,6 +1,6 @@
 {
-  "generadoEn": "2026-12-01T04:46:48.855Z",
-  "hoy": "2026-11-30",
+  "generadoEn": "2026-12-02T07:00:36.657Z",
+  "hoy": "2026-12-02",
   "sedes": [
     {
       "id": "003",
@@ -19,10 +19,9 @@
     }
   ],
   "fechas": [
-    "2026-11-30",
-    "2026-12-01",
     "2026-12-02",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-08"
   ],
   "peliculas": {
     "HO00010267": {
@@ -50,32 +49,7 @@
       "urlImdb": "https://www.imdb.com/title/tt5954462/",
       "imdbId": "tt5954462",
       "tmdbId": 411003,
-      "votos": 1892
-    },
-    "HO00010283": {
-      "titulo": "Adriana del Río, actriz",
-      "tituloOriginal": "Adriana del Río",
-      "director": "Alberto Bojórquez",
-      "pais": "México",
-      "ano": 1979,
-      "duracion": 95,
-      "filmId": "HO00010283",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010283?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010283&cinemas=003",
-      "sinopsis": "Si tu duda está relacionada con la compra de boletos en línea o a través de la App escribe a para obtener atención personalizada. De lunes a lunes a viernes de 11 a 21h y fines de semana de 9 a 21h.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": null,
-      "trailers": [],
-      "trailerFuente": null,
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 5.4,
-      "publicoFuente": "IMDb",
-      "resenas": [],
-      "urlImdb": "https://www.imdb.com/title/tt0250193/",
-      "imdbId": "tt0250193",
-      "tmdbId": 677487,
-      "votos": 20
+      "votos": 1893
     },
     "HO00009552": {
       "titulo": "Ceniza en la boca",
@@ -102,7 +76,7 @@
       "urlImdb": "https://www.imdb.com/title/tt35717186/",
       "imdbId": "tt35717186",
       "tmdbId": 1623608,
-      "votos": 191
+      "votos": 192
     },
     "HO00009528": {
       "titulo": "Con Hassan en Gaza",
@@ -272,7 +246,7 @@
       "urlImdb": "https://www.imdb.com/title/tt31450459/",
       "imdbId": "tt31450459",
       "tmdbId": 1248832,
-      "votos": 49143
+      "votos": 49214
     },
     "HO00010078": {
       "titulo": "El evangelio de la revolución",
@@ -300,7 +274,7 @@
       "urlImdb": "https://www.imdb.com/title/tt36047799/",
       "imdbId": "tt36047799",
       "tmdbId": 1303398,
-      "votos": 26
+      "votos": 27
     },
     "HO00009609": {
       "titulo": "El sol sale para todos",
@@ -329,6 +303,31 @@
       "imdbId": "tt32907482",
       "tmdbId": 1329673,
       "votos": 581
+    },
+    "HO00009792": {
+      "titulo": "Hojas secas",
+      "tituloOriginal": "Khmeli potoli",
+      "director": "Alexandre Koberidze",
+      "pais": "Georgia-Alemania",
+      "ano": 2025,
+      "duracion": 186,
+      "filmId": "HO00009792",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00009792?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009792&cinemas=003",
+      "sinopsis": "Lisa, una joven fotógrafa, desaparece sin dejar rastro. La última información de ella es que estuvo fotografiando estadios de futbol en siete aldeas de Georgia. Su padre decide ir a buscarla por estos lugares, acompañado por Levani, el mejor amigo invisible de Lisa. Conforme avanzan por los pueblos las historias de los habitantes cambian y la esperanza de encontrarla disminuye, conformando una reflexión sobre el tiempo, la memoria y el paisaje. Hojas secas, road movie experimental del cineasta Alexandre Koberidze, destaca por oponerse al formato digital tradicional, al usar intencionalmente cámaras de baja resolución para cuestionar la obsesión contemporánea por la alta definición en el cine.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "EZZM01I80k4",
+      "trailers": [],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": null,
+      "publicoFuente": null,
+      "resenas": [],
+      "urlImdb": null,
+      "imdbId": null,
+      "tmdbId": null,
+      "votos": null
     },
     "HO00009930": {
       "titulo": "La pequeña hermana",
@@ -443,7 +442,7 @@
       "urlImdb": "https://www.imdb.com/title/tt0978762/",
       "imdbId": "tt0978762",
       "tmdbId": 24238,
-      "votos": 204511
+      "votos": 204526
     },
     "HO00010270": {
       "titulo": "Mi amigo el sol",
@@ -517,7 +516,7 @@
       "urlImdb": "https://www.imdb.com/title/tt0096283/",
       "imdbId": "tt0096283",
       "tmdbId": 8392,
-      "votos": 444248
+      "votos": 444302
     },
     "HO00010363": {
       "titulo": "Mi vecino Totoro SUB",
@@ -566,7 +565,7 @@
       "urlImdb": "https://www.imdb.com/title/tt0096283/",
       "imdbId": "tt0096283",
       "tmdbId": 8392,
-      "votos": 444248
+      "votos": 444302
     },
     "HO00010151": {
       "titulo": "Minotauro",
@@ -614,7 +613,7 @@
       "trailerFuente": "TMDB",
       "critica": null,
       "criticaFuente": null,
-      "publico": 8.4,
+      "publico": 8.3,
       "publicoFuente": "IMDb",
       "resenas": [
         {
@@ -636,7 +635,7 @@
       "urlImdb": "https://www.imdb.com/title/tt44766123/",
       "imdbId": "tt44766123",
       "tmdbId": 1755291,
-      "votos": 8227
+      "votos": 8278
     },
     "HO00009789": {
       "titulo": "Punto de fuga",
@@ -717,7 +716,61 @@
       "urlImdb": "https://www.imdb.com/title/tt36472181/",
       "imdbId": "tt36472181",
       "tmdbId": 1401106,
-      "votos": 1014
+      "votos": 1018
+    },
+    "HO00010096": {
+      "titulo": "Shaun el cordero: El monstruo de Mossy Bottom",
+      "tituloOriginal": "Shaun the Sheep: The Beast of Mossy Bottom",
+      "director": "Steve Cox",
+      "pais": "Matthew Walker., Reino Unido",
+      "ano": 2026,
+      "duracion": 80,
+      "filmId": "HO00010096",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010096?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010096&cinemas=003",
+      "sinopsis": "En Halloween, la granja Mossy Bottom sufre un inconveniente cuando el torpe Granjero destruye el huerto de calabazas del rebaño. Shaun se convierte en un científico e intenta arreglar el desastre, pero todo se sale de control: Granjero desparece y una bestia comienza a deambular por los bosques. Shaun y el rebaño harán todo lo posible para resolver el misterio. Destacando por su técnica artesanal de stop-motion, este filme juega con los tropos clásicos del horror, adaptándolos a la comedia clásica de Aardman.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "wTqW25KbwR4",
+      "trailers": [
+        "wTqW25KbwR4",
+        "bT92-lLovfs",
+        "VHQPopTW7fE",
+        "qEXKvFg3ScE",
+        "tOJC0eaRHhU",
+        "QjhNZT_1EvY",
+        "g2RLgdx0myQ",
+        "daZMq0AyOMc",
+        "T3K2uKvi_0s",
+        "b2RwIefN0Y0",
+        "UZ46Smi6mOw",
+        "Cok148lEKPM"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 7.1,
+      "publicoFuente": "IMDb",
+      "resenas": [
+        {
+          "texto": "When the sozzled farmer turns the pumpkin patch into something resembling the Somme, and with Halloween barely days away, \"Shaun\" comes up with a cunning wheeze.",
+          "autor": "CinemaSerf",
+          "url": "https://www.themoviedb.org/review/6aa7b9e8c71f77438c15aa41"
+        },
+        {
+          "texto": "filmreviewhaiku Painstaking, each frame Built by hand, still so funny Fun from start to end",
+          "autor": "ianrathbone",
+          "url": "https://www.themoviedb.org/review/6ad79828e9172d96ca7a5682"
+        },
+        {
+          "texto": "Superior Children's Entertainment But Average Aardman Not sure what has gone wrong with the release schedule for this film.",
+          "autor": "AndrewBrudenell",
+          "url": "https://www.themoviedb.org/review/6b0ee9e4c824f16f26a45231"
+        }
+      ],
+      "urlImdb": "https://www.imdb.com/title/tt36841161/",
+      "imdbId": "tt36841161",
+      "tmdbId": 1477104,
+      "votos": 4405
     },
     "HO00010058": {
       "titulo": "Tierra de mi padre",
@@ -733,18 +786,41 @@
       "sinopsisFuente": "Cineteca Nacional",
       "trailer": "-I2-X9v-ogs",
       "trailers": [
-        "-I2-X9v-ogs"
+        "-I2-X9v-ogs",
+        "yhTGupmbN7c",
+        "UEAJlZD9hvo",
+        "5TXWWv27_o0",
+        "SyjK-N29ZjM",
+        "-Zpb9TDcXp4",
+        "52zHLYf25M0",
+        "4pGI64qP0Bw"
       ],
       "trailerFuente": "Cineteca Nacional",
       "critica": null,
       "criticaFuente": null,
-      "publico": null,
-      "publicoFuente": null,
-      "resenas": [],
-      "urlImdb": null,
-      "imdbId": null,
-      "tmdbId": 1802918,
-      "votos": 0
+      "publico": 7.4,
+      "publicoFuente": "IMDb",
+      "resenas": [
+        {
+          "texto": "Check out my full review @ https://www.manuelsbento.com/fatherland-2026-gorgeous-black-and-white-cant-bring-a-cold-story-to-life/ Rating: C FATHERLAND was my first Paweł Pawlikowski film,…",
+          "autor": "Manuel São Bento",
+          "url": "https://www.themoviedb.org/review/6ada43c1da4b368e168a7d4b"
+        },
+        {
+          "texto": "Imagine the disillusionment of being honored for your accomplishments only to find out that those accolades are intrinsically insincere, an attempt to tap into your recognition as a means…",
+          "autor": "Brent Marchant",
+          "url": "https://www.themoviedb.org/review/6ae33c2dd2e0bf8d1c03777f"
+        },
+        {
+          "texto": "Only recently returned to Germany after successful decades in the USA, and with the Cold War at it's most frigid, celebrated writer Thomas Mann (Hanns Zischler) is doing the pat-on-the-back…",
+          "autor": "CinemaSerf",
+          "url": "https://www.themoviedb.org/review/6b007bfeaa1e7ba725141078"
+        }
+      ],
+      "urlImdb": "https://www.imdb.com/title/tt37304295/",
+      "imdbId": "tt37304295",
+      "tmdbId": 1437696,
+      "votos": 5614
     },
     "HO00010348": {
       "titulo": "Wildwood: El Bosque Salvaje SUB",
@@ -825,7 +901,7 @@
       "urlImdb": "https://www.imdb.com/title/tt2056785/",
       "imdbId": "tt2056785",
       "tmdbId": 791523,
-      "votos": 35383
+      "votos": 35645
     },
     "HO00009184": {
       "titulo": "Boca vieja",
@@ -877,67 +953,7 @@
       "urlImdb": "https://www.imdb.com/title/tt35826854/",
       "imdbId": "tt35826854",
       "tmdbId": 1487046,
-      "votos": 57
-    },
-    "HO00010257": {
-      "titulo": "La gallina",
-      "tituloOriginal": "Kota",
-      "director": "György Pálfi",
-      "pais": "Hungría-Alemania-Grecia",
-      "ano": 2025,
-      "duracion": 96,
-      "filmId": "HO00010257",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010257?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010257&cinemas=001",
-      "sinopsis": "Este ingenioso filme es contado desde la perspectiva de una gallina que huye de una granja industrial para salvar a sus huevos. Su camino se dificulta por distintos o bstáculos en el trayecto, tanto de la naturaleza como del hombre, viéndose obligada a refugiarse en el patio de un restaurante en decadencia. Mientras protege a sus futuros polluelos y su propia existencia de la hostilidad del entorno, involuntariamente se convierte en testigo de la profunda degradación que atraviesa la familia del lugar, marcada por la codicia, el crimen organizado, conflictos sentimentales y una red de tráfico que se aprovecha de la crisis migratoria. El director György Pálfi confecciona una historia humana y contemplativa, donde su inocente y emplumada protagonista descubre las complejidades de la sociedad.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "TuwgRhID2lo",
-      "trailers": [
-        "TuwgRhID2lo"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": null,
-      "publicoFuente": null,
-      "resenas": [],
-      "urlImdb": null,
-      "imdbId": null,
-      "tmdbId": 1701791,
-      "votos": 0
-    },
-    "HO00010260": {
-      "titulo": "Las corrientes",
-      "tituloOriginal": "The Currents",
-      "director": "Milagros Mumenthaler",
-      "pais": "Suiza - Argentina",
-      "ano": 2025,
-      "duracion": 104,
-      "filmId": "HO00010260",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010260?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010260&cinemas=001",
-      "sinopsis": "En la cima de su carrera, Lina, una estilista argentina de 34 años, se ve impulsada por una repentina necesidad tras una ceremonia de premios en Suiza. De regreso en Buenos Aires, guarda silencio, pero algo en su interior ha cambiado: de forma silenciosa e invisible, desvela sutilmente un pasado que creía haber dejado atrás.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "aWfdDfF76Ao",
-      "trailers": [
-        "aWfdDfF76Ao"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": null,
-      "publicoFuente": null,
-      "resenas": [
-        {
-          "texto": "I made this movie and it was pretty fun and I think I did a pretty good job.",
-          "autor": "baileyspore",
-          "url": "https://www.themoviedb.org/review/68fa9aac34b8485fe58534e3"
-        }
-      ],
-      "urlImdb": "https://www.imdb.com/title/tt38608370/",
-      "imdbId": "tt38608370",
-      "tmdbId": 1567691,
-      "votos": 0
+      "votos": 58
     },
     "HO00010268": {
       "titulo": "Los Doors",
@@ -984,7 +1000,73 @@
       "urlImdb": "https://www.imdb.com/title/tt0101761/",
       "imdbId": "tt0101761",
       "tmdbId": 10537,
-      "votos": 108686
+      "votos": 108693
+    },
+    "HO00010259": {
+      "titulo": "Tres amigas",
+      "tituloOriginal": "Trois amies",
+      "director": "Emmanuel Mouret",
+      "pais": "Francia",
+      "ano": 2024,
+      "duracion": 118,
+      "filmId": "HO00010259",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010259?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010259&cinemas=001",
+      "sinopsis": "Emmanuel Mouret profundiza en las complejidades de las relaciones y los lazos de pareja a través de tres amigas atrapadas en distintas crisis sentimentales. Por un lado, Joan lidia con una profunda culpa tras admitir que ya no está enamorada de su esposo, Víctor. En paralelo, su mejor amiga Alice comparte esa misma insati sfacción conyugal con Éric, ignorando por completo que éste le es infiel con Rebecca, la tercera integrante del grupo. Aunque Rebecca asegura no buscar formalidades, en el fondo teme que su postura la aleje del amor verdadero, dividida entre la traición a su mejor amiga y su terquedad para terminar con Éric. Esta comedia dramática entrelaza las vidas de estas mujeres, alejándose del juicio moral para crear una crítica madura sobre los dolorosos claroscuros del matrimonio.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "zyt85fqT3eg",
+      "trailers": [
+        "zyt85fqT3eg",
+        "YAPtRxnvU9A",
+        "WZPV4z-n1jo",
+        "CM8rQlA5Ews"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 6.6,
+      "publicoFuente": "IMDb",
+      "resenas": [],
+      "urlImdb": "https://www.imdb.com/title/tt30325268/",
+      "imdbId": "tt30325268",
+      "tmdbId": 1137245,
+      "votos": 1783
+    },
+    "HO00010258": {
+      "titulo": "Último turno",
+      "tituloOriginal": "Heldin",
+      "director": "Petra Volpe",
+      "pais": "Suiza-Alemania",
+      "ano": 2025,
+      "duracion": 92,
+      "filmId": "HO00010258",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010258?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010258&cinemas=001",
+      "sinopsis": "Ambientada durante un intenso turno nocturno en la planta de cirugía de un hospital suizo, la más reciente película de Petra Volpe sigue a Floria, una enfermera sumamente dedicada, metódica y con una vocación inquebrantable. Su jornada arranca con la falta de personal, por lo que Floria debe arreglárselas para atender las constantes demandas de sus numerosos pacientes, tanto médicas como emocionales. La presión del sistema sanitario transforma su rutina en una estresante carrera contrarreloj, donde cada decisión que toma (o deja de tomar) podría tener consecuencias fatales. Apoyada en una sobria y precisa actuación de Leonie Benesch, Último turno es una montaña rusa de emociones que funciona como una crítica a la precarización hospitalaria, así como un homenaje a los trabajadores de la salud.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "xnlB7Jr6Xkg",
+      "trailers": [
+        "xnlB7Jr6Xkg",
+        "rWdQQPrWhdE",
+        "UlxEVrEhVes",
+        "x-bFONM8vak"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 7.7,
+      "publicoFuente": "IMDb",
+      "resenas": [
+        {
+          "texto": "If you saw \"Boiling Point\" (2021) then you will have an idea what to expect on this nightshift spent in an hospital ward with \"Floria\" (Leonie Benesch).",
+          "autor": "CinemaSerf",
+          "url": "https://www.themoviedb.org/review/6a17dbd04348a2a9d51dc47a"
+        }
+      ],
+      "urlImdb": "https://www.imdb.com/title/tt32204858/",
+      "imdbId": "tt32204858",
+      "tmdbId": 1356670,
+      "votos": 12320
     },
     "HO00010123": {
       "titulo": "Wildwood: El Bosque Salvaje DOB",
@@ -1065,7 +1147,7 @@
       "urlImdb": "https://www.imdb.com/title/tt2056785/",
       "imdbId": "tt2056785",
       "tmdbId": 791523,
-      "votos": 35383
+      "votos": 35645
     },
     "HO00010354": {
       "titulo": "Caballo salvaje nueve",
@@ -1143,37 +1225,7 @@
       "urlImdb": "https://www.imdb.com/title/tt15799564/",
       "imdbId": "tt15799564",
       "tmdbId": 891621,
-      "votos": 30409
-    },
-    "HO00010402": {
-      "titulo": "Cobarde",
-      "tituloOriginal": "Les braves/ Coward",
-      "director": "Lukas Dhont",
-      "pais": "Bélgica-Francia",
-      "ano": 2026,
-      "duracion": 125,
-      "filmId": "HO00010402",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010402?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010402&cinemas=002",
-      "sinopsis": "Dos jóvenes soldados belgas que, durante la Primera Guerra Mundial, encuentran en medio de los horrores del conflicto una conexión que les ofrece una forma de libertad. Ambos forman parte de una compañía de teatro que monta espectáculos para entretener a los batallones durante las pausas que permite la guerra. A través de la teatralidad, el humor y la sátira, el director expone las contradicciones de un entorno marcado por el machismo y la homofobia.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "PNsEmaGphfk",
-      "trailers": [
-        "PNsEmaGphfk",
-        "T1SAZTIZnrQ",
-        "wF_pSyIW8I0",
-        "zELcqKfRKOI"
-      ],
-      "trailerFuente": "TMDB",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 7.4,
-      "publicoFuente": "IMDb",
-      "resenas": [],
-      "urlImdb": "https://www.imdb.com/title/tt39328391/",
-      "imdbId": "tt39328391",
-      "tmdbId": 1437981,
-      "votos": 1943
+      "votos": 30978
     },
     "HO00010273": {
       "titulo": "Doce lunas",
@@ -1194,13 +1246,13 @@
       "trailerFuente": "Cineteca Nacional",
       "critica": null,
       "criticaFuente": null,
-      "publico": 6.1,
+      "publico": 6.2,
       "publicoFuente": "IMDb",
       "resenas": [],
       "urlImdb": "https://www.imdb.com/title/tt36590015/",
       "imdbId": "tt36590015",
       "tmdbId": 1464753,
-      "votos": 46
+      "votos": 47
     },
     "HO00010184": {
       "titulo": "Hasta un momento más tarde",
@@ -1221,13 +1273,13 @@
       "trailerFuente": "TMDB",
       "critica": null,
       "criticaFuente": null,
-      "publico": 7.5,
+      "publico": 7.6,
       "publicoFuente": "IMDb",
       "resenas": [],
       "urlImdb": "https://www.imdb.com/title/tt37952580/",
       "imdbId": "tt37952580",
       "tmdbId": 1602021,
-      "votos": 17
+      "votos": 18
     },
     "HO00009939": {
       "titulo": "Mary y Max DOB",
@@ -1261,147 +1313,7 @@
       "urlImdb": "https://www.imdb.com/title/tt0978762/",
       "imdbId": "tt0978762",
       "tmdbId": 24238,
-      "votos": 204511
-    },
-    "HO00009792": {
-      "titulo": "Hojas secas",
-      "tituloOriginal": "Khmeli potoli",
-      "director": "Alexandre Koberidze",
-      "pais": "Georgia-Alemania",
-      "ano": 2025,
-      "duracion": 186,
-      "filmId": "HO00009792",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00009792?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009792&cinemas=003",
-      "sinopsis": "Lisa, una joven fotógrafa, desaparece sin dejar rastro. La última información de ella es que estuvo fotografiando estadios de futbol en siete aldeas de Georgia. Su padre decide ir a buscarla por estos lugares, acompañado por Levani, el mejor amigo invisible de Lisa. Conforme avanzan por los pueblos las historias de los habitantes cambian y la esperanza de encontrarla disminuye, conformando una reflexión sobre el tiempo, la memoria y el paisaje. Hojas secas, road movie experimental del cineasta Alexandre Koberidze, destaca por oponerse al formato digital tradicional, al usar intencionalmente cámaras de baja resolución para cuestionar la obsesión contemporánea por la alta definición en el cine.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "EZZM01I80k4",
-      "trailers": [],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": null,
-      "publicoFuente": null,
-      "resenas": [],
-      "urlImdb": null,
-      "imdbId": null,
-      "tmdbId": null,
-      "votos": null
-    },
-    "HO00010096": {
-      "titulo": "Shaun el cordero: El monstruo de Mossy Bottom",
-      "tituloOriginal": "Shaun the Sheep: The Beast of Mossy Bottom",
-      "director": "Steve Cox",
-      "pais": "Matthew Walker., Reino Unido",
-      "ano": 2026,
-      "duracion": 80,
-      "filmId": "HO00010096",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010096?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010096&cinemas=003",
-      "sinopsis": "En Halloween, la granja Mossy Bottom sufre un inconveniente cuando el torpe Granjero destruye el huerto de calabazas del rebaño. Shaun se convierte en un científico e intenta arreglar el desastre, pero todo se sale de control: Granjero desparece y una bestia comienza a deambular por los bosques. Shaun y el rebaño harán todo lo posible para resolver el misterio. Destacando por su técnica artesanal de stop-motion, este filme juega con los tropos clásicos del horror, adaptándolos a la comedia clásica de Aardman.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "wTqW25KbwR4",
-      "trailers": [
-        "wTqW25KbwR4",
-        "bT92-lLovfs",
-        "VHQPopTW7fE",
-        "qEXKvFg3ScE",
-        "tOJC0eaRHhU",
-        "QjhNZT_1EvY",
-        "g2RLgdx0myQ",
-        "daZMq0AyOMc",
-        "T3K2uKvi_0s",
-        "b2RwIefN0Y0",
-        "UZ46Smi6mOw",
-        "Cok148lEKPM"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 7.1,
-      "publicoFuente": "IMDb",
-      "resenas": [
-        {
-          "texto": "When the sozzled farmer turns the pumpkin patch into something resembling the Somme, and with Halloween barely days away, \"Shaun\" comes up with a cunning wheeze.",
-          "autor": "CinemaSerf",
-          "url": "https://www.themoviedb.org/review/6aa7b9e8c71f77438c15aa41"
-        },
-        {
-          "texto": "filmreviewhaiku Painstaking, each frame Built by hand, still so funny Fun from start to end",
-          "autor": "ianrathbone",
-          "url": "https://www.themoviedb.org/review/6ad79828e9172d96ca7a5682"
-        }
-      ],
-      "urlImdb": "https://www.imdb.com/title/tt36841161/",
-      "imdbId": "tt36841161",
-      "tmdbId": 1477104,
-      "votos": 4383
-    },
-    "HO00010259": {
-      "titulo": "Tres amigas",
-      "tituloOriginal": "Trois amies",
-      "director": "Emmanuel Mouret",
-      "pais": "Francia",
-      "ano": 2024,
-      "duracion": 118,
-      "filmId": "HO00010259",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010259?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010259&cinemas=001",
-      "sinopsis": "Emmanuel Mouret profundiza en las complejidades de las relaciones y los lazos de pareja a través de tres amigas atrapadas en distintas crisis sentimentales. Por un lado, Joan lidia con una profunda culpa tras admitir que ya no está enamorada de su esposo, Víctor. En paralelo, su mejor amiga Alice comparte esa misma insati sfacción conyugal con Éric, ignorando por completo que éste le es infiel con Rebecca, la tercera integrante del grupo. Aunque Rebecca asegura no buscar formalidades, en el fondo teme que su postura la aleje del amor verdadero, dividida entre la traición a su mejor amiga y su terquedad para terminar con Éric. Esta comedia dramática entrelaza las vidas de estas mujeres, alejándose del juicio moral para crear una crítica madura sobre los dolorosos claroscuros del matrimonio.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "zyt85fqT3eg",
-      "trailers": [
-        "zyt85fqT3eg",
-        "YAPtRxnvU9A",
-        "WZPV4z-n1jo",
-        "CM8rQlA5Ews"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 6.6,
-      "publicoFuente": "IMDb",
-      "resenas": [],
-      "urlImdb": "https://www.imdb.com/title/tt30325268/",
-      "imdbId": "tt30325268",
-      "tmdbId": 1137245,
-      "votos": 1783
-    },
-    "HO00010258": {
-      "titulo": "Último turno",
-      "tituloOriginal": "Heldin",
-      "director": "Petra Volpe",
-      "pais": "Suiza-Alemania",
-      "ano": 2025,
-      "duracion": 92,
-      "filmId": "HO00010258",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010258?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010258&cinemas=001",
-      "sinopsis": "Ambientada durante un intenso turno nocturno en la planta de cirugía de un hospital suizo, la más reciente película de Petra Volpe sigue a Floria, una enfermera sumamente dedicada, metódica y con una vocación inquebrantable. Su jornada arranca con la falta de personal, por lo que Floria debe arreglárselas para atender las constantes demandas de sus numerosos pacientes, tanto médicas como emocionales. La presión del sistema sanitario transforma su rutina en una estresante carrera contrarreloj, donde cada decisión que toma (o deja de tomar) podría tener consecuencias fatales. Apoyada en una sobria y precisa actuación de Leonie Benesch, Último turno es una montaña rusa de emociones que funciona como una crítica a la precarización hospitalaria, así como un homenaje a los trabajadores de la salud.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "xnlB7Jr6Xkg",
-      "trailers": [
-        "xnlB7Jr6Xkg",
-        "rWdQQPrWhdE",
-        "UlxEVrEhVes",
-        "x-bFONM8vak"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 7.7,
-      "publicoFuente": "IMDb",
-      "resenas": [
-        {
-          "texto": "If you saw \"Boiling Point\" (2021) then you will have an idea what to expect on this nightshift spent in an hospital ward with \"Floria\" (Leonie Benesch).",
-          "autor": "CinemaSerf",
-          "url": "https://www.themoviedb.org/review/6a17dbd04348a2a9d51dc47a"
-        }
-      ],
-      "urlImdb": "https://www.imdb.com/title/tt32204858/",
-      "imdbId": "tt32204858",
-      "tmdbId": 1356670,
-      "votos": 12303
+      "votos": 204526
     },
     "HO00005557": {
       "titulo": "Una película de policías",
@@ -1458,500 +1370,34 @@
       "imdbId": "tt20255504",
       "tmdbId": 1230140,
       "votos": 91
+    },
+    "HO00010284": {
+      "titulo": "Charla Sed de sangre",
+      "tituloOriginal": "SED DE SANGRE / Martin",
+      "director": "George A. Romero",
+      "pais": "Estados Unidos",
+      "ano": 1977,
+      "duracion": 95,
+      "filmId": "HO00010284",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010284?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010284&cinemas=003",
+      "sinopsis": "Si tu duda está relacionada con la compra de boletos en línea o a través de la App escribe a para obtener atención personalizada. De lunes a lunes a viernes de 11 a 21h y fines de semana de 9 a 21h.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": null,
+      "trailers": [],
+      "trailerFuente": null,
+      "critica": null,
+      "criticaFuente": null,
+      "publico": null,
+      "publicoFuente": null,
+      "resenas": [],
+      "urlImdb": null,
+      "imdbId": null,
+      "tmdbId": 1223297,
+      "votos": 0
     }
   },
   "funciones": [
-    {
-      "sede": "003",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010267",
-      "sala": "Sala 8",
-      "horarios": [
-        "19:00",
-        "21:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010283",
-      "sala": "Sala 4",
-      "horarios": [
-        "18:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00009552",
-      "sala": "Sala 10",
-      "horarios": [
-        "18:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00009528",
-      "sala": "Sala 9",
-      "horarios": [
-        "18:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00009477",
-      "sala": "Sala 6",
-      "horarios": [
-        "16:45",
-        "18:45"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010075",
-      "sala": "Sala 8",
-      "horarios": [
-        "16:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010078",
-      "sala": "Sala 7",
-      "horarios": [
-        "18:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00009609",
-      "sala": "Sala 10",
-      "horarios": [
-        "20:45"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00009930",
-      "sala": "Sala 6",
-      "horarios": [
-        "14:30",
-        "20:45"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010122",
-      "sala": "Sala 3",
-      "horarios": [
-        "15:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010271",
-      "sala": "Sala 3",
-      "horarios": [
-        "18:00",
-        "20:45"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010065",
-      "sala": "Sala 2",
-      "horarios": [
-        "15:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010270",
-      "sala": "Sala 7",
-      "horarios": [
-        "14:15"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010269",
-      "sala": "Sala 10",
-      "horarios": [
-        "14:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010363",
-      "sala": "Sala 10",
-      "horarios": [
-        "16:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010151",
-      "sala": "Sala 2",
-      "horarios": [
-        "17:00",
-        "20:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010241",
-      "sala": "Sala 1",
-      "horarios": [
-        "20:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00009789",
-      "sala": "Sala 7",
-      "horarios": [
-        "16:15",
-        "21:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00007898",
-      "sala": "Sala 4",
-      "horarios": [
-        "16:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010213",
-      "sala": "Sala 9",
-      "horarios": [
-        "15:30",
-        "20:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010058",
-      "sala": "Sala 4",
-      "horarios": [
-        "14:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010348",
-      "sala": "Sala 1",
-      "horarios": [
-        "14:30",
-        "17:15"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00009184",
-      "sala": "Sala 6",
-      "horarios": [
-        "13:45",
-        "15:30",
-        "17:20",
-        "19:20"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010124",
-      "sala": "Sala 5",
-      "horarios": [
-        "15:00",
-        "19:10"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010257",
-      "sala": "Sala 2",
-      "horarios": [
-        "13:15",
-        "17:30"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010122",
-      "sala": "Sala 5",
-      "horarios": [
-        "13:00",
-        "17:10"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010260",
-      "sala": "Sala 2",
-      "horarios": [
-        "15:20",
-        "19:40"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010268",
-      "sala": "Sala 1",
-      "horarios": [
-        "13:10",
-        "16:00",
-        "18:40"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010270",
-      "sala": "Sala 4",
-      "horarios": [
-        "14:40",
-        "16:30",
-        "18:20",
-        "20:00"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010363",
-      "sala": "Sala 7",
-      "horarios": [
-        "18:00"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010151",
-      "sala": "Sala 3",
-      "horarios": [
-        "13:30",
-        "16:15",
-        "19:00"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010123",
-      "sala": "Sala 8",
-      "horarios": [
-        "13:30"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010348",
-      "sala": "Sala 8",
-      "horarios": [
-        "16:10",
-        "18:50"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010354",
-      "sala": "Sala 3",
-      "horarios": [
-        "13:20",
-        "15:40",
-        "18:10",
-        "20:40"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010124",
-      "sala": "Sala 5",
-      "horarios": [
-        "14:30",
-        "16:40",
-        "18:50",
-        "21:00"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010402",
-      "sala": "Sala 12",
-      "horarios": [
-        "19:00"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010273",
-      "sala": "Sala 7",
-      "horarios": [
-        "14:50",
-        "17:10",
-        "19:10"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010184",
-      "sala": "Sala 4",
-      "horarios": [
-        "13:10",
-        "15:10",
-        "17:00",
-        "19:00"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010257",
-      "sala": "Sala 2",
-      "horarios": [
-        "16:30",
-        "21:00"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00009930",
-      "sala": "Sala 11",
-      "horarios": [
-        "14:40",
-        "16:50",
-        "19:30"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010122",
-      "sala": "Sala 9",
-      "horarios": [
-        "13:10",
-        "15:20",
-        "17:20",
-        "19:20"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010260",
-      "sala": "Sala 2",
-      "horarios": [
-        "14:00",
-        "18:30"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010268",
-      "sala": "Sala 1",
-      "horarios": [
-        "13:10",
-        "16:00",
-        "20:10"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00009939",
-      "sala": "Sala 8",
-      "horarios": [
-        "13:30"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010065",
-      "sala": "Sala 8",
-      "horarios": [
-        "15:30",
-        "17:30",
-        "19:40"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010270",
-      "sala": "Sala 6",
-      "horarios": [
-        "13:50",
-        "15:50",
-        "18:00",
-        "20:00"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010269",
-      "sala": "Sala 10",
-      "horarios": [
-        "14:20",
-        "16:20",
-        "18:20"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010363",
-      "sala": "Sala 10",
-      "horarios": [
-        "20:20"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-01",
-      "pelicula": "HO00010123",
-      "sala": "Sala 12",
-      "horarios": [
-        "15:00"
-      ]
-    },
     {
       "sede": "003",
       "fecha": "2026-12-02",
@@ -2985,457 +2431,11 @@
     },
     {
       "sede": "003",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010267",
-      "sala": "Sala 8",
-      "horarios": [
-        "19:00",
-        "21:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00009552",
-      "sala": "Sala 10",
-      "horarios": [
-        "16:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00009528",
-      "sala": "Sala 9",
+      "fecha": "2026-12-08",
+      "pelicula": "HO00010284",
+      "sala": "Sala 4",
       "horarios": [
         "18:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00009477",
-      "sala": "Sala 6",
-      "horarios": [
-        "16:45",
-        "18:45"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010075",
-      "sala": "Sala 8",
-      "horarios": [
-        "16:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010078",
-      "sala": "Sala 7",
-      "horarios": [
-        "18:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00009792",
-      "sala": "Sala 5",
-      "horarios": [
-        "15:45",
-        "19:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00009930",
-      "sala": "Sala 6",
-      "horarios": [
-        "14:30",
-        "20:45"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010271",
-      "sala": "Sala 3",
-      "horarios": [
-        "18:00",
-        "20:45"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010151",
-      "sala": "Sala 2",
-      "horarios": [
-        "17:00",
-        "20:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010241",
-      "sala": "Sala 1",
-      "horarios": [
-        "20:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00009789",
-      "sala": "Sala 7",
-      "horarios": [
-        "16:15",
-        "21:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00007898",
-      "sala": "Sala 4",
-      "horarios": [
-        "19:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010213",
-      "sala": "Sala 9",
-      "horarios": [
-        "15:30",
-        "20:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010096",
-      "sala": "Sala 4",
-      "horarios": [
-        "17:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010058",
-      "sala": "Sala 4",
-      "horarios": [
-        "15:00",
-        "21:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010348",
-      "sala": "Sala 1",
-      "horarios": [
-        "14:30",
-        "17:15"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00009184",
-      "sala": "Sala 6",
-      "horarios": [
-        "13:45",
-        "15:30",
-        "17:20",
-        "19:20"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010124",
-      "sala": "Sala 5",
-      "horarios": [
-        "15:00",
-        "19:10"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010257",
-      "sala": "Sala 2",
-      "horarios": [
-        "17:30"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010122",
-      "sala": "Sala 5",
-      "horarios": [
-        "17:10"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010260",
-      "sala": "Sala 2",
-      "horarios": [
-        "15:20",
-        "19:40"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010270",
-      "sala": "Sala 4",
-      "horarios": [
-        "14:40",
-        "16:30",
-        "18:20",
-        "20:00"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010363",
-      "sala": "Sala 7",
-      "horarios": [
-        "17:00",
-        "19:00"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010151",
-      "sala": "Sala 3",
-      "horarios": [
-        "16:15",
-        "19:00"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010348",
-      "sala": "Sala 8",
-      "horarios": [
-        "16:10",
-        "18:50"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010354",
-      "sala": "Sala 3",
-      "horarios": [
-        "15:40",
-        "18:10",
-        "20:40"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010124",
-      "sala": "Sala 5",
-      "horarios": [
-        "14:30",
-        "16:40",
-        "18:50",
-        "21:00"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010273",
-      "sala": "Sala 7",
-      "horarios": [
-        "14:50",
-        "17:10",
-        "19:10"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010184",
-      "sala": "Sala 4",
-      "horarios": [
-        "15:10",
-        "17:00",
-        "19:00"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010257",
-      "sala": "Sala 2",
-      "horarios": [
-        "16:30",
-        "21:00"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00009930",
-      "sala": "Sala 11",
-      "horarios": [
-        "14:40",
-        "16:50",
-        "19:30"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010260",
-      "sala": "Sala 2",
-      "horarios": [
-        "14:00",
-        "18:30"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010268",
-      "sala": "Sala 1",
-      "horarios": [
-        "16:00",
-        "20:10"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010065",
-      "sala": "Sala 8",
-      "horarios": [
-        "15:30",
-        "17:30",
-        "19:40"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010269",
-      "sala": "Sala 10",
-      "horarios": [
-        "14:20",
-        "16:20",
-        "18:20"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010363",
-      "sala": "Sala 10",
-      "horarios": [
-        "20:20"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010123",
-      "sala": "Sala 12",
-      "horarios": [
-        "17:40"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010348",
-      "sala": "Sala 12",
-      "horarios": [
-        "15:00",
-        "20:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010122",
-      "sala": "Sala 3",
-      "horarios": [
-        "15:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010065",
-      "sala": "Sala 2",
-      "horarios": [
-        "15:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010270",
-      "sala": "Sala 7",
-      "horarios": [
-        "14:15"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010269",
-      "sala": "Sala 10",
-      "horarios": [
-        "14:00"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010269",
-      "sala": "Sala 7",
-      "horarios": [
-        "15:10"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010122",
-      "sala": "Sala 9",
-      "horarios": [
-        "15:10"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-11-30",
-      "pelicula": "HO00010270",
-      "sala": "Sala 6",
-      "horarios": [
-        "13:50",
-        "15:50"
       ]
     }
   ]
