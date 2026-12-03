@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-03T11:42:01.455Z",
+  "generadoEn": "2026-12-03T16:40:22.117Z",
   "hoy": "2026-12-03",
   "sedes": [
     {
@@ -1150,31 +1150,6 @@
       "tmdbId": 791523,
       "votos": 36008
     },
-    "HO00010284": {
-      "titulo": "Charla Sed de sangre",
-      "tituloOriginal": "SED DE SANGRE / Martin",
-      "director": "George A. Romero",
-      "pais": "Estados Unidos",
-      "ano": 1977,
-      "duracion": 95,
-      "filmId": "HO00010284",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010284?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010284&cinemas=003",
-      "sinopsis": "Si tu duda está relacionada con la compra de boletos en línea o a través de la App escribe a para obtener atención personalizada. De lunes a lunes a viernes de 11 a 21h y fines de semana de 9 a 21h.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": null,
-      "trailers": [],
-      "trailerFuente": null,
-      "critica": null,
-      "criticaFuente": null,
-      "publico": null,
-      "publicoFuente": null,
-      "resenas": [],
-      "urlImdb": null,
-      "imdbId": null,
-      "tmdbId": 1223297,
-      "votos": 0
-    },
     "HO00010354": {
       "titulo": "Caballo salvaje nueve",
       "tituloOriginal": "Wild Horse Nine",
@@ -1251,7 +1226,7 @@
       "urlImdb": "https://www.imdb.com/title/tt15799564/",
       "imdbId": "tt15799564",
       "tmdbId": 891621,
-      "votos": 31395
+      "votos": 31810
     },
     "HO00010273": {
       "titulo": "Doce lunas",
@@ -1339,7 +1314,32 @@
       "urlImdb": "https://www.imdb.com/title/tt0978762/",
       "imdbId": "tt0978762",
       "tmdbId": 24238,
-      "votos": 204536
+      "votos": 204545
+    },
+    "HO00010284": {
+      "titulo": "Charla Sed de sangre",
+      "tituloOriginal": "SED DE SANGRE / Martin",
+      "director": "George A. Romero",
+      "pais": "Estados Unidos",
+      "ano": 1977,
+      "duracion": 95,
+      "filmId": "HO00010284",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010284?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010284&cinemas=003",
+      "sinopsis": "Si tu duda está relacionada con la compra de boletos en línea o a través de la App escribe a para obtener atención personalizada. De lunes a lunes a viernes de 11 a 21h y fines de semana de 9 a 21h.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": null,
+      "trailers": [],
+      "trailerFuente": null,
+      "critica": null,
+      "criticaFuente": null,
+      "publico": null,
+      "publicoFuente": null,
+      "resenas": [],
+      "urlImdb": null,
+      "imdbId": null,
+      "tmdbId": 1223297,
+      "votos": 0
     }
   },
   "funciones": [
@@ -1687,15 +1687,6 @@
       ]
     },
     {
-      "sede": "003",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010284",
-      "sala": "Sala 4",
-      "horarios": [
-        "18:00"
-      ]
-    },
-    {
       "sede": "002",
       "fecha": "2026-12-03",
       "pelicula": "HO00010354",
@@ -1865,6 +1856,15 @@
       "horarios": [
         "15:00",
         "20:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-08",
+      "pelicula": "HO00010284",
+      "sala": "Sala 4",
+      "horarios": [
+        "18:00"
       ]
     }
   ]
