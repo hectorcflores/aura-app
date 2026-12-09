@@ -1,6 +1,6 @@
 {
-  "generadoEn": "2026-12-09T00:50:04.001Z",
-  "hoy": "2026-12-08",
+  "generadoEn": "2026-12-09T22:20:33.631Z",
+  "hoy": "2026-12-09",
   "sedes": [
     {
       "id": "003",
@@ -19,11 +19,64 @@
     }
   ],
   "fechas": [
-    "2026-12-08",
     "2026-12-09",
     "2026-12-10"
   ],
   "peliculas": {
+    "HO00010267": {
+      "titulo": "¡Lumière! La aventura comienza",
+      "tituloOriginal": "¡Lumière! La aventura comienza!",
+      "director": "Thierry Frémaux",
+      "pais": "Francia",
+      "ano": 2016,
+      "duracion": 90,
+      "filmId": "HO00010267",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010267?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010267&cinemas=003",
+      "sinopsis": "En 1895, en Lyon, Francia, los hermanos Auguste y Louis Lumière inventaron el cinematógrafo y rodaron algunas de las primeras películas de la historia del cine. Ya sea mediante la puesta en escena, los travellings, los registros documentales, los primeros efectos especiales o los remakes, también inventaron el arte de hacer cine. Esta selección de 108 películas restauradas de entre 1895 y 1905 ofrece un viaje fascinante a los orígenes del “séptimo arte”, a través de la curaduría y guía del historiador cinematográfico Thierry Frémaux, director del Instituto Lumière del Festival de Cannes, y una de las voces más prestigiosas de los estudios sobre cine antiguo.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "PFCGJhB94Go",
+      "trailers": [
+        "PFCGJhB94Go"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 8.1,
+      "publicoFuente": "IMDb",
+      "resenas": [],
+      "urlImdb": "https://www.imdb.com/title/tt5954462/",
+      "imdbId": "tt5954462",
+      "tmdbId": 411003,
+      "votos": 1894
+    },
+    "HO00010393": {
+      "titulo": "¿A dónde vamos, coyote?",
+      "tituloOriginal": "¿A dónde vamos",
+      "director": "Jonah Malak",
+      "pais": "Canadá",
+      "ano": 2025,
+      "duracion": 84,
+      "filmId": "HO00010393",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010393?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010393&cinemas=003",
+      "sinopsis": "Desde hace doce años, Marisela y Ely, junto con su grupo de voluntarios Águilas del Desierto, organizan misiones de búsqueda y rescate en el desierto que separa Estados Unidos y México. Su objetivo: encontrar, recuperar y devolver a sus familias los cuerpos de los migrantes fallecidos durante la travesía a pie. Esa llamada interior que los impulsa tiene un alto costo personal, pero ¿cómo podrían detenerse? ¿A dónde vamos, Coyote? sigue su labor, su entrega y las vidas difíciles que han elegido llevar.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "uvpuBBd7s4c",
+      "trailers": [
+        "uvpuBBd7s4c"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": null,
+      "publicoFuente": null,
+      "resenas": [],
+      "urlImdb": null,
+      "imdbId": null,
+      "tmdbId": 792174,
+      "votos": 0
+    },
     "HO00009552": {
       "titulo": "Ceniza en la boca",
       "tituloOriginal": null,
@@ -50,7 +103,7 @@
       "urlImdb": "https://www.imdb.com/title/tt35717186/",
       "imdbId": "tt35717186",
       "tmdbId": 1623608,
-      "votos": 197
+      "votos": 198
     },
     "HO00009528": {
       "titulo": "Con Hassan en Gaza",
@@ -146,7 +199,7 @@
       "urlImdb": "https://www.imdb.com/title/tt0018773/",
       "imdbId": "tt0018773",
       "tmdbId": 28978,
-      "votos": 39181
+      "votos": 39183
     },
     "HO00010078": {
       "titulo": "El evangelio de la revolución",
@@ -224,13 +277,13 @@
       "trailerFuente": "Cineteca Nacional",
       "critica": null,
       "criticaFuente": null,
-      "publico": 7.4,
+      "publico": 7.3,
       "publicoFuente": "IMDb",
       "resenas": [],
       "urlImdb": "https://www.imdb.com/title/tt32799258/",
       "imdbId": "tt32799258",
       "tmdbId": 1493018,
-      "votos": 31
+      "votos": 32
     },
     "HO00009930": {
       "titulo": "La pequeña hermana",
@@ -257,6 +310,34 @@
       "tmdbId": null,
       "votos": null
     },
+    "HO00010122": {
+      "titulo": "La venganza del Charro Negro",
+      "tituloOriginal": null,
+      "director": "Marvick Núñez",
+      "pais": "México",
+      "ano": 2026,
+      "duracion": 79,
+      "filmId": "HO00010122",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010122?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010122&cinemas=003",
+      "sinopsis": "El temido Charro Negro regresa para vengarse de Leo San Juan, obligándolo a adentrarse en el inframundo para rescatar a su hermano Nando. Este malévolo plan toma fuerza cuando todas las criaturas que Leo y sus amigos derrotaron en sus anteriores aventuras, como la Llorona y el Chupacabras, vuelven para tomar revancha. Ante dicha amenaza, el carismático grupo de amigos deberá reencontrarse, ayudar a los hermanos, enfrentar a sus enemigos del pasado y, por fin, derrotar al maligno Charro Negro.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "c-FuV_zqL_M",
+      "trailers": [
+        "c-FuV_zqL_M",
+        "AOMZA1P3aBI"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 6.9,
+      "publicoFuente": "IMDb",
+      "resenas": [],
+      "urlImdb": "https://www.imdb.com/title/tt37959568/",
+      "imdbId": "tt37959568",
+      "tmdbId": 1406492,
+      "votos": 286
+    },
     "HO00010271": {
       "titulo": "Marcos. Otro mundo es posible",
       "tituloOriginal": "Marcos: Otro mundo es posible",
@@ -277,62 +358,13 @@
       "trailerFuente": "Cineteca Nacional",
       "critica": null,
       "criticaFuente": null,
-      "publico": 7,
+      "publico": 7.1,
       "publicoFuente": "IMDb",
       "resenas": [],
       "urlImdb": "https://www.imdb.com/title/tt50986427/",
       "imdbId": "tt50986427",
       "tmdbId": 1841173,
-      "votos": 98
-    },
-    "HO00010363": {
-      "titulo": "Mi vecino Totoro SUB",
-      "tituloOriginal": "となりのトトロ",
-      "director": "Hayao Miyazaki",
-      "pais": "Japón",
-      "ano": 1988,
-      "duracion": 86,
-      "filmId": "HO00010363",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010363?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010363&cinemas=003",
-      "sinopsis": "Satsuki y Mei son dos hermanitas que junto a su padre se mudan a una vieja casa de campo, mientras su madre se encuentra hospitalizada. Durante una exploración por el bosque, Mei descubre a los Totoros, unas increíbles criaturas que resultan ser espíritus guardianes del lugar. Su hermana, incrédula al inicio, termina por aventurarse junto a Mei en un viaje mágico con estos entrañables seres; ayudándolas a sobrellevar la ausencia temporal de su madre y a fortalecer su maravillosa hermandad.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "DNrRRj91Wf0",
-      "trailers": [
-        "DNrRRj91Wf0",
-        "BjeBG8Xrci8",
-        "_nv94fL_IA8",
-        "2XUolyeNBHY",
-        "xCtRJOWZCmM",
-        "I0103wkhQ-c",
-        "srW-wajSxog"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 8.1,
-      "publicoFuente": "IMDb",
-      "resenas": [
-        {
-          "texto": "\"Childhood\" in a movie. This is just perfection - a perfect way to while away time and reconnect with your youth.",
-          "autor": "sykobanana",
-          "url": "https://www.themoviedb.org/review/5ec0827ed2147c0022b1f551"
-        },
-        {
-          "texto": "(SPOILER ALERT) I was delighted to see this subtle/multi-layered tale unfold, which seemed to play well to both a childhood audience, keen on likable characters/compelling imagination, and…",
-          "autor": "20thCentury",
-          "url": "https://www.themoviedb.org/review/5f153a6e78570e00325c4b1b"
-        },
-        {
-          "texto": "Aggressively cute. <em'My Neighbor Totoro'</em holds an extremely hearty story, one told via impeccably beautiful animation.",
-          "autor": "r96sk",
-          "url": "https://www.themoviedb.org/review/65b5058358efd3017cca6daa"
-        }
-      ],
-      "urlImdb": "https://www.imdb.com/title/tt0096283/",
-      "imdbId": "tt0096283",
-      "tmdbId": 8392,
-      "votos": 444656
+      "votos": 103
     },
     "HO00010151": {
       "titulo": "Minotauro",
@@ -383,7 +415,7 @@
       "trailerFuente": "Cineteca Nacional",
       "critica": null,
       "criticaFuente": null,
-      "publico": 8.3,
+      "publico": 8.4,
       "publicoFuente": "IMDb",
       "resenas": [
         {
@@ -405,7 +437,34 @@
       "urlImdb": "https://www.imdb.com/title/tt44766123/",
       "imdbId": "tt44766123",
       "tmdbId": 1755291,
-      "votos": 8652
+      "votos": 9000
+    },
+    "HO00007898": {
+      "titulo": "Río de Sapos",
+      "tituloOriginal": "Río de sapos",
+      "director": "Julio César Napoli",
+      "pais": "México-Qatar",
+      "ano": 2024,
+      "duracion": 76,
+      "filmId": "HO00007898",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00007898?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00007898&cinemas=003",
+      "sinopsis": "Ensayo documental que sigue a la curandera Francisca Hernández, quien pertenece a una larga familia de parteras, hueseras y exorcistas, que dedican su vida a la sanación de extensas comunidades en Veracruz, particularmente, en una celebración ritual dedicada a la Muerte que ocurre cada año..",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "yE3D_jjzcLk",
+      "trailers": [
+        "yE3D_jjzcLk"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": null,
+      "publicoFuente": null,
+      "resenas": [],
+      "urlImdb": null,
+      "imdbId": null,
+      "tmdbId": 1294943,
+      "votos": 1
     },
     "HO00010213": {
       "titulo": "Salvación",
@@ -434,154 +493,57 @@
       "urlImdb": "https://www.imdb.com/title/tt36472181/",
       "imdbId": "tt36472181",
       "tmdbId": 1401106,
-      "votos": 1134
+      "votos": 1150
     },
-    "HO00010395": {
-      "titulo": "¡Behemoth! Una vida en piezas",
-      "tituloOriginal": "¡Behemoth!",
-      "director": "Tony Gilroy",
-      "pais": "Estados Unidos",
+    "HO00010058": {
+      "titulo": "Tierra de mi padre",
+      "tituloOriginal": "Fatherland",
+      "director": "Paweł Pawlikowski",
+      "pais": "Polonia, Alemania, Italia, Francia",
       "ano": 2026,
-      "duracion": 124,
-      "filmId": "HO00010395",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010395?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010395&cinemas=001",
-      "sinopsis": "Pedro Pascal interpreta al virtuoso Alex Serian, un violonchelista heredero de un imponente legado familiar de músicos. Tras romper su tormentosa relación amorosa y vivir veinte años de giras mundiales, decide abandonar la orquesta de Chicago para volver a Los Ángeles y cuidar de su madre. Su regreso se convierte en una reflexión entre su pasado y presente, donde el antiguo niño prodigio enfrentará el reto de elegir su propio destino y buscará revivir su pasión con la composición de bandas sonoras.",
+      "duracion": 82,
+      "filmId": "HO00010058",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010058?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010058&cinemas=003",
+      "sinopsis": "Situada en 1949, Fatherland narra la relación entre el escritor Thomas Mann y su hija Erika. Tras 16 años de exilio huyendo del régimen nazi, padre e hija inician un viaje que los llevará desde Fráncfort hasta Weimar. En este camino no sólo se enfrentarán a una patria en ruinas, sino también a las fracturas dentro de su propia familia. La más reciente película de Pawel Pawlikowski reflexiona sobre la culpa, el trauma de la posguerra y la falsa desnazificación en la Alemania dividida por la Guerra Fría.",
       "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "7d3pCKN3b-U",
+      "trailer": "-I2-X9v-ogs",
       "trailers": [
-        "7d3pCKN3b-U",
-        "p0dTx_S9PCs",
-        "6WsEIbus8AY",
-        "jhW9Si7glAQ",
-        "DNyEL8WoxsY",
-        "2dUGnlLoSeU",
-        "1Ta3QcYyhrk",
-        "FB0Vg_zjv1o",
-        "zPeDylHG7k4",
-        "2N5kgL4Ay8c",
-        "9QsvGXsHing",
-        "uMipyQSEOJs",
-        "hzZDdl9C5J8",
-        "De59Eh13zg8",
-        "h4U49V7daAA",
-        "AU-RKacXbZ0",
-        "NbhaXZT-cO0",
-        "I6tMFYT9s7E",
-        "xOiIgN2n2v8",
-        "nlHocRZln8c",
-        "TrMGdrCJ5Ck"
+        "-I2-X9v-ogs",
+        "yhTGupmbN7c",
+        "UEAJlZD9hvo",
+        "5TXWWv27_o0",
+        "SyjK-N29ZjM",
+        "-Zpb9TDcXp4",
+        "52zHLYf25M0",
+        "4pGI64qP0Bw"
       ],
       "trailerFuente": "Cineteca Nacional",
       "critica": null,
       "criticaFuente": null,
-      "publico": 7.2,
+      "publico": 7.3,
       "publicoFuente": "IMDb",
       "resenas": [
         {
-          "texto": "Finding the happiness we seek in life can be elusive and challenging. Just ask Alex Serian (Pedro Pascal).",
-          "autor": "Brent Marchant",
-          "url": "https://www.themoviedb.org/review/6ae644e1936f36dd81080506"
+          "texto": "Check out my full review @ https://www.manuelsbento.com/fatherland-2026-gorgeous-black-and-white-cant-bring-a-cold-story-to-life/ Rating: C FATHERLAND was my first Paweł Pawlikowski film,…",
+          "autor": "Manuel São Bento",
+          "url": "https://www.themoviedb.org/review/6ada43c1da4b368e168a7d4b"
         },
         {
-          "texto": "Check out my full review @ https://www.manuelsbento.com/behemoth-2026-a-restrained-pedro-pascal-and-a-nine-composer-score-make-tony-gilroys-drama-worth-seeing/ Rating: B BEHEMOTH!",
-          "autor": "Manuel São Bento",
-          "url": "https://www.themoviedb.org/review/6b0de7aaeb6a6420bbc1ceda"
-        }
-      ],
-      "urlImdb": "https://www.imdb.com/title/tt36415529/",
-      "imdbId": "tt36415529",
-      "tmdbId": 1452168,
-      "votos": 2869
-    },
-    "HO00009184": {
-      "titulo": "Boca vieja",
-      "tituloOriginal": "Boca Vieja",
-      "director": "Yovegami Ascona Mora",
-      "pais": "México",
-      "ano": 2025,
-      "duracion": 85,
-      "filmId": "HO00009184",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00009184?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009184&cinemas=001",
-      "sinopsis": "Boca Vieja es el lugar de mis raíces maternas, un pequeño pueblo de pescadores y campesinos del sur de México que disfrutan de la tierra y del mar. Sin embargo, durante la temporada de lluvias, el pueblo debe retirarse para dejar que la naturaleza ocupe su lugar. Este ciclo se repite mientras la comunidad resiste la amenaza latente del despojo de su territorio.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "4ngmWjQt3iA",
-      "trailers": [
-        "4ngmWjQt3iA"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": null,
-      "publicoFuente": null,
-      "resenas": [],
-      "urlImdb": "https://www.imdb.com/title/tt37950235/",
-      "imdbId": "tt37950235",
-      "tmdbId": 1357891,
-      "votos": 0
-    },
-    "HO00010264": {
-      "titulo": "El deshielo",
-      "tituloOriginal": null,
-      "director": "Manuela Martelli",
-      "pais": "Chile-España-México-Estados Unidos",
-      "ano": 2026,
-      "duracion": 108,
-      "filmId": "HO00010264",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010264?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010264&cinemas=001",
-      "sinopsis": "principios del invierno de 1992, Inés, una niña de 9 años, se queda al cuidado de sus abuelos en un remoto hotel de montaña al sur de Chile. Allí entabla amistad con Hanna, una rebelde esquiadora alemana. Sin embargo, su relación se ve interrumpida por la repentina desaparición de la deportista, la cual sacará a la luz un peligroso lodo social: secretos enterrados, silencios cómplices y abusos de poder que obligarán a la pequeña Inés a guardar silencio. Utilizando como telón de fondo el envío de un iceberg a la Exposición Universal de Sevilla, la cineasta Manuela Martelli revisa la memoria de una generación marcada por los traumas interiorizados de la dictadura, la transición democrática y los silencios heredados en una película que conecta la historia de Chile con las preguntas del presente.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "PxaVZLCajoY",
-      "trailers": [
-        "PxaVZLCajoY",
-        "o0t7FOjxmtY"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 6.5,
-      "publicoFuente": "IMDb",
-      "resenas": [],
-      "urlImdb": "https://www.imdb.com/title/tt39571626/",
-      "imdbId": "tt39571626",
-      "tmdbId": 1210268,
-      "votos": 562
-    },
-    "HO00008732": {
-      "titulo": "Hombres íntegros",
-      "tituloOriginal": "Hombres Íntegros",
-      "director": "Alejandro Andrade",
-      "pais": "México",
-      "ano": 2024,
-      "duracion": 89,
-      "filmId": "HO00008732",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00008732?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00008732&cinemas=001",
-      "sinopsis": "Alf, un adolescente privilegiado, regresa a la escuela católica después de un año sabático. Al volver, comienza a sentir atracción por Oliver, un alumno nuevo. Para eliminar rumores sobre su orientación sexual, Alf vuelve a convivir con sus antiguos amigos, unos jóvenes prepotentes que terminan convirtiéndose en criminales. Mezclando thriller y drama, Hombres íntegros es una obra necesaria que comparte una reflexión en torno al machismo, la impunidad y cómo se ha normalizado en la sociedad.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "AkMRc5RtoNA",
-      "trailers": [
-        "AkMRc5RtoNA",
-        "PA15ctlUadk"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 6.1,
-      "publicoFuente": "IMDb",
-      "resenas": [
+          "texto": "Imagine the disillusionment of being honored for your accomplishments only to find out that those accolades are intrinsically insincere, an attempt to tap into your recognition as a means…",
+          "autor": "Brent Marchant",
+          "url": "https://www.themoviedb.org/review/6ae33c2dd2e0bf8d1c03777f"
+        },
         {
-          "texto": "Teenage “Alf” (Andres Revo) has returned to his wealthy parent’s home in Mexico after a gap year in the USA, but he is unsettled.",
+          "texto": "Only recently returned to Germany after successful decades in the USA, and with the Cold War at it's most frigid, celebrated writer Thomas Mann (Hanns Zischler) is doing the pat-on-the-back…",
           "autor": "CinemaSerf",
-          "url": "https://www.themoviedb.org/review/69ab061ed68737c16a8c8816"
+          "url": "https://www.themoviedb.org/review/6b007bfeaa1e7ba725141078"
         }
       ],
-      "urlImdb": "https://www.imdb.com/title/tt32276913/",
-      "imdbId": "tt32276913",
-      "tmdbId": 1233094,
-      "votos": 242
+      "urlImdb": "https://www.imdb.com/title/tt37304295/",
+      "imdbId": "tt37304295",
+      "tmdbId": 1437696,
+      "votos": 6486
     },
     "HO00010348": {
       "titulo": "Wildwood: El Bosque Salvaje SUB",
@@ -592,7 +554,7 @@
       "duracion": 132,
       "filmId": "HO00010348",
       "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010348?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010348&cinemas=001",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010348&cinemas=003",
       "sinopsis": "Cuando su hermano menor es secuestrado por una parvada de cuervos, Prue Mckeel inicia una desesperada misión de rescate. Acompañada por su leal amigo Curtis, Prue se adentra en un mundo de animales parlantes, bandidos y poderosos personajes motivados por la ambición. Para lograr salvar a su hermanito y proteger el futuro de Wildwood, la protagonista tendrá que arriesgarlo todo. Rompiendo el récord de duración en stop-motion, esta cinta crea una aventura épica sobre el amor, el sacrificio y la magia.",
       "sinopsisFuente": "Cineteca Nacional",
       "trailer": "PMvMsuiFVKQ",
@@ -640,7 +602,7 @@
       "trailerFuente": "Cineteca Nacional",
       "critica": null,
       "criticaFuente": null,
-      "publico": 8.6,
+      "publico": 8.5,
       "publicoFuente": "IMDb",
       "resenas": [
         {
@@ -662,7 +624,343 @@
       "urlImdb": "https://www.imdb.com/title/tt2056785/",
       "imdbId": "tt2056785",
       "tmdbId": 791523,
-      "votos": 37083
+      "votos": 37331
+    },
+    "HO00010395": {
+      "titulo": "¡Behemoth! Una vida en piezas",
+      "tituloOriginal": "¡Behemoth!",
+      "director": "Tony Gilroy",
+      "pais": "Estados Unidos",
+      "ano": 2026,
+      "duracion": 124,
+      "filmId": "HO00010395",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010395?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010395&cinemas=001",
+      "sinopsis": "Pedro Pascal interpreta al virtuoso Alex Serian, un violonchelista heredero de un imponente legado familiar de músicos. Tras romper su tormentosa relación amorosa y vivir veinte años de giras mundiales, decide abandonar la orquesta de Chicago para volver a Los Ángeles y cuidar de su madre. Su regreso se convierte en una reflexión entre su pasado y presente, donde el antiguo niño prodigio enfrentará el reto de elegir su propio destino y buscará revivir su pasión con la composición de bandas sonoras.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "7d3pCKN3b-U",
+      "trailers": [
+        "7d3pCKN3b-U",
+        "p0dTx_S9PCs",
+        "6WsEIbus8AY",
+        "kYD_z2fbn1k",
+        "jhW9Si7glAQ",
+        "DNyEL8WoxsY",
+        "2dUGnlLoSeU",
+        "1Ta3QcYyhrk",
+        "FB0Vg_zjv1o",
+        "zPeDylHG7k4",
+        "2N5kgL4Ay8c",
+        "9QsvGXsHing",
+        "uMipyQSEOJs",
+        "hzZDdl9C5J8",
+        "De59Eh13zg8",
+        "h4U49V7daAA",
+        "AU-RKacXbZ0",
+        "NbhaXZT-cO0",
+        "I6tMFYT9s7E",
+        "xOiIgN2n2v8",
+        "nlHocRZln8c",
+        "TrMGdrCJ5Ck"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 7.2,
+      "publicoFuente": "IMDb",
+      "resenas": [
+        {
+          "texto": "Finding the happiness we seek in life can be elusive and challenging. Just ask Alex Serian (Pedro Pascal).",
+          "autor": "Brent Marchant",
+          "url": "https://www.themoviedb.org/review/6ae644e1936f36dd81080506"
+        },
+        {
+          "texto": "Check out my full review @ https://www.manuelsbento.com/behemoth-2026-a-restrained-pedro-pascal-and-a-nine-composer-score-make-tony-gilroys-drama-worth-seeing/ Rating: B BEHEMOTH!",
+          "autor": "Manuel São Bento",
+          "url": "https://www.themoviedb.org/review/6b0de7aaeb6a6420bbc1ceda"
+        }
+      ],
+      "urlImdb": "https://www.imdb.com/title/tt36415529/",
+      "imdbId": "tt36415529",
+      "tmdbId": 1452168,
+      "votos": 3141
+    },
+    "HO00009184": {
+      "titulo": "Boca vieja",
+      "tituloOriginal": "Boca Vieja",
+      "director": "Yovegami Ascona Mora",
+      "pais": "México",
+      "ano": 2025,
+      "duracion": 85,
+      "filmId": "HO00009184",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00009184?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009184&cinemas=001",
+      "sinopsis": "Boca Vieja es el lugar de mis raíces maternas, un pequeño pueblo de pescadores y campesinos del sur de México que disfrutan de la tierra y del mar. Sin embargo, durante la temporada de lluvias, el pueblo debe retirarse para dejar que la naturaleza ocupe su lugar. Este ciclo se repite mientras la comunidad resiste la amenaza latente del despojo de su territorio.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "4ngmWjQt3iA",
+      "trailers": [
+        "4ngmWjQt3iA"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": null,
+      "publicoFuente": null,
+      "resenas": [],
+      "urlImdb": "https://www.imdb.com/title/tt37950235/",
+      "imdbId": "tt37950235",
+      "tmdbId": 1357891,
+      "votos": 0
+    },
+    "HO00010396": {
+      "titulo": "Diplo en el reino de los dibujos perdidos",
+      "tituloOriginal": "Smok Diplodok",
+      "director": "Wojtek Wawszczyk",
+      "pais": "Polonia",
+      "ano": 2024,
+      "duracion": 94,
+      "filmId": "HO00010396",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010396?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010396&cinemas=001",
+      "sinopsis": "Diplodocus es un pequeño dinosaurio que vive dentro de los cómics de una artista en decadencia, Ted, quien presionado por el trabajo decide borrar sus diseños anteriores, desatando un caos dentro de los mundos animados que ha creado, además de borrar a los padres de Diplodocus. El infantil reptil descubre su habilidad para teletransportarse, conociendo al mago Hocus Pocus y a unos científicos con quienes comenzará una aventura para encontrar la explicación a la enorme mancha que los quiere eliminar.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "-2PupUVYvT4",
+      "trailers": [
+        "-2PupUVYvT4",
+        "cU5RwlN6c8k",
+        "KJP0JcBl92g",
+        "TzqccbOMJ50"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 6.1,
+      "publicoFuente": "IMDb",
+      "resenas": [
+        {
+          "texto": "Animation artist (Piotr Polak) is struggling to find a new idea for his publisher (Helena Englert) after she rejected his latest idea around a cheeky and curious green dinosaur called…",
+          "autor": "CinemaSerf",
+          "url": "https://www.themoviedb.org/review/68e909cc64aaf7911f5f6875"
+        }
+      ],
+      "urlImdb": "https://www.imdb.com/title/tt27850528/",
+      "imdbId": "tt27850528",
+      "tmdbId": 947478,
+      "votos": 360
+    },
+    "HO00010264": {
+      "titulo": "El deshielo",
+      "tituloOriginal": null,
+      "director": "Manuela Martelli",
+      "pais": "Chile-España-México-Estados Unidos",
+      "ano": 2026,
+      "duracion": 108,
+      "filmId": "HO00010264",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010264?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010264&cinemas=001",
+      "sinopsis": "principios del invierno de 1992, Inés, una niña de 9 años, se queda al cuidado de sus abuelos en un remoto hotel de montaña al sur de Chile. Allí entabla amistad con Hanna, una rebelde esquiadora alemana. Sin embargo, su relación se ve interrumpida por la repentina desaparición de la deportista, la cual sacará a la luz un peligroso lodo social: secretos enterrados, silencios cómplices y abusos de poder que obligarán a la pequeña Inés a guardar silencio. Utilizando como telón de fondo el envío de un iceberg a la Exposición Universal de Sevilla, la cineasta Manuela Martelli revisa la memoria de una generación marcada por los traumas interiorizados de la dictadura, la transición democrática y los silencios heredados en una película que conecta la historia de Chile con las preguntas del presente.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "PxaVZLCajoY",
+      "trailers": [
+        "PxaVZLCajoY",
+        "o0t7FOjxmtY"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 6.5,
+      "publicoFuente": "IMDb",
+      "resenas": [],
+      "urlImdb": "https://www.imdb.com/title/tt39571626/",
+      "imdbId": "tt39571626",
+      "tmdbId": 1210268,
+      "votos": 565
+    },
+    "HO00008732": {
+      "titulo": "Hombres íntegros",
+      "tituloOriginal": "Hombres Íntegros",
+      "director": "Alejandro Andrade",
+      "pais": "México",
+      "ano": 2024,
+      "duracion": 89,
+      "filmId": "HO00008732",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00008732?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00008732&cinemas=001",
+      "sinopsis": "Alf, un adolescente privilegiado, regresa a la escuela católica después de un año sabático. Al volver, comienza a sentir atracción por Oliver, un alumno nuevo. Para eliminar rumores sobre su orientación sexual, Alf vuelve a convivir con sus antiguos amigos, unos jóvenes prepotentes que terminan convirtiéndose en criminales. Mezclando thriller y drama, Hombres íntegros es una obra necesaria que comparte una reflexión en torno al machismo, la impunidad y cómo se ha normalizado en la sociedad.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "AkMRc5RtoNA",
+      "trailers": [
+        "AkMRc5RtoNA",
+        "PA15ctlUadk"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 6.1,
+      "publicoFuente": "IMDb",
+      "resenas": [
+        {
+          "texto": "Teenage “Alf” (Andres Revo) has returned to his wealthy parent’s home in Mexico after a gap year in the USA, but he is unsettled.",
+          "autor": "CinemaSerf",
+          "url": "https://www.themoviedb.org/review/69ab061ed68737c16a8c8816"
+        }
+      ],
+      "urlImdb": "https://www.imdb.com/title/tt32276913/",
+      "imdbId": "tt32276913",
+      "tmdbId": 1233094,
+      "votos": 244
+    },
+    "HO00010263": {
+      "titulo": "Light Pillar",
+      "tituloOriginal": "Han ye deng zhu",
+      "director": "Xu Zao",
+      "pais": "China",
+      "ano": 2026,
+      "duracion": 90,
+      "filmId": "HO00010263",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010263?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010263&cinemas=001",
+      "sinopsis": "En un futuro donde el turismo espacial es una realidad, Zha es un solitario conserje que trabaja en un antiguo estudio cinematográfico en ruinas y cubierto de nieve, acompañado únicamente por un gato que alguna vez fue estrella de cine. Cuando el dueño le paga su salario con un visor de realidad virtual, Zha descubre al otro lado una vida más luminosa y la posibilidad del amor. El notable primer largometraje de Xu Zao plantea una ingeniosa inversión técnica y conceptual: la triste realidad cotidiana del trabajador es dibujada a mano en animación 2D, mientras que el mundo virtual es representado con actores y en acción real. Alterando nuestra percepción de lo que es verdadero, Light Pillar es una reflexión melancólica y visualmente audaz sobre la alienación, la tecnología y el futuro del cine.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "oacDpyTJKv8",
+      "trailers": [
+        "oacDpyTJKv8"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 6.6,
+      "publicoFuente": "IMDb",
+      "resenas": [],
+      "urlImdb": "https://www.imdb.com/title/tt32409947/",
+      "imdbId": "tt32409947",
+      "tmdbId": 1601885,
+      "votos": 137
+    },
+    "HO00010270": {
+      "titulo": "Mi amigo el sol",
+      "tituloOriginal": "Mi Amigo el Sol",
+      "director": "Alejandra Pérez González",
+      "pais": "México",
+      "ano": 2026,
+      "duracion": 80,
+      "filmId": "HO00010270",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010270?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010270&cinemas=001",
+      "sinopsis": "Xóchitl vive en la Ciudad de México junto a su abuela y su padre Diego, un hombre que hace de todo para darle un mejor futuro. Xóchitl pasa sus días soñando con el arte, un anhelo que su padre desaprueba, obligándola a pintar un enorme mural prehispánico en secreto. Su obra resulta ser tan poderosa que abre un portal místico hacia Tollan, el reino de los dioses, donde es elegida para convertirse en el Sexto Sol. Esta propuesta es una entrañable aventura familiar que nos invita a reconectar con nuestra cultura.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "SGQu9VFhUU0",
+      "trailers": [
+        "SGQu9VFhUU0"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 7.8,
+      "publicoFuente": "IMDb",
+      "resenas": [],
+      "urlImdb": "https://www.imdb.com/title/tt22393352/",
+      "imdbId": "tt22393352",
+      "tmdbId": 1414544,
+      "votos": 17
+    },
+    "HO00010269": {
+      "titulo": "Mi vecino Totoro DOB",
+      "tituloOriginal": "となりのトトロ",
+      "director": "Hayao Miyazaki",
+      "pais": "Japón",
+      "ano": 1988,
+      "duracion": 86,
+      "filmId": "HO00010269",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010269?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010269&cinemas=001",
+      "sinopsis": "Satsuki y Mei son dos hermanitas que junto a su padre se mudan a una vieja casa de campo, mientras su madre se encuentra hospitalizada. Durante una exploración por el bosque, Mei descubre a los Totoros, unas increíbles criaturas que resultan ser espíritus guardianes del lugar. Su hermana, incrédula al inicio, termina por aventurarse junto a Mei en un viaje mágico con estos entrañables seres; ayudándolas a sobrellevar la ausencia temporal de su madre y a fortalecer su maravillosa hermandad.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "DNrRRj91Wf0",
+      "trailers": [
+        "DNrRRj91Wf0",
+        "BjeBG8Xrci8",
+        "_nv94fL_IA8",
+        "2XUolyeNBHY",
+        "xCtRJOWZCmM",
+        "I0103wkhQ-c",
+        "srW-wajSxog"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 8.1,
+      "publicoFuente": "IMDb",
+      "resenas": [
+        {
+          "texto": "\"Childhood\" in a movie. This is just perfection - a perfect way to while away time and reconnect with your youth.",
+          "autor": "sykobanana",
+          "url": "https://www.themoviedb.org/review/5ec0827ed2147c0022b1f551"
+        },
+        {
+          "texto": "(SPOILER ALERT) I was delighted to see this subtle/multi-layered tale unfold, which seemed to play well to both a childhood audience, keen on likable characters/compelling imagination, and…",
+          "autor": "20thCentury",
+          "url": "https://www.themoviedb.org/review/5f153a6e78570e00325c4b1b"
+        },
+        {
+          "texto": "Aggressively cute. <em'My Neighbor Totoro'</em holds an extremely hearty story, one told via impeccably beautiful animation.",
+          "autor": "r96sk",
+          "url": "https://www.themoviedb.org/review/65b5058358efd3017cca6daa"
+        }
+      ],
+      "urlImdb": "https://www.imdb.com/title/tt0096283/",
+      "imdbId": "tt0096283",
+      "tmdbId": 8392,
+      "votos": 444674
+    },
+    "HO00010363": {
+      "titulo": "Mi vecino Totoro SUB",
+      "tituloOriginal": "となりのトトロ",
+      "director": "Hayao Miyazaki",
+      "pais": "Japón",
+      "ano": 1988,
+      "duracion": 86,
+      "filmId": "HO00010363",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010363?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010363&cinemas=001",
+      "sinopsis": "Satsuki y Mei son dos hermanitas que junto a su padre se mudan a una vieja casa de campo, mientras su madre se encuentra hospitalizada. Durante una exploración por el bosque, Mei descubre a los Totoros, unas increíbles criaturas que resultan ser espíritus guardianes del lugar. Su hermana, incrédula al inicio, termina por aventurarse junto a Mei en un viaje mágico con estos entrañables seres; ayudándolas a sobrellevar la ausencia temporal de su madre y a fortalecer su maravillosa hermandad.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "DNrRRj91Wf0",
+      "trailers": [
+        "DNrRRj91Wf0",
+        "BjeBG8Xrci8",
+        "_nv94fL_IA8",
+        "2XUolyeNBHY",
+        "xCtRJOWZCmM",
+        "I0103wkhQ-c",
+        "srW-wajSxog"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 8.1,
+      "publicoFuente": "IMDb",
+      "resenas": [
+        {
+          "texto": "\"Childhood\" in a movie. This is just perfection - a perfect way to while away time and reconnect with your youth.",
+          "autor": "sykobanana",
+          "url": "https://www.themoviedb.org/review/5ec0827ed2147c0022b1f551"
+        },
+        {
+          "texto": "(SPOILER ALERT) I was delighted to see this subtle/multi-layered tale unfold, which seemed to play well to both a childhood audience, keen on likable characters/compelling imagination, and…",
+          "autor": "20thCentury",
+          "url": "https://www.themoviedb.org/review/5f153a6e78570e00325c4b1b"
+        },
+        {
+          "texto": "Aggressively cute. <em'My Neighbor Totoro'</em holds an extremely hearty story, one told via impeccably beautiful animation.",
+          "autor": "r96sk",
+          "url": "https://www.themoviedb.org/review/65b5058358efd3017cca6daa"
+        }
+      ],
+      "urlImdb": "https://www.imdb.com/title/tt0096283/",
+      "imdbId": "tt0096283",
+      "tmdbId": 8392,
+      "votos": 444674
     },
     "HO00010354": {
       "titulo": "Caballo salvaje nueve",
@@ -680,6 +978,7 @@
       "trailers": [
         "MG14cdR2x8E",
         "zsbdEFivPgo",
+        "cKIPdQe2d6c",
         "eQyyaqcRltI",
         "pFpGU2wxmvM",
         "ttqkSOIaRjA",
@@ -741,43 +1040,7 @@
       "urlImdb": "https://www.imdb.com/title/tt15799564/",
       "imdbId": "tt15799564",
       "tmdbId": 891621,
-      "votos": 33888
-    },
-    "HO00010396": {
-      "titulo": "Diplo en el reino de los dibujos perdidos",
-      "tituloOriginal": "Smok Diplodok",
-      "director": "Wojtek Wawszczyk",
-      "pais": "Polonia",
-      "ano": 2024,
-      "duracion": 94,
-      "filmId": "HO00010396",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010396?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010396&cinemas=002",
-      "sinopsis": "Diplodocus es un pequeño dinosaurio que vive dentro de los cómics de una artista en decadencia, Ted, quien presionado por el trabajo decide borrar sus diseños anteriores, desatando un caos dentro de los mundos animados que ha creado, además de borrar a los padres de Diplodocus. El infantil reptil descubre su habilidad para teletransportarse, conociendo al mago Hocus Pocus y a unos científicos con quienes comenzará una aventura para encontrar la explicación a la enorme mancha que los quiere eliminar.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "-2PupUVYvT4",
-      "trailers": [
-        "-2PupUVYvT4",
-        "cU5RwlN6c8k",
-        "KJP0JcBl92g",
-        "TzqccbOMJ50"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 6.1,
-      "publicoFuente": "IMDb",
-      "resenas": [
-        {
-          "texto": "Animation artist (Piotr Polak) is struggling to find a new idea for his publisher (Helena Englert) after she rejected his latest idea around a cheeky and curious green dinosaur called…",
-          "autor": "CinemaSerf",
-          "url": "https://www.themoviedb.org/review/68e909cc64aaf7911f5f6875"
-        }
-      ],
-      "urlImdb": "https://www.imdb.com/title/tt27850528/",
-      "imdbId": "tt27850528",
-      "tmdbId": 947478,
-      "votos": 360
+      "votos": 34121
     },
     "HO00010273": {
       "titulo": "Doce lunas",
@@ -805,6 +1068,46 @@
       "imdbId": "tt36590015",
       "tmdbId": 1464753,
       "votos": 49
+    },
+    "HO00010410": {
+      "titulo": "El circo DOB",
+      "tituloOriginal": "The Circus",
+      "director": "Charles Chaplin",
+      "pais": "Estados Unidos",
+      "ano": 1928,
+      "duracion": 72,
+      "filmId": "HO00010410",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010410?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010410&cinemas=002",
+      "sinopsis": "La última película muda que el célebre Charles Chaplin realizó sigue la historia de un vagabundo que un día es confundido con un carterista. Al huir de la policía, llega accidentalmente a un circo en donde todos creen que la torpe escena es un número de comedia. Gracias a su facilidad para generar risas en el público, el vagabundo Charlot es contratado como payaso y se queda a trabajar ahí, donde rápidamente se enamora de una bellísima jinete a la que intentará conquistar a toda costa. Chaplin dirigió este filme mientras su matrimonio y su estabilidad emocional se desquebrajaban, ocasionando que, al finalizar la grabación, el actor, director, guionista, productor y músico pasara años sin querer volver a mencionarla, a pesar de ello, el filme le valió el premio honorífico de la academia.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "V0mfJ0RXvV0",
+      "trailers": [
+        "V0mfJ0RXvV0",
+        "FTZfMBREBtc",
+        "YEIzkT1eFgc"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 8.1,
+      "publicoFuente": "IMDb",
+      "resenas": [
+        {
+          "texto": "When I'm faced with challenges in my life, I am somewhat heartened by something I learned as a child, that an oyster has to be irritated by a grain of sand in order to eventually make a…",
+          "autor": "talisencrw",
+          "url": "https://www.themoviedb.org/review/570d946ec3a3680a3900070f"
+        },
+        {
+          "texto": "This is definitely my favourite Charlie Chaplin outing for the “Tramp” as he alights at the circus and discovers that he has quite a penchant for entertaining the crowds.",
+          "autor": "CinemaSerf",
+          "url": "https://www.themoviedb.org/review/68e94696c0813c3376aa1b80"
+        }
+      ],
+      "urlImdb": "https://www.imdb.com/title/tt0018773/",
+      "imdbId": "tt0018773",
+      "tmdbId": 28978,
+      "votos": 39183
     },
     "HO00010184": {
       "titulo": "Hasta un momento más tarde",
@@ -861,33 +1164,6 @@
       "tmdbId": 1340270,
       "votos": 1
     },
-    "HO00010263": {
-      "titulo": "Light Pillar",
-      "tituloOriginal": "Han ye deng zhu",
-      "director": "Xu Zao",
-      "pais": "China",
-      "ano": 2026,
-      "duracion": 90,
-      "filmId": "HO00010263",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010263?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010263&cinemas=002",
-      "sinopsis": "En un futuro donde el turismo espacial es una realidad, Zha es un solitario conserje que trabaja en un antiguo estudio cinematográfico en ruinas y cubierto de nieve, acompañado únicamente por un gato que alguna vez fue estrella de cine. Cuando el dueño le paga su salario con un visor de realidad virtual, Zha descubre al otro lado una vida más luminosa y la posibilidad del amor. El notable primer largometraje de Xu Zao plantea una ingeniosa inversión técnica y conceptual: la triste realidad cotidiana del trabajador es dibujada a mano en animación 2D, mientras que el mundo virtual es representado con actores y en acción real. Alterando nuestra percepción de lo que es verdadero, Light Pillar es una reflexión melancólica y visualmente audaz sobre la alienación, la tecnología y el futuro del cine.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "oacDpyTJKv8",
-      "trailers": [
-        "oacDpyTJKv8"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 6.6,
-      "publicoFuente": "IMDb",
-      "resenas": [],
-      "urlImdb": "https://www.imdb.com/title/tt32409947/",
-      "imdbId": "tt32409947",
-      "tmdbId": 1601885,
-      "votos": 137
-    },
     "HO00010268": {
       "titulo": "Los Doors",
       "tituloOriginal": "The Doors",
@@ -933,137 +1209,88 @@
       "urlImdb": "https://www.imdb.com/title/tt0101761/",
       "imdbId": "tt0101761",
       "tmdbId": 10537,
-      "votos": 108724
+      "votos": 108726
     },
-    "HO00010270": {
-      "titulo": "Mi amigo el sol",
-      "tituloOriginal": "Mi Amigo el Sol",
-      "director": "Alejandra Pérez González",
-      "pais": "México",
+    "HO00010123": {
+      "titulo": "Wildwood: El Bosque Salvaje DOB",
+      "tituloOriginal": "Wildwood: El bosque salvaje DOB",
+      "director": "Travis Knight",
+      "pais": "Estados Unidos",
       "ano": 2026,
-      "duracion": 80,
-      "filmId": "HO00010270",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010270?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010270&cinemas=002",
-      "sinopsis": "Xóchitl vive en la Ciudad de México junto a su abuela y su padre Diego, un hombre que hace de todo para darle un mejor futuro. Xóchitl pasa sus días soñando con el arte, un anhelo que su padre desaprueba, obligándola a pintar un enorme mural prehispánico en secreto. Su obra resulta ser tan poderosa que abre un portal místico hacia Tollan, el reino de los dioses, donde es elegida para convertirse en el Sexto Sol. Esta propuesta es una entrañable aventura familiar que nos invita a reconectar con nuestra cultura.",
+      "duracion": 132,
+      "filmId": "HO00010123",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010123?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010123&cinemas=002",
+      "sinopsis": "Cuando su hermano menor es secuestrado por una parvada de cuervos, Prue Mckeel inicia una desesperada misión de rescate. Acompañada por su leal amigo Curtis, Prue se adentra en un mundo de animales parlantes, bandidos y poderosos personajes motivados por la ambición. Para lograr salvar a su hermanito y proteger el futuro de Wildwood, la protagonista tendrá que arriesgarlo todo. Rompiendo el récord de duración en stop-motion, esta cinta crea una aventura épica sobre el amor, el sacrificio y la magia.",
       "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "SGQu9VFhUU0",
+      "trailer": "PMvMsuiFVKQ",
       "trailers": [
-        "SGQu9VFhUU0"
+        "PMvMsuiFVKQ",
+        "1KfKStJutDM",
+        "qWX1ba0f-Qg",
+        "WUt70UreN0o",
+        "1IY1y2NH0B4",
+        "B2Cx_5_YLxQ",
+        "w6pdNIgBT0s",
+        "LF1NMUUIkNM",
+        "zZ2P4vI0-n8",
+        "XmAs9q3Md50",
+        "SNt22U9ia1M",
+        "LVTIjSelhCI",
+        "aGBz-swP9IE",
+        "I3RRLDKN0gE",
+        "AFI_iIMyrVw",
+        "TdrXTegGf0M",
+        "zPSFJQd8YMk",
+        "lvD7GO0cYN8",
+        "Co8QLut1Of0",
+        "KnINr5uVPbE",
+        "AGR8MRZck3s",
+        "IY5rrLu598I",
+        "BfeBrJWx0f8",
+        "chOQgDF_LkI",
+        "bJQGtSeLPII",
+        "GJ-iWFVVLWQ",
+        "wr1XCDrHqYM",
+        "hN3lP4Fx1qg",
+        "dtr5JL1zkiM",
+        "evd9oEf-nrI",
+        "ZNBavF4vsN8",
+        "fRIlIfLgRNQ",
+        "jIbNy4qgtdg",
+        "WF3AZrw5yNI",
+        "RSCFJpP1oZI",
+        "pf9VXMWAmLQ",
+        "O5dGmNBu-wk",
+        "POneS8h1jyU",
+        "Prv_FLWLlq8"
       ],
       "trailerFuente": "Cineteca Nacional",
       "critica": null,
       "criticaFuente": null,
-      "publico": 7.8,
-      "publicoFuente": "IMDb",
-      "resenas": [],
-      "urlImdb": "https://www.imdb.com/title/tt22393352/",
-      "imdbId": "tt22393352",
-      "tmdbId": 1414544,
-      "votos": 17
-    },
-    "HO00010269": {
-      "titulo": "Mi vecino Totoro DOB",
-      "tituloOriginal": "となりのトトロ",
-      "director": "Hayao Miyazaki",
-      "pais": "Japón",
-      "ano": 1988,
-      "duracion": 86,
-      "filmId": "HO00010269",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010269?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010269&cinemas=002",
-      "sinopsis": "Satsuki y Mei son dos hermanitas que junto a su padre se mudan a una vieja casa de campo, mientras su madre se encuentra hospitalizada. Durante una exploración por el bosque, Mei descubre a los Totoros, unas increíbles criaturas que resultan ser espíritus guardianes del lugar. Su hermana, incrédula al inicio, termina por aventurarse junto a Mei en un viaje mágico con estos entrañables seres; ayudándolas a sobrellevar la ausencia temporal de su madre y a fortalecer su maravillosa hermandad.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "DNrRRj91Wf0",
-      "trailers": [
-        "DNrRRj91Wf0",
-        "BjeBG8Xrci8",
-        "_nv94fL_IA8",
-        "2XUolyeNBHY",
-        "xCtRJOWZCmM",
-        "I0103wkhQ-c",
-        "srW-wajSxog"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 8.1,
+      "publico": 8.5,
       "publicoFuente": "IMDb",
       "resenas": [
         {
-          "texto": "\"Childhood\" in a movie. This is just perfection - a perfect way to while away time and reconnect with your youth.",
-          "autor": "sykobanana",
-          "url": "https://www.themoviedb.org/review/5ec0827ed2147c0022b1f551"
+          "texto": "Check out my full review @ https://www.manuelsbento.com/wildwood-2026-laika-delivers-a-stop-motion-generational-masterpiece/ Rating: A+ WILDWOOD is a true masterpiece, and I don't use that…",
+          "autor": "Manuel São Bento",
+          "url": "https://www.themoviedb.org/review/6adb78ce5c0b39dee051a6c9"
         },
         {
-          "texto": "(SPOILER ALERT) I was delighted to see this subtle/multi-layered tale unfold, which seemed to play well to both a childhood audience, keen on likable characters/compelling imagination, and…",
-          "autor": "20thCentury",
-          "url": "https://www.themoviedb.org/review/5f153a6e78570e00325c4b1b"
+          "texto": "Technically its a marvel, but storywise it really falls flat. The stop-motion animation is so well done and fluid it looks like it could be computer generated.",
+          "autor": "nkuk",
+          "url": "https://www.themoviedb.org/review/6adbc174fdec4c9f8ea3e92c"
         },
         {
-          "texto": "Aggressively cute. <em'My Neighbor Totoro'</em holds an extremely hearty story, one told via impeccably beautiful animation.",
-          "autor": "r96sk",
-          "url": "https://www.themoviedb.org/review/65b5058358efd3017cca6daa"
+          "texto": "A Defiant Handcrafted Miracle in an Age of Plastic Cinema There is a moment early in Wildwood when the Pacific Northwest sun filters through a canopy of moss draped Douglas firs, catching…",
+          "autor": "aleo4",
+          "url": "https://www.themoviedb.org/review/6aea4caeca9aed1f7dc35326"
         }
       ],
-      "urlImdb": "https://www.imdb.com/title/tt0096283/",
-      "imdbId": "tt0096283",
-      "tmdbId": 8392,
-      "votos": 444656
-    },
-    "HO00010267": {
-      "titulo": "¡Lumière! La aventura comienza",
-      "tituloOriginal": "¡Lumière! La aventura comienza!",
-      "director": "Thierry Frémaux",
-      "pais": "Francia",
-      "ano": 2016,
-      "duracion": 90,
-      "filmId": "HO00010267",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010267?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010267&cinemas=003",
-      "sinopsis": "En 1895, en Lyon, Francia, los hermanos Auguste y Louis Lumière inventaron el cinematógrafo y rodaron algunas de las primeras películas de la historia del cine. Ya sea mediante la puesta en escena, los travellings, los registros documentales, los primeros efectos especiales o los remakes, también inventaron el arte de hacer cine. Esta selección de 108 películas restauradas de entre 1895 y 1905 ofrece un viaje fascinante a los orígenes del “séptimo arte”, a través de la curaduría y guía del historiador cinematográfico Thierry Frémaux, director del Instituto Lumière del Festival de Cannes, y una de las voces más prestigiosas de los estudios sobre cine antiguo.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "PFCGJhB94Go",
-      "trailers": [
-        "PFCGJhB94Go"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 8.1,
-      "publicoFuente": "IMDb",
-      "resenas": [],
-      "urlImdb": "https://www.imdb.com/title/tt5954462/",
-      "imdbId": "tt5954462",
-      "tmdbId": 411003,
-      "votos": 1894
-    },
-    "HO00010393": {
-      "titulo": "¿A dónde vamos, coyote?",
-      "tituloOriginal": "¿A dónde vamos",
-      "director": "Jonah Malak",
-      "pais": "Canadá",
-      "ano": 2025,
-      "duracion": 84,
-      "filmId": "HO00010393",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010393?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010393&cinemas=003",
-      "sinopsis": "Desde hace doce años, Marisela y Ely, junto con su grupo de voluntarios Águilas del Desierto, organizan misiones de búsqueda y rescate en el desierto que separa Estados Unidos y México. Su objetivo: encontrar, recuperar y devolver a sus familias los cuerpos de los migrantes fallecidos durante la travesía a pie. Esa llamada interior que los impulsa tiene un alto costo personal, pero ¿cómo podrían detenerse? ¿A dónde vamos, Coyote? sigue su labor, su entrega y las vidas difíciles que han elegido llevar.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "uvpuBBd7s4c",
-      "trailers": [
-        "uvpuBBd7s4c"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": null,
-      "publicoFuente": null,
-      "resenas": [],
-      "urlImdb": null,
-      "imdbId": null,
-      "tmdbId": 792174,
-      "votos": 0
+      "urlImdb": "https://www.imdb.com/title/tt2056785/",
+      "imdbId": "tt2056785",
+      "tmdbId": 791523,
+      "votos": 37331
     },
     "HO00010075": {
       "titulo": "Digger",
@@ -1177,75 +1404,7 @@
       "urlImdb": "https://www.imdb.com/title/tt31450459/",
       "imdbId": "tt31450459",
       "tmdbId": 1248832,
-      "votos": 49622
-    },
-    "HO00010410": {
-      "titulo": "El circo DOB",
-      "tituloOriginal": "The Circus",
-      "director": "Charles Chaplin",
-      "pais": "Estados Unidos",
-      "ano": 1928,
-      "duracion": 72,
-      "filmId": "HO00010410",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010410?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010410&cinemas=003",
-      "sinopsis": "La última película muda que el célebre Charles Chaplin realizó sigue la historia de un vagabundo que un día es confundido con un carterista. Al huir de la policía, llega accidentalmente a un circo en donde todos creen que la torpe escena es un número de comedia. Gracias a su facilidad para generar risas en el público, el vagabundo Charlot es contratado como payaso y se queda a trabajar ahí, donde rápidamente se enamora de una bellísima jinete a la que intentará conquistar a toda costa. Chaplin dirigió este filme mientras su matrimonio y su estabilidad emocional se desquebrajaban, ocasionando que, al finalizar la grabación, el actor, director, guionista, productor y músico pasara años sin querer volver a mencionarla, a pesar de ello, el filme le valió el premio honorífico de la academia.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "V0mfJ0RXvV0",
-      "trailers": [
-        "V0mfJ0RXvV0",
-        "FTZfMBREBtc",
-        "YEIzkT1eFgc"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 8.1,
-      "publicoFuente": "IMDb",
-      "resenas": [
-        {
-          "texto": "When I'm faced with challenges in my life, I am somewhat heartened by something I learned as a child, that an oyster has to be irritated by a grain of sand in order to eventually make a…",
-          "autor": "talisencrw",
-          "url": "https://www.themoviedb.org/review/570d946ec3a3680a3900070f"
-        },
-        {
-          "texto": "This is definitely my favourite Charlie Chaplin outing for the “Tramp” as he alights at the circus and discovers that he has quite a penchant for entertaining the crowds.",
-          "autor": "CinemaSerf",
-          "url": "https://www.themoviedb.org/review/68e94696c0813c3376aa1b80"
-        }
-      ],
-      "urlImdb": "https://www.imdb.com/title/tt0018773/",
-      "imdbId": "tt0018773",
-      "tmdbId": 28978,
-      "votos": 39181
-    },
-    "HO00010122": {
-      "titulo": "La venganza del Charro Negro",
-      "tituloOriginal": null,
-      "director": "Marvick Núñez",
-      "pais": "México",
-      "ano": 2026,
-      "duracion": 79,
-      "filmId": "HO00010122",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010122?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010122&cinemas=003",
-      "sinopsis": "El temido Charro Negro regresa para vengarse de Leo San Juan, obligándolo a adentrarse en el inframundo para rescatar a su hermano Nando. Este malévolo plan toma fuerza cuando todas las criaturas que Leo y sus amigos derrotaron en sus anteriores aventuras, como la Llorona y el Chupacabras, vuelven para tomar revancha. Ante dicha amenaza, el carismático grupo de amigos deberá reencontrarse, ayudar a los hermanos, enfrentar a sus enemigos del pasado y, por fin, derrotar al maligno Charro Negro.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "c-FuV_zqL_M",
-      "trailers": [
-        "c-FuV_zqL_M",
-        "AOMZA1P3aBI"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 7,
-      "publicoFuente": "IMDb",
-      "resenas": [],
-      "urlImdb": "https://www.imdb.com/title/tt37959568/",
-      "imdbId": "tt37959568",
-      "tmdbId": 1406492,
-      "votos": 285
+      "votos": 49651
     },
     "HO00010065": {
       "titulo": "Mary y Max SUB",
@@ -1279,165 +1438,7 @@
       "urlImdb": "https://www.imdb.com/title/tt0978762/",
       "imdbId": "tt0978762",
       "tmdbId": 24238,
-      "votos": 204612
-    },
-    "HO00007898": {
-      "titulo": "Río de Sapos",
-      "tituloOriginal": "Río de sapos",
-      "director": "Julio César Napoli",
-      "pais": "México-Qatar",
-      "ano": 2024,
-      "duracion": 76,
-      "filmId": "HO00007898",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00007898?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00007898&cinemas=003",
-      "sinopsis": "Ensayo documental que sigue a la curandera Francisca Hernández, quien pertenece a una larga familia de parteras, hueseras y exorcistas, que dedican su vida a la sanación de extensas comunidades en Veracruz, particularmente, en una celebración ritual dedicada a la Muerte que ocurre cada año..",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "yE3D_jjzcLk",
-      "trailers": [
-        "yE3D_jjzcLk"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": null,
-      "publicoFuente": null,
-      "resenas": [],
-      "urlImdb": null,
-      "imdbId": null,
-      "tmdbId": 1294943,
-      "votos": 1
-    },
-    "HO00010058": {
-      "titulo": "Tierra de mi padre",
-      "tituloOriginal": "Fatherland",
-      "director": "Paweł Pawlikowski",
-      "pais": "Polonia, Alemania, Italia, Francia",
-      "ano": 2026,
-      "duracion": 82,
-      "filmId": "HO00010058",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010058?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010058&cinemas=003",
-      "sinopsis": "Situada en 1949, Fatherland narra la relación entre el escritor Thomas Mann y su hija Erika. Tras 16 años de exilio huyendo del régimen nazi, padre e hija inician un viaje que los llevará desde Fráncfort hasta Weimar. En este camino no sólo se enfrentarán a una patria en ruinas, sino también a las fracturas dentro de su propia familia. La más reciente película de Pawel Pawlikowski reflexiona sobre la culpa, el trauma de la posguerra y la falsa desnazificación en la Alemania dividida por la Guerra Fría.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "-I2-X9v-ogs",
-      "trailers": [
-        "-I2-X9v-ogs",
-        "yhTGupmbN7c",
-        "UEAJlZD9hvo",
-        "5TXWWv27_o0",
-        "SyjK-N29ZjM",
-        "-Zpb9TDcXp4",
-        "52zHLYf25M0",
-        "4pGI64qP0Bw"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 7.3,
-      "publicoFuente": "IMDb",
-      "resenas": [
-        {
-          "texto": "Check out my full review @ https://www.manuelsbento.com/fatherland-2026-gorgeous-black-and-white-cant-bring-a-cold-story-to-life/ Rating: C FATHERLAND was my first Paweł Pawlikowski film,…",
-          "autor": "Manuel São Bento",
-          "url": "https://www.themoviedb.org/review/6ada43c1da4b368e168a7d4b"
-        },
-        {
-          "texto": "Imagine the disillusionment of being honored for your accomplishments only to find out that those accolades are intrinsically insincere, an attempt to tap into your recognition as a means…",
-          "autor": "Brent Marchant",
-          "url": "https://www.themoviedb.org/review/6ae33c2dd2e0bf8d1c03777f"
-        },
-        {
-          "texto": "Only recently returned to Germany after successful decades in the USA, and with the Cold War at it's most frigid, celebrated writer Thomas Mann (Hanns Zischler) is doing the pat-on-the-back…",
-          "autor": "CinemaSerf",
-          "url": "https://www.themoviedb.org/review/6b007bfeaa1e7ba725141078"
-        }
-      ],
-      "urlImdb": "https://www.imdb.com/title/tt37304295/",
-      "imdbId": "tt37304295",
-      "tmdbId": 1437696,
-      "votos": 6412
-    },
-    "HO00010123": {
-      "titulo": "Wildwood: El Bosque Salvaje DOB",
-      "tituloOriginal": "Wildwood: El bosque salvaje DOB",
-      "director": "Travis Knight",
-      "pais": "Estados Unidos",
-      "ano": 2026,
-      "duracion": 132,
-      "filmId": "HO00010123",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010123?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010123&cinemas=001",
-      "sinopsis": "Cuando su hermano menor es secuestrado por una parvada de cuervos, Prue Mckeel inicia una desesperada misión de rescate. Acompañada por su leal amigo Curtis, Prue se adentra en un mundo de animales parlantes, bandidos y poderosos personajes motivados por la ambición. Para lograr salvar a su hermanito y proteger el futuro de Wildwood, la protagonista tendrá que arriesgarlo todo. Rompiendo el récord de duración en stop-motion, esta cinta crea una aventura épica sobre el amor, el sacrificio y la magia.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "PMvMsuiFVKQ",
-      "trailers": [
-        "PMvMsuiFVKQ",
-        "1KfKStJutDM",
-        "qWX1ba0f-Qg",
-        "WUt70UreN0o",
-        "1IY1y2NH0B4",
-        "B2Cx_5_YLxQ",
-        "w6pdNIgBT0s",
-        "LF1NMUUIkNM",
-        "zZ2P4vI0-n8",
-        "XmAs9q3Md50",
-        "SNt22U9ia1M",
-        "LVTIjSelhCI",
-        "aGBz-swP9IE",
-        "I3RRLDKN0gE",
-        "AFI_iIMyrVw",
-        "TdrXTegGf0M",
-        "zPSFJQd8YMk",
-        "lvD7GO0cYN8",
-        "Co8QLut1Of0",
-        "KnINr5uVPbE",
-        "AGR8MRZck3s",
-        "IY5rrLu598I",
-        "BfeBrJWx0f8",
-        "chOQgDF_LkI",
-        "bJQGtSeLPII",
-        "GJ-iWFVVLWQ",
-        "wr1XCDrHqYM",
-        "hN3lP4Fx1qg",
-        "dtr5JL1zkiM",
-        "evd9oEf-nrI",
-        "ZNBavF4vsN8",
-        "fRIlIfLgRNQ",
-        "jIbNy4qgtdg",
-        "WF3AZrw5yNI",
-        "RSCFJpP1oZI",
-        "pf9VXMWAmLQ",
-        "O5dGmNBu-wk",
-        "POneS8h1jyU",
-        "Prv_FLWLlq8"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 8.6,
-      "publicoFuente": "IMDb",
-      "resenas": [
-        {
-          "texto": "Check out my full review @ https://www.manuelsbento.com/wildwood-2026-laika-delivers-a-stop-motion-generational-masterpiece/ Rating: A+ WILDWOOD is a true masterpiece, and I don't use that…",
-          "autor": "Manuel São Bento",
-          "url": "https://www.themoviedb.org/review/6adb78ce5c0b39dee051a6c9"
-        },
-        {
-          "texto": "Technically its a marvel, but storywise it really falls flat. The stop-motion animation is so well done and fluid it looks like it could be computer generated.",
-          "autor": "nkuk",
-          "url": "https://www.themoviedb.org/review/6adbc174fdec4c9f8ea3e92c"
-        },
-        {
-          "texto": "A Defiant Handcrafted Miracle in an Age of Plastic Cinema There is a moment early in Wildwood when the Pacific Northwest sun filters through a canopy of moss draped Douglas firs, catching…",
-          "autor": "aleo4",
-          "url": "https://www.themoviedb.org/review/6aea4caeca9aed1f7dc35326"
-        }
-      ],
-      "urlImdb": "https://www.imdb.com/title/tt2056785/",
-      "imdbId": "tt2056785",
-      "tmdbId": 791523,
-      "votos": 37083
+      "votos": 204620
     },
     "HO00009789": {
       "titulo": "Punto de fuga",
@@ -1517,397 +1518,9 @@
       "imdbId": null,
       "tmdbId": null,
       "votos": null
-    },
-    "HO00010284": {
-      "titulo": "Charla Sed de sangre",
-      "tituloOriginal": "SED DE SANGRE / Martin",
-      "director": "George A. Romero",
-      "pais": "Estados Unidos",
-      "ano": 1977,
-      "duracion": 95,
-      "filmId": "HO00010284",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010284?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010284&cinemas=003",
-      "sinopsis": "Si tu duda está relacionada con la compra de boletos en línea o a través de la App escribe a para obtener atención personalizada. De lunes a lunes a viernes de 11 a 21h y fines de semana de 9 a 21h.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": null,
-      "trailers": [],
-      "trailerFuente": null,
-      "critica": null,
-      "criticaFuente": null,
-      "publico": null,
-      "publicoFuente": null,
-      "resenas": [],
-      "urlImdb": null,
-      "imdbId": null,
-      "tmdbId": 1223297,
-      "votos": 0
     }
   },
   "funciones": [
-    {
-      "sede": "003",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00009552",
-      "sala": "Sala 10",
-      "horarios": [
-        "17:00",
-        "21:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00009528",
-      "sala": "Sala 5",
-      "horarios": [
-        "15:30",
-        "20:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00009477",
-      "sala": "Sala 6",
-      "horarios": [
-        "14:30",
-        "19:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010394",
-      "sala": "Sala 9",
-      "horarios": [
-        "18:45"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010078",
-      "sala": "Sala 7",
-      "horarios": [
-        "21:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00009609",
-      "sala": "Sala 8",
-      "horarios": [
-        "20:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010305",
-      "sala": "Sala 7",
-      "horarios": [
-        "16:30",
-        "18:45"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00009930",
-      "sala": "Sala 6",
-      "horarios": [
-        "16:30",
-        "21:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010271",
-      "sala": "Sala 3",
-      "horarios": [
-        "18:15",
-        "21:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010363",
-      "sala": "Sala 10",
-      "horarios": [
-        "19:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010151",
-      "sala": "Sala 2",
-      "horarios": [
-        "17:30",
-        "20:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010241",
-      "sala": "Sala 1",
-      "horarios": [
-        "16:00",
-        "21:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010213",
-      "sala": "Sala 9",
-      "horarios": [
-        "16:15",
-        "20:45"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010395",
-      "sala": "Sala 1",
-      "horarios": [
-        "13:10",
-        "16:00",
-        "18:40"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00009184",
-      "sala": "Sala 5",
-      "horarios": [
-        "15:00",
-        "19:10"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010394",
-      "sala": "Sala 6",
-      "horarios": [
-        "16:40",
-        "18:15",
-        "19:50"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010264",
-      "sala": "Sala 2",
-      "horarios": [
-        "15:15",
-        "19:30"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00008732",
-      "sala": "Sala 3",
-      "horarios": [
-        "14:00",
-        "15:50",
-        "17:45",
-        "19:40"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010363",
-      "sala": "Sala 7",
-      "horarios": [
-        "20:00"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010151",
-      "sala": "Sala 4",
-      "horarios": [
-        "13:25",
-        "16:15",
-        "19:00"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010348",
-      "sala": "Sala 8",
-      "horarios": [
-        "16:10",
-        "18:50"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010395",
-      "sala": "Sala 10",
-      "horarios": [
-        "15:00",
-        "17:30",
-        "20:00"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010354",
-      "sala": "Sala 11",
-      "horarios": [
-        "13:20",
-        "15:40",
-        "18:10",
-        "20:40"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010396",
-      "sala": "Sala 4",
-      "horarios": [
-        "13:30",
-        "15:30",
-        "18:20"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010273",
-      "sala": "Sala 8",
-      "horarios": [
-        "14:40",
-        "17:10",
-        "19:10"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010394",
-      "sala": "Sala 6",
-      "horarios": [
-        "17:50",
-        "19:30"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010264",
-      "sala": "Sala 2",
-      "horarios": [
-        "14:00",
-        "18:30"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010184",
-      "sala": "Sala 9",
-      "horarios": [
-        "13:00",
-        "15:10",
-        "17:20",
-        "19:20"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00009309",
-      "sala": "Sala 1",
-      "horarios": [
-        "13:40",
-        "15:20",
-        "17:00",
-        "18:50",
-        "20:30"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010263",
-      "sala": "Sala 2",
-      "horarios": [
-        "16:30",
-        "21:00"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010268",
-      "sala": "Sala 3",
-      "horarios": [
-        "13:50",
-        "17:00",
-        "19:50"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010270",
-      "sala": "Sala 5",
-      "horarios": [
-        "14:30",
-        "16:10",
-        "18:00",
-        "19:40"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010269",
-      "sala": "Sala 7",
-      "horarios": [
-        "14:20",
-        "16:20",
-        "18:40"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010363",
-      "sala": "Sala 7",
-      "horarios": [
-        "20:50"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010348",
-      "sala": "Sala 12",
-      "horarios": [
-        "14:50",
-        "20:30"
-      ]
-    },
     {
       "sede": "003",
       "fecha": "2026-12-09",
@@ -1923,7 +1536,6 @@
       "pelicula": "HO00010393",
       "sala": "Sala 4",
       "horarios": [
-        "14:00",
         "20:00"
       ]
     },
@@ -1951,26 +1563,7 @@
       "pelicula": "HO00009477",
       "sala": "Sala 6",
       "horarios": [
-        "14:30",
         "19:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-09",
-      "pelicula": "HO00010075",
-      "sala": "Sala 8",
-      "horarios": [
-        "15:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-09",
-      "pelicula": "HO00010410",
-      "sala": "Sala 9",
-      "horarios": [
-        "14:15"
       ]
     },
     {
@@ -2026,7 +1619,6 @@
       "pelicula": "HO00010122",
       "sala": "Sala 3",
       "horarios": [
-        "14:00",
         "16:15"
       ]
     },
@@ -2038,33 +1630,6 @@
       "horarios": [
         "18:15",
         "21:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-09",
-      "pelicula": "HO00010065",
-      "sala": "Sala 2",
-      "horarios": [
-        "15:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-09",
-      "pelicula": "HO00010270",
-      "sala": "Sala 7",
-      "horarios": [
-        "14:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-09",
-      "pelicula": "HO00010269",
-      "sala": "Sala 10",
-      "horarios": [
-        "15:00"
       ]
     },
     {
@@ -2130,7 +1695,6 @@
       "pelicula": "HO00010395",
       "sala": "Sala 1",
       "horarios": [
-        "13:10",
         "16:00",
         "18:40"
       ]
@@ -2141,7 +1705,6 @@
       "pelicula": "HO00009184",
       "sala": "Sala 5",
       "horarios": [
-        "15:00",
         "19:10"
       ]
     },
@@ -2151,17 +1714,7 @@
       "pelicula": "HO00010396",
       "sala": "Sala 7",
       "horarios": [
-        "14:15",
         "18:00"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-09",
-      "pelicula": "HO00010410",
-      "sala": "Sala 6",
-      "horarios": [
-        "13:35"
       ]
     },
     {
@@ -2170,7 +1723,6 @@
       "pelicula": "HO00010264",
       "sala": "Sala 2",
       "horarios": [
-        "15:15",
         "19:30"
       ]
     },
@@ -2180,7 +1732,6 @@
       "pelicula": "HO00008732",
       "sala": "Sala 3",
       "horarios": [
-        "14:00",
         "15:50",
         "17:45",
         "19:40"
@@ -2192,7 +1743,6 @@
       "pelicula": "HO00010263",
       "sala": "Sala 2",
       "horarios": [
-        "13:15",
         "17:35"
       ]
     },
@@ -2202,7 +1752,6 @@
       "pelicula": "HO00010270",
       "sala": "Sala 5",
       "horarios": [
-        "13:00",
         "17:10"
       ]
     },
@@ -2230,18 +1779,8 @@
       "pelicula": "HO00010151",
       "sala": "Sala 4",
       "horarios": [
-        "13:25",
         "16:15",
         "19:00"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-09",
-      "pelicula": "HO00010123",
-      "sala": "Sala 8",
-      "horarios": [
-        "13:30"
       ]
     },
     {
@@ -2260,7 +1799,6 @@
       "pelicula": "HO00010395",
       "sala": "Sala 10",
       "horarios": [
-        "15:00",
         "17:30",
         "20:00"
       ]
@@ -2271,8 +1809,6 @@
       "pelicula": "HO00010354",
       "sala": "Sala 11",
       "horarios": [
-        "13:20",
-        "15:40",
         "18:10",
         "20:40"
       ]
@@ -2283,8 +1819,6 @@
       "pelicula": "HO00010396",
       "sala": "Sala 4",
       "horarios": [
-        "13:30",
-        "15:30",
         "18:20"
       ]
     },
@@ -2294,7 +1828,6 @@
       "pelicula": "HO00010273",
       "sala": "Sala 8",
       "horarios": [
-        "14:40",
         "17:10",
         "19:10"
       ]
@@ -2305,7 +1838,6 @@
       "pelicula": "HO00010410",
       "sala": "Sala 6",
       "horarios": [
-        "14:10",
         "16:00"
       ]
     },
@@ -2325,7 +1857,6 @@
       "pelicula": "HO00010264",
       "sala": "Sala 2",
       "horarios": [
-        "14:00",
         "18:30"
       ]
     },
@@ -2335,8 +1866,6 @@
       "pelicula": "HO00010184",
       "sala": "Sala 9",
       "horarios": [
-        "13:00",
-        "15:10",
         "17:20",
         "19:20"
       ]
@@ -2347,8 +1876,6 @@
       "pelicula": "HO00009309",
       "sala": "Sala 1",
       "horarios": [
-        "13:40",
-        "15:20",
         "17:00",
         "18:50",
         "20:30"
@@ -2370,7 +1897,6 @@
       "pelicula": "HO00010268",
       "sala": "Sala 3",
       "horarios": [
-        "13:50",
         "17:00",
         "19:50"
       ]
@@ -2381,7 +1907,6 @@
       "pelicula": "HO00010270",
       "sala": "Sala 5",
       "horarios": [
-        "14:30",
         "16:10",
         "18:00",
         "19:40"
@@ -2393,7 +1918,6 @@
       "pelicula": "HO00010269",
       "sala": "Sala 7",
       "horarios": [
-        "14:20",
         "16:20",
         "18:40"
       ]
@@ -2422,7 +1946,6 @@
       "pelicula": "HO00010348",
       "sala": "Sala 12",
       "horarios": [
-        "14:50",
         "20:30"
       ]
     },
@@ -2993,192 +2516,6 @@
       "horarios": [
         "14:50",
         "20:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010267",
-      "sala": "Sala 8",
-      "horarios": [
-        "18:15"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010284",
-      "sala": "Sala 4",
-      "horarios": [
-        "18:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010075",
-      "sala": "Sala 8",
-      "horarios": [
-        "15:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010122",
-      "sala": "Sala 3",
-      "horarios": [
-        "14:00",
-        "16:15"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010065",
-      "sala": "Sala 2",
-      "horarios": [
-        "15:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010269",
-      "sala": "Sala 10",
-      "horarios": [
-        "15:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00009789",
-      "sala": "Sala 5",
-      "horarios": [
-        "18:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00007898",
-      "sala": "Sala 4",
-      "horarios": [
-        "16:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010348",
-      "sala": "Sala 1",
-      "horarios": [
-        "18:00"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010396",
-      "sala": "Sala 7",
-      "horarios": [
-        "14:15",
-        "18:00"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010410",
-      "sala": "Sala 6",
-      "horarios": [
-        "13:35",
-        "15:10"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010263",
-      "sala": "Sala 2",
-      "horarios": [
-        "13:15",
-        "17:35"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010270",
-      "sala": "Sala 5",
-      "horarios": [
-        "13:00",
-        "17:10"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010269",
-      "sala": "Sala 7",
-      "horarios": [
-        "16:15"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010410",
-      "sala": "Sala 6",
-      "horarios": [
-        "14:10",
-        "16:00"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010123",
-      "sala": "Sala 12",
-      "horarios": [
-        "17:40"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010393",
-      "sala": "Sala 4",
-      "horarios": [
-        "14:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010410",
-      "sala": "Sala 9",
-      "horarios": [
-        "14:15"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010270",
-      "sala": "Sala 7",
-      "horarios": [
-        "14:30"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-08",
-      "pelicula": "HO00010123",
-      "sala": "Sala 8",
-      "horarios": [
-        "13:30"
       ]
     }
   ]
