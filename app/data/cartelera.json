@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-16T02:55:03.268Z",
+  "generadoEn": "2026-12-16T04:23:49.079Z",
   "hoy": "2026-12-15",
   "sedes": [
     {
@@ -24,119 +24,6 @@
     "2026-12-17"
   ],
   "peliculas": {
-    "HO00010305": {
-      "titulo": "Frío metal",
-      "tituloOriginal": "Frío Metal",
-      "director": "Clemente Castor",
-      "pais": "México",
-      "ano": 2025,
-      "duracion": 105,
-      "filmId": "HO00010305",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010305?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010305&cinemas=003",
-      "sinopsis": "Dos hermanos viven al oriente de la Ciudad de México. Mario despierta sin recuerdos de su vida anterior. Conoce a Lázaro, quien le enseña cómo entrar en los cuerpos de otras personas a través de agujeros dentro de la tierra. El espacio que transita se distorsiona y su piel comienza a quebrarse junto al paisaje",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "MExOZALJ1ZY",
-      "trailers": [
-        "MExOZALJ1ZY",
-        "Oqgr8_nI1og"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 7.3,
-      "publicoFuente": "IMDb",
-      "resenas": [],
-      "urlImdb": "https://www.imdb.com/title/tt32799258/",
-      "imdbId": "tt32799258",
-      "tmdbId": 1493018,
-      "votos": 32
-    },
-    "HO00010398": {
-      "titulo": "Josephine. Fragmentos de un crimen",
-      "tituloOriginal": "Josephine",
-      "director": "Beth de Araújo",
-      "pais": "Estados Unidos",
-      "ano": 2025,
-      "duracion": 119,
-      "filmId": "HO00010398",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010398?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010398&cinemas=003",
-      "sinopsis": "A través de un entorno claustrofóbico, la cineasta Beth de Araújo desarrolla en su segundo largometraje una vivencia profundamente traumática que vivió. La historia sigue a la pequeña Josephine de ocho años, quien una mañana sale a pasear junto a su padre, sin imaginar que se volverá testigo de la agresión sexual que sufre una corredora de la zona. A partir de este momento Josephine cambiará radicalmente su manera de entender el mundo y tendrá que atravesar junto a sus padres un complejo proceso de sanación.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "esMsU5a9o8o",
-      "trailers": [
-        "esMsU5a9o8o",
-        "d7NLG3IfowQ",
-        "K32NPBLpqZI"
-      ],
-      "trailerFuente": "TMDB",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 8,
-      "publicoFuente": "IMDb",
-      "resenas": [],
-      "urlImdb": "https://www.imdb.com/title/tt32321285/",
-      "imdbId": "tt32321285",
-      "tmdbId": 1299329,
-      "votos": 2604
-    },
-    "HO00009789": {
-      "titulo": "Punto de fuga",
-      "tituloOriginal": "Noghteh-e-Goriz",
-      "director": "Bani Khoshnoudi",
-      "pais": "Iran",
-      "ano": 2025,
-      "duracion": 104,
-      "filmId": "HO00009789",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00009789?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009789&cinemas=003",
-      "sinopsis": "La cinta sigue a la directora Bani Khoshnoudi, desterrada de Irán tras la prohibición de su película sobre el Movimiento Verde en 2009. En este documental, sumamente personal y político, la cineasta rompe el silencio familiar sobre la desaparición y ejecución de su prima, hecho que ocurrió durante las purgas de prisiones políticas en 1988. Khoshnoudi entrelaza, mediante fragmentos de su vida en Teherán, recuerdos privados con relatos públicos de resistencia y desapariciones forzadas. Punto de fuga desborda los límites de una narración convencional; combina imágenes de archivo y de su acervo familiar y diarios de filmación, explorando las huellas del exilio, la memoria y la violencia del régimen iraní.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "GHjlfhd58r0",
-      "trailers": [
-        "GHjlfhd58r0"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": null,
-      "publicoFuente": null,
-      "resenas": [],
-      "urlImdb": null,
-      "imdbId": null,
-      "tmdbId": 1824100,
-      "votos": 0
-    },
-    "HO00010213": {
-      "titulo": "Salvación",
-      "tituloOriginal": "Kurtuluş",
-      "director": "Emin Alper",
-      "pais": "Turquía-Francia-Países Bajos-Grecia, Suiza, Arabia Saudita",
-      "ano": 2026,
-      "duracion": 120,
-      "filmId": "HO00010213",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010213?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010213&cinemas=003",
-      "sinopsis": "En un pueblo en las montañas de Turquía, el regreso de un clan exiliado reaviva un conflicto territorial que lleva décadas sin resolverse. Mesut, hermano del líder actual, es atormentado por sueños que considera proféticos y busca proclamarse como el nuevo sheikh, desafiando así el liderazgo de su hermano y provocando temor dentro de la comunidad. Con una destacada dirección de fotografía, Salvación retrata cómo el hambre de poder crea circunstancias donde el territorio se vuelve un lugar en el que nadie está seguro, o salvado.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "j12wHIPPggY",
-      "trailers": [
-        "j12wHIPPggY",
-        "PZc7uApZS_M",
-        "N42W3jfIuBY"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 6.8,
-      "publicoFuente": "IMDb",
-      "resenas": [],
-      "urlImdb": "https://www.imdb.com/title/tt36472181/",
-      "imdbId": "tt36472181",
-      "tmdbId": 1401106,
-      "votos": 1273
-    },
     "HO00010395": {
       "titulo": "¡Behemoth! Una vida en piezas",
       "tituloOriginal": "¡Behemoth!",
@@ -369,6 +256,35 @@
       "imdbId": "tt37952580",
       "tmdbId": 1602021,
       "votos": 18
+    },
+    "HO00010398": {
+      "titulo": "Josephine. Fragmentos de un crimen",
+      "tituloOriginal": "Josephine",
+      "director": "Beth de Araújo",
+      "pais": "Estados Unidos",
+      "ano": 2025,
+      "duracion": 119,
+      "filmId": "HO00010398",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010398?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010398&cinemas=002",
+      "sinopsis": "A través de un entorno claustrofóbico, la cineasta Beth de Araújo desarrolla en su segundo largometraje una vivencia profundamente traumática que vivió. La historia sigue a la pequeña Josephine de ocho años, quien una mañana sale a pasear junto a su padre, sin imaginar que se volverá testigo de la agresión sexual que sufre una corredora de la zona. A partir de este momento Josephine cambiará radicalmente su manera de entender el mundo y tendrá que atravesar junto a sus padres un complejo proceso de sanación.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "esMsU5a9o8o",
+      "trailers": [
+        "esMsU5a9o8o",
+        "d7NLG3IfowQ",
+        "K32NPBLpqZI"
+      ],
+      "trailerFuente": "TMDB",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 8,
+      "publicoFuente": "IMDb",
+      "resenas": [],
+      "urlImdb": "https://www.imdb.com/title/tt32321285/",
+      "imdbId": "tt32321285",
+      "tmdbId": 1299329,
+      "votos": 2604
     },
     "HO00008662": {
       "titulo": "La eterna adolescente",
@@ -937,6 +853,34 @@
       "tmdbId": 1329673,
       "votos": 585
     },
+    "HO00010305": {
+      "titulo": "Frío metal",
+      "tituloOriginal": "Frío Metal",
+      "director": "Clemente Castor",
+      "pais": "México",
+      "ano": 2025,
+      "duracion": 105,
+      "filmId": "HO00010305",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010305?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010305&cinemas=003",
+      "sinopsis": "Dos hermanos viven al oriente de la Ciudad de México. Mario despierta sin recuerdos de su vida anterior. Conoce a Lázaro, quien le enseña cómo entrar en los cuerpos de otras personas a través de agujeros dentro de la tierra. El espacio que transita se distorsiona y su piel comienza a quebrarse junto al paisaje",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "MExOZALJ1ZY",
+      "trailers": [
+        "MExOZALJ1ZY",
+        "Oqgr8_nI1og"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 7.3,
+      "publicoFuente": "IMDb",
+      "resenas": [],
+      "urlImdb": "https://www.imdb.com/title/tt32799258/",
+      "imdbId": "tt32799258",
+      "tmdbId": 1493018,
+      "votos": 32
+    },
     "HO00010399": {
       "titulo": "La cena",
       "tituloOriginal": null,
@@ -1177,6 +1121,33 @@
       "tmdbId": 1755291,
       "votos": 11304
     },
+    "HO00009789": {
+      "titulo": "Punto de fuga",
+      "tituloOriginal": "Noghteh-e-Goriz",
+      "director": "Bani Khoshnoudi",
+      "pais": "Iran",
+      "ano": 2025,
+      "duracion": 104,
+      "filmId": "HO00009789",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00009789?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009789&cinemas=003",
+      "sinopsis": "La cinta sigue a la directora Bani Khoshnoudi, desterrada de Irán tras la prohibición de su película sobre el Movimiento Verde en 2009. En este documental, sumamente personal y político, la cineasta rompe el silencio familiar sobre la desaparición y ejecución de su prima, hecho que ocurrió durante las purgas de prisiones políticas en 1988. Khoshnoudi entrelaza, mediante fragmentos de su vida en Teherán, recuerdos privados con relatos públicos de resistencia y desapariciones forzadas. Punto de fuga desborda los límites de una narración convencional; combina imágenes de archivo y de su acervo familiar y diarios de filmación, explorando las huellas del exilio, la memoria y la violencia del régimen iraní.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "GHjlfhd58r0",
+      "trailers": [
+        "GHjlfhd58r0"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": null,
+      "publicoFuente": null,
+      "resenas": [],
+      "urlImdb": null,
+      "imdbId": null,
+      "tmdbId": 1824100,
+      "votos": 0
+    },
     "HO00007898": {
       "titulo": "Río de Sapos",
       "tituloOriginal": "Río de sapos",
@@ -1203,6 +1174,35 @@
       "imdbId": null,
       "tmdbId": 1294943,
       "votos": 1
+    },
+    "HO00010213": {
+      "titulo": "Salvación",
+      "tituloOriginal": "Kurtuluş",
+      "director": "Emin Alper",
+      "pais": "Turquía-Francia-Países Bajos-Grecia, Suiza, Arabia Saudita",
+      "ano": 2026,
+      "duracion": 120,
+      "filmId": "HO00010213",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010213?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010213&cinemas=003",
+      "sinopsis": "En un pueblo en las montañas de Turquía, el regreso de un clan exiliado reaviva un conflicto territorial que lleva décadas sin resolverse. Mesut, hermano del líder actual, es atormentado por sueños que considera proféticos y busca proclamarse como el nuevo sheikh, desafiando así el liderazgo de su hermano y provocando temor dentro de la comunidad. Con una destacada dirección de fotografía, Salvación retrata cómo el hambre de poder crea circunstancias donde el territorio se vuelve un lugar en el que nadie está seguro, o salvado.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "j12wHIPPggY",
+      "trailers": [
+        "j12wHIPPggY",
+        "PZc7uApZS_M",
+        "N42W3jfIuBY"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 6.8,
+      "publicoFuente": "IMDb",
+      "resenas": [],
+      "urlImdb": "https://www.imdb.com/title/tt36472181/",
+      "imdbId": "tt36472181",
+      "tmdbId": 1401106,
+      "votos": 1273
     },
     "HO00010058": {
       "titulo": "Tierra de mi padre",
@@ -1367,45 +1367,6 @@
     }
   },
   "funciones": [
-    {
-      "sede": "003",
-      "fecha": "2026-12-15",
-      "pelicula": "HO00010305",
-      "sala": "Sala 7",
-      "horarios": [
-        "21:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-15",
-      "pelicula": "HO00010398",
-      "sala": "Sala 1",
-      "horarios": [
-        "18:30",
-        "21:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-15",
-      "pelicula": "HO00009789",
-      "sala": "Sala 5",
-      "horarios": [
-        "16:30",
-        "21:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-15",
-      "pelicula": "HO00010213",
-      "sala": "Sala 9",
-      "horarios": [
-        "18:30",
-        "21:00"
-      ]
-    },
     {
       "sede": "002",
       "fecha": "2026-12-15",
@@ -2611,6 +2572,45 @@
       "horarios": [
         "14:50",
         "20:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-15",
+      "pelicula": "HO00010305",
+      "sala": "Sala 7",
+      "horarios": [
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-15",
+      "pelicula": "HO00010398",
+      "sala": "Sala 1",
+      "horarios": [
+        "18:30",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-15",
+      "pelicula": "HO00009789",
+      "sala": "Sala 5",
+      "horarios": [
+        "16:30",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-15",
+      "pelicula": "HO00010213",
+      "sala": "Sala 9",
+      "horarios": [
+        "18:30",
+        "21:00"
       ]
     },
     {
