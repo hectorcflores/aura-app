@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-17T15:52:02.441Z",
+  "generadoEn": "2026-12-17T19:06:47.543Z",
   "hoy": "2026-12-17",
   "sedes": [
     {
@@ -19,7 +19,13 @@
     }
   ],
   "fechas": [
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
   ],
   "peliculas": {
     "HO00010393": {
@@ -1302,6 +1308,196 @@
       "imdbId": "tt2056785",
       "tmdbId": 791523,
       "votos": 44736
+    },
+    "HO00010400": {
+      "titulo": "Diamantes",
+      "tituloOriginal": "Diamanti",
+      "director": "Ferzan Özpetek",
+      "pais": "Italia",
+      "ano": 2024,
+      "duracion": 135,
+      "filmId": "HO00010400",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010400?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010400&cinemas=003",
+      "sinopsis": "Un director convoca a una comida a sus actrices favoritas, con las que ha trabajado y a las que ha amado. Quiere hacer una película sobre ellas, autobiográfica y ambientada en un prestigioso taller de costura de cine en la Roma de los años 70, dirigido y poblado por mujeres, con sus problemas y alegrías. Dirigida por Ferzan Özpetek, Diamantes es una película apasionada y exuberante que rinde un emotivo homenaje al universo femenino, la memoria y el trabajo artesanal que hay detrás de cada película.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "7_p3OgR0QdE",
+      "trailers": [
+        "7_p3OgR0QdE",
+        "RIgEL2SgKxo",
+        "S8CM6NL4rs8",
+        "nlahF4nhjG8",
+        "BuzzzII3LcU"
+      ],
+      "trailerFuente": "TMDB",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 6.7,
+      "publicoFuente": "IMDb",
+      "resenas": [
+        {
+          "texto": "Ferzen Özpetek convenes a selection of people he hopes to cast in his latest (this) film, and after plying them with a fine lunch and plenty of vino, they are given a draft script to read…",
+          "autor": "CinemaSerf",
+          "url": "https://www.themoviedb.org/review/69eb293cafbf1b3c8702833b"
+        }
+      ],
+      "urlImdb": "https://www.imdb.com/title/tt32810496/",
+      "imdbId": "tt32810496",
+      "tmdbId": 1299046,
+      "votos": 2985
+    },
+    "HO00010409": {
+      "titulo": "Duna: parte tres",
+      "tituloOriginal": "DUNE",
+      "director": "DENIS VILLENEUVE",
+      "pais": "Estados Unidos",
+      "ano": 2026,
+      "duracion": 150,
+      "filmId": "HO00010409",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010409?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010409&cinemas=003",
+      "sinopsis": "Duna: Parte Tres se desarrolla casi dos décadas después de que Paul Atreides tomara el control del Imperio. Ahora, convertido en un emperador despiadado, Paul deberá enfrentar las consecuencias de su reinado mientras viejos aliados regresan, surgen nuevas y aterradoras amenazas y la traición acecha en cada sombra. Atormentado por visiones del colapso imperial y por la reaparición de su amor perdido hace mucho tiempo, Paul se ve arrastrado a una conspiración de enormes proporciones, con Chani en el centro del misterio que comienza a revelarse. Mientras sus enemigos se acercan, Paul deberá enfrentar el verdadero costo del poder y el destino de quienes más ama.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": null,
+      "trailers": [],
+      "trailerFuente": null,
+      "critica": null,
+      "criticaFuente": null,
+      "publico": null,
+      "publicoFuente": null,
+      "resenas": [],
+      "urlImdb": null,
+      "imdbId": null,
+      "tmdbId": 1811898,
+      "votos": 0
+    },
+    "HO00010255": {
+      "titulo": "Lumière ¡La aventura continúa!",
+      "tituloOriginal": "Lumière",
+      "director": "Thierry Frémaux",
+      "pais": "Francia",
+      "ano": 2024,
+      "duracion": 103,
+      "filmId": "HO00010255",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010255?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010255&cinemas=003",
+      "sinopsis": "Thierry Frémaux, director artístico del Festival de Cannes y director del Instituto Lumière de Lyon, ha pasado gran parte de su vida enfocado en la recuperación y restauración de las vistas de los hermanos Lumière. En 2017 presentó su largometraje ¡Lumière! Comienza la aventura, donde se conjuntaban más de 150 películas restauradas y guiadas por un hilo narrativo a partir del cual conocíamos un poco más a profundidad sobre las obras. Siete años después, regresa a su ardua tarea de recuperación de la obra de los Lumière con otro largometraje, más filosófico que el primero, donde cuestiona la imagen del autor, el peso de las primeras películas de estos célebres hermanos franceses y presenta una serie de divagaciones ensayísticas sobre la composición de la imagen, del movimiento y del cine.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "GanHIpea5L0",
+      "trailers": [
+        "GanHIpea5L0",
+        "RQVOZ1BcXnY",
+        "Aw37Q6zmUYk"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 7.7,
+      "publicoFuente": "IMDb",
+      "resenas": [],
+      "urlImdb": "https://www.imdb.com/title/tt10323412/",
+      "imdbId": "tt10323412",
+      "tmdbId": 639590,
+      "votos": 417
+    },
+    "HO00009857": {
+      "titulo": "Muña Muña",
+      "tituloOriginal": null,
+      "director": "Paula Morel Kristof",
+      "pais": "Argentina",
+      "ano": 2025,
+      "duracion": 72,
+      "filmId": "HO00009857",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00009857?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009857&cinemas=003",
+      "sinopsis": "Olga tiene 60 años, es una enfermera y madre soltera, trabaja sin descanso para financiar los estudios de su hijo Rubén en el extranjero. Un día conoce a un turista francés más joven que despierta en ella sentimientos que creía olvidados. La muña, planta tucumana vinculada al amor, da nombre a la ópera prima de Paula Morel Kristof, un filme que retrata el viaje de una mujer atrapada entre el deber materno y las contradicciones de su propio deseo, mientras redescubre el romance en la madurez.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": null,
+      "trailers": [],
+      "trailerFuente": null,
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 7.4,
+      "publicoFuente": "IMDb",
+      "resenas": [],
+      "urlImdb": "https://www.imdb.com/title/tt33889095/",
+      "imdbId": "tt33889095",
+      "tmdbId": 1339364,
+      "votos": 14
+    },
+    "HO00009716": {
+      "titulo": "De regreso a casa",
+      "tituloOriginal": "Aiskótáhkapiyaaya",
+      "director": "Daniel Glick",
+      "pais": "Ivan MacDonald, Ivy MacDonald, Estados Unidos",
+      "ano": 2024,
+      "duracion": 85,
+      "filmId": "HO00009716",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00009716?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009716&cinemas=001",
+      "sinopsis": "Tras la alarmante reducción del número de bisontes americanos en el siglo XIX, este documental narrado por la actriz Lily Gladstone explora los esfuerzos de la comunidad blackfoot por reincorporar a este majestuoso ser en sus tierras ancestrales. Más que un proyecto de conservación ecológica, el filme retrata la restitución de un pilar fundamental para la identidad y cosmovisión de este pueblo y da voz a un grupo resiliente decidido a preservar sus tradiciones frente a las adversidades históricas.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "JyiTmnjoInA",
+      "trailers": [
+        "JyiTmnjoInA"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 8.4,
+      "publicoFuente": "IMDb",
+      "resenas": [],
+      "urlImdb": "https://www.imdb.com/title/tt20255504/",
+      "imdbId": "tt20255504",
+      "tmdbId": 1230140,
+      "votos": 92
+    },
+    "HO00010401": {
+      "titulo": "Palestina 36",
+      "tituloOriginal": "Palestine 36",
+      "director": "Annemarie Jacir",
+      "pais": "Palestina-Reino Unido-Francia-Dinamarca-Noruega-Catar-Arabia Saudita-Jordania-Emiratos Árabes Unidos",
+      "ano": 2025,
+      "duracion": 119,
+      "filmId": "HO00010401",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010401?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010401&cinemas=001",
+      "sinopsis": "¿Qué tan grande es la deuda histórica? Palestina 36, de la cineasta Annemarie Jacir, está ambientada durante la Gran Revuelta Árabe de 1936 contra el Mandato británico en Palestina. A través de la memoria histórica, la resistencia y las heridas de un pueblo, la película nos acerca a una realidad marcada por el despojo, la violencia y la lucha constante por conservar la identidad y el derecho a existir. La directora crea así una denuncia a la historia pues, aunque han pasado 90 años desde aquellos acontecimientos, no pueden entenderse como un episodio aislado, sino como parte de un proceso histórico cuyas consecuencias siguen atravesando la vida de millones de palestinos.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "MbJ9QYYJQlk",
+      "trailers": [
+        "MbJ9QYYJQlk",
+        "f8XUZZ2xsls",
+        "14H4J8bewDY",
+        "H2sRCNXtIrw",
+        "wWtwnae_5UI"
+      ],
+      "trailerFuente": "TMDB",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 7.4,
+      "publicoFuente": "IMDb",
+      "resenas": [
+        {
+          "texto": "With the British Empire trying to reconcile it’s own Palestinian agenda with those of the indigenous cotton farmers and a burgeoning, homeless, Jewish population arriving with expectations…",
+          "autor": "CinemaSerf",
+          "url": "https://www.themoviedb.org/review/69280ea87485f78501a75d57"
+        },
+        {
+          "texto": "By Oren Kessler, author of the book 'Palestine 1936' I have a number of quarrels with this film but I’ve limited myself to three of its most egregious failings: The utter distortion of how…",
+          "autor": "Puffypoofy",
+          "url": "https://www.themoviedb.org/review/6970aab668b90dd9fd26f0c1"
+        },
+        {
+          "texto": "It is difficult to imagine that it's been about 90 years since the events depicted in this landmark historical film, yet the evil Zionist acts depicted in it have only gotten more evil, in…",
+          "autor": "druscilla_of_old",
+          "url": "https://www.themoviedb.org/review/6aa688f577ac7180e5ecbcf7"
+        }
+      ],
+      "urlImdb": "https://www.imdb.com/title/tt29271622/",
+      "imdbId": "tt29271622",
+      "tmdbId": 1432596,
+      "votos": 8839
     }
   },
   "funciones": [
@@ -1825,6 +2021,3130 @@
       "horarios": [
         "14:50",
         "20:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010393",
+      "sala": "Sala 6",
+      "horarios": [
+        "14:00",
+        "18:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010267",
+      "sala": "Sala 9",
+      "horarios": [
+        "18:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010175",
+      "sala": "Sala 8",
+      "horarios": [
+        "20:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00009552",
+      "sala": "Sala 4",
+      "horarios": [
+        "20:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00009528",
+      "sala": "Sala 5",
+      "horarios": [
+        "18:45"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010400",
+      "sala": "Sala 3",
+      "horarios": [
+        "18:00",
+        "20:45"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010409",
+      "sala": "Sala 1",
+      "horarios": [
+        "17:00",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010410",
+      "sala": "Sala 9",
+      "horarios": [
+        "14:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010394",
+      "sala": "Sala 9",
+      "horarios": [
+        "16:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00009609",
+      "sala": "Sala 4",
+      "horarios": [
+        "15:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010305",
+      "sala": "Sala 7",
+      "horarios": [
+        "18:45"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010398",
+      "sala": "Sala 7",
+      "horarios": [
+        "14:00",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010399",
+      "sala": "Sala 10",
+      "horarios": [
+        "16:00",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00008662",
+      "sala": "Sala 7",
+      "horarios": [
+        "16:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010122",
+      "sala": "Sala 2",
+      "horarios": [
+        "14:45"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010255",
+      "sala": "Sala 9",
+      "horarios": [
+        "20:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010271",
+      "sala": "Sala 10",
+      "horarios": [
+        "18:15"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010270",
+      "sala": "Sala 8",
+      "horarios": [
+        "14:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00009482",
+      "sala": "Sala 1",
+      "horarios": [
+        "15:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010363",
+      "sala": "Sala 10",
+      "horarios": [
+        "14:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010151",
+      "sala": "Sala 2",
+      "horarios": [
+        "17:30",
+        "20:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00009857",
+      "sala": "Sala 8",
+      "horarios": [
+        "16:30",
+        "18:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010241",
+      "sala": "Sala 5",
+      "horarios": [
+        "14:15",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00009789",
+      "sala": "Sala 5",
+      "horarios": [
+        "16:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00007898",
+      "sala": "Sala 6",
+      "horarios": [
+        "16:00",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010213",
+      "sala": "Sala 4",
+      "horarios": [
+        "18:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010348",
+      "sala": "Sala 3",
+      "horarios": [
+        "15:15"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010395",
+      "sala": "Sala 1",
+      "horarios": [
+        "14:00",
+        "16:30",
+        "19:05"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00009716",
+      "sala": null,
+      "horarios": [
+        "13:00",
+        "16:00",
+        "18:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010396",
+      "sala": "Sala 7",
+      "horarios": [
+        "15:50",
+        "19:45"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010409",
+      "sala": "Sala 8",
+      "horarios": [
+        "13:05",
+        "16:00",
+        "19:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010410",
+      "sala": "Sala 6",
+      "horarios": [
+        "13:35",
+        "15:10"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010394",
+      "sala": "Sala 6",
+      "horarios": [
+        "16:40",
+        "18:15",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00008732",
+      "sala": "Sala 5",
+      "horarios": [
+        "13:00",
+        "15:00",
+        "17:10",
+        "19:10"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010399",
+      "sala": "Sala 2",
+      "horarios": [
+        "13:15",
+        "15:25",
+        "17:40",
+        "19:50"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00009482",
+      "sala": "Sala 7",
+      "horarios": [
+        "14:00",
+        "18:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010151",
+      "sala": "Sala 3",
+      "horarios": [
+        "13:25",
+        "16:15",
+        "19:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010401",
+      "sala": "Sala 4",
+      "horarios": [
+        "14:30",
+        "17:00",
+        "19:30"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010395",
+      "sala": "Sala 7",
+      "horarios": [
+        "13:00",
+        "15:30",
+        "18:00",
+        "20:40"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010396",
+      "sala": "Sala 8",
+      "horarios": [
+        "14:10",
+        "16:10",
+        "18:10",
+        "20:10"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010273",
+      "sala": "Sala 5",
+      "horarios": [
+        "13:50",
+        "15:50",
+        "17:50",
+        "19:50"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010409",
+      "sala": "Sala 12",
+      "horarios": [
+        "14:00",
+        "17:00",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010410",
+      "sala": "Sala 4",
+      "horarios": [
+        "15:00",
+        "18:40"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010394",
+      "sala": "Sala 4",
+      "horarios": [
+        "13:20",
+        "16:40",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010184",
+      "sala": "Sala 11",
+      "horarios": [
+        "14:30",
+        "16:20",
+        "18:30",
+        "20:20"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010398",
+      "sala": "Sala 1",
+      "horarios": [
+        "14:20",
+        "16:40",
+        "19:00"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00008662",
+      "sala": "Sala 6",
+      "horarios": [
+        "13:40",
+        "16:00",
+        "18:20",
+        "20:30"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00009309",
+      "sala": "Sala 2",
+      "horarios": [
+        "13:10",
+        "15:10",
+        "17:10",
+        "19:10"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010270",
+      "sala": "Sala 9",
+      "horarios": [
+        "14:50",
+        "16:50",
+        "18:50",
+        "20:50"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00009482",
+      "sala": "Sala 3",
+      "horarios": [
+        "13:30",
+        "15:30",
+        "17:30",
+        "19:30"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-18",
+      "pelicula": "HO00010401",
+      "sala": "Sala 10",
+      "horarios": [
+        "14:40",
+        "17:20",
+        "19:40"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010393",
+      "sala": "Sala 6",
+      "horarios": [
+        "14:00",
+        "18:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010267",
+      "sala": "Sala 9",
+      "horarios": [
+        "18:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010175",
+      "sala": "Sala 8",
+      "horarios": [
+        "20:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00009552",
+      "sala": "Sala 4",
+      "horarios": [
+        "20:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00009528",
+      "sala": "Sala 5",
+      "horarios": [
+        "18:45"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010400",
+      "sala": "Sala 3",
+      "horarios": [
+        "18:00",
+        "20:45"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010409",
+      "sala": "Sala 1",
+      "horarios": [
+        "17:00",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010410",
+      "sala": "Sala 9",
+      "horarios": [
+        "14:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010394",
+      "sala": "Sala 9",
+      "horarios": [
+        "16:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00009609",
+      "sala": "Sala 4",
+      "horarios": [
+        "15:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010305",
+      "sala": "Sala 7",
+      "horarios": [
+        "18:45"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010398",
+      "sala": "Sala 7",
+      "horarios": [
+        "14:00",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010399",
+      "sala": "Sala 10",
+      "horarios": [
+        "16:00",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00008662",
+      "sala": "Sala 7",
+      "horarios": [
+        "16:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010122",
+      "sala": "Sala 2",
+      "horarios": [
+        "12:30",
+        "14:45"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010255",
+      "sala": "Sala 9",
+      "horarios": [
+        "20:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010271",
+      "sala": "Sala 10",
+      "horarios": [
+        "18:15"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010270",
+      "sala": "Sala 8",
+      "horarios": [
+        "12:30",
+        "14:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00009482",
+      "sala": "Sala 1",
+      "horarios": [
+        "13:00",
+        "15:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010269",
+      "sala": "Sala 10",
+      "horarios": [
+        "12:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010363",
+      "sala": "Sala 10",
+      "horarios": [
+        "14:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010151",
+      "sala": "Sala 2",
+      "horarios": [
+        "17:30",
+        "20:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00009857",
+      "sala": "Sala 8",
+      "horarios": [
+        "16:30",
+        "18:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010241",
+      "sala": "Sala 5",
+      "horarios": [
+        "14:15",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00009789",
+      "sala": "Sala 5",
+      "horarios": [
+        "16:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00007898",
+      "sala": "Sala 6",
+      "horarios": [
+        "16:00",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010213",
+      "sala": "Sala 4",
+      "horarios": [
+        "18:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010348",
+      "sala": "Sala 3",
+      "horarios": [
+        "12:00",
+        "15:15"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010395",
+      "sala": "Sala 1",
+      "horarios": [
+        "14:00",
+        "16:30",
+        "19:05"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00009716",
+      "sala": null,
+      "horarios": [
+        "13:00",
+        "16:00",
+        "18:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010396",
+      "sala": "Sala 7",
+      "horarios": [
+        "14:15",
+        "18:30"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010409",
+      "sala": "Sala 8",
+      "horarios": [
+        "13:05",
+        "16:00",
+        "19:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010410",
+      "sala": "Sala 6",
+      "horarios": [
+        "12:00",
+        "13:35"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010394",
+      "sala": "Sala 6",
+      "horarios": [
+        "15:10",
+        "16:40",
+        "18:15",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00008732",
+      "sala": "Sala 5",
+      "horarios": [
+        "13:00",
+        "15:00",
+        "17:10",
+        "19:10"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010399",
+      "sala": "Sala 2",
+      "horarios": [
+        "13:15",
+        "15:25",
+        "17:40",
+        "19:50"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00009482",
+      "sala": "Sala 7",
+      "horarios": [
+        "12:15",
+        "16:15"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010151",
+      "sala": "Sala 3",
+      "horarios": [
+        "13:25",
+        "16:15",
+        "19:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010401",
+      "sala": "Sala 4",
+      "horarios": [
+        "12:10",
+        "14:30",
+        "17:00",
+        "19:30"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010395",
+      "sala": "Sala 7",
+      "horarios": [
+        "13:00",
+        "15:30",
+        "18:00",
+        "20:40"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010396",
+      "sala": "Sala 8",
+      "horarios": [
+        "12:10",
+        "14:10",
+        "16:10",
+        "18:10",
+        "20:10"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010273",
+      "sala": "Sala 5",
+      "horarios": [
+        "11:50",
+        "13:50",
+        "15:50",
+        "17:50",
+        "19:50"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010409",
+      "sala": "Sala 12",
+      "horarios": [
+        "11:00",
+        "14:00",
+        "17:00",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010410",
+      "sala": "Sala 4",
+      "horarios": [
+        "11:40",
+        "15:00",
+        "18:40"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010394",
+      "sala": "Sala 4",
+      "horarios": [
+        "13:20",
+        "16:40",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010184",
+      "sala": "Sala 11",
+      "horarios": [
+        "12:30",
+        "14:30",
+        "16:20",
+        "18:30",
+        "20:20"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010398",
+      "sala": "Sala 1",
+      "horarios": [
+        "12:00",
+        "14:20",
+        "16:40",
+        "19:00"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00008662",
+      "sala": "Sala 6",
+      "horarios": [
+        "11:20",
+        "13:40",
+        "16:00",
+        "18:20",
+        "20:30"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00009309",
+      "sala": "Sala 2",
+      "horarios": [
+        "11:10",
+        "13:10",
+        "15:10",
+        "17:10",
+        "19:10"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010270",
+      "sala": "Sala 9",
+      "horarios": [
+        "12:50",
+        "14:50",
+        "16:50",
+        "18:50",
+        "20:50"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00009482",
+      "sala": "Sala 3",
+      "horarios": [
+        "11:30",
+        "13:30",
+        "15:30",
+        "17:30",
+        "19:30"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-19",
+      "pelicula": "HO00010401",
+      "sala": "Sala 10",
+      "horarios": [
+        "12:20",
+        "14:40",
+        "17:20",
+        "19:40"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010393",
+      "sala": "Sala 6",
+      "horarios": [
+        "14:00",
+        "18:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010267",
+      "sala": "Sala 9",
+      "horarios": [
+        "18:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010175",
+      "sala": "Sala 8",
+      "horarios": [
+        "20:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00009552",
+      "sala": "Sala 4",
+      "horarios": [
+        "20:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00009528",
+      "sala": "Sala 5",
+      "horarios": [
+        "18:45"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010400",
+      "sala": "Sala 3",
+      "horarios": [
+        "18:00",
+        "20:45"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010409",
+      "sala": "Sala 1",
+      "horarios": [
+        "17:00",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010410",
+      "sala": "Sala 9",
+      "horarios": [
+        "14:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010394",
+      "sala": "Sala 9",
+      "horarios": [
+        "16:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00009609",
+      "sala": "Sala 4",
+      "horarios": [
+        "15:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010305",
+      "sala": "Sala 7",
+      "horarios": [
+        "18:45"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010398",
+      "sala": "Sala 7",
+      "horarios": [
+        "14:00",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010399",
+      "sala": "Sala 10",
+      "horarios": [
+        "16:00",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00008662",
+      "sala": "Sala 7",
+      "horarios": [
+        "16:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010122",
+      "sala": "Sala 2",
+      "horarios": [
+        "12:30",
+        "14:45"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010255",
+      "sala": "Sala 9",
+      "horarios": [
+        "20:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010271",
+      "sala": "Sala 10",
+      "horarios": [
+        "18:15"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010270",
+      "sala": "Sala 8",
+      "horarios": [
+        "12:30",
+        "14:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00009482",
+      "sala": "Sala 1",
+      "horarios": [
+        "13:00",
+        "15:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010269",
+      "sala": "Sala 10",
+      "horarios": [
+        "12:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010363",
+      "sala": "Sala 10",
+      "horarios": [
+        "14:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010151",
+      "sala": "Sala 2",
+      "horarios": [
+        "17:30",
+        "20:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00009857",
+      "sala": "Sala 8",
+      "horarios": [
+        "16:30",
+        "18:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010241",
+      "sala": "Sala 5",
+      "horarios": [
+        "14:15",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00009789",
+      "sala": "Sala 5",
+      "horarios": [
+        "16:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00007898",
+      "sala": "Sala 6",
+      "horarios": [
+        "16:00",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010213",
+      "sala": "Sala 4",
+      "horarios": [
+        "18:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010348",
+      "sala": "Sala 3",
+      "horarios": [
+        "12:00",
+        "15:15"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010395",
+      "sala": "Sala 1",
+      "horarios": [
+        "14:00",
+        "16:30",
+        "19:05"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00009716",
+      "sala": null,
+      "horarios": [
+        "13:00",
+        "16:00",
+        "18:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010396",
+      "sala": "Sala 7",
+      "horarios": [
+        "14:15",
+        "18:30"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010409",
+      "sala": "Sala 8",
+      "horarios": [
+        "13:05",
+        "16:00",
+        "19:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010410",
+      "sala": "Sala 6",
+      "horarios": [
+        "12:00",
+        "13:35"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010394",
+      "sala": "Sala 6",
+      "horarios": [
+        "15:10",
+        "16:40",
+        "18:15",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00008732",
+      "sala": "Sala 5",
+      "horarios": [
+        "13:00",
+        "15:00",
+        "17:10",
+        "19:10"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010399",
+      "sala": "Sala 2",
+      "horarios": [
+        "13:15",
+        "15:25",
+        "17:40",
+        "19:50"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00009482",
+      "sala": "Sala 7",
+      "horarios": [
+        "12:15",
+        "16:15"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010151",
+      "sala": "Sala 3",
+      "horarios": [
+        "13:25",
+        "16:15",
+        "19:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010401",
+      "sala": "Sala 4",
+      "horarios": [
+        "12:10",
+        "14:30",
+        "17:00",
+        "19:30"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010395",
+      "sala": "Sala 7",
+      "horarios": [
+        "13:00",
+        "15:30",
+        "18:00",
+        "20:40"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010396",
+      "sala": "Sala 8",
+      "horarios": [
+        "12:10",
+        "14:10",
+        "16:10",
+        "18:10",
+        "20:10"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010273",
+      "sala": "Sala 5",
+      "horarios": [
+        "11:50",
+        "13:50",
+        "15:50",
+        "17:50",
+        "19:50"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010409",
+      "sala": "Sala 12",
+      "horarios": [
+        "11:00",
+        "14:00",
+        "17:00",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010410",
+      "sala": "Sala 4",
+      "horarios": [
+        "11:40",
+        "15:00",
+        "18:40"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010394",
+      "sala": "Sala 4",
+      "horarios": [
+        "13:20",
+        "16:40",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010184",
+      "sala": "Sala 11",
+      "horarios": [
+        "12:30",
+        "14:30",
+        "16:20",
+        "18:30",
+        "20:20"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010398",
+      "sala": "Sala 1",
+      "horarios": [
+        "12:00",
+        "14:20",
+        "16:40",
+        "19:00"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00008662",
+      "sala": "Sala 6",
+      "horarios": [
+        "11:20",
+        "13:40",
+        "16:00",
+        "18:20",
+        "20:30"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00009309",
+      "sala": "Sala 2",
+      "horarios": [
+        "11:10",
+        "13:10",
+        "15:10",
+        "17:10",
+        "19:10"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010270",
+      "sala": "Sala 9",
+      "horarios": [
+        "12:50",
+        "14:50",
+        "16:50",
+        "18:50",
+        "20:50"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00009482",
+      "sala": "Sala 3",
+      "horarios": [
+        "11:30",
+        "13:30",
+        "15:30",
+        "17:30",
+        "19:30"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-20",
+      "pelicula": "HO00010401",
+      "sala": "Sala 10",
+      "horarios": [
+        "12:20",
+        "14:40",
+        "17:20",
+        "19:40"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010393",
+      "sala": "Sala 6",
+      "horarios": [
+        "14:00",
+        "18:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010267",
+      "sala": "Sala 9",
+      "horarios": [
+        "18:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010175",
+      "sala": "Sala 8",
+      "horarios": [
+        "20:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00009552",
+      "sala": "Sala 4",
+      "horarios": [
+        "20:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00009528",
+      "sala": "Sala 5",
+      "horarios": [
+        "18:45"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010400",
+      "sala": "Sala 3",
+      "horarios": [
+        "18:00",
+        "20:45"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010409",
+      "sala": "Sala 1",
+      "horarios": [
+        "17:00",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010394",
+      "sala": "Sala 9",
+      "horarios": [
+        "16:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00009609",
+      "sala": "Sala 4",
+      "horarios": [
+        "15:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010305",
+      "sala": "Sala 7",
+      "horarios": [
+        "18:45"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010398",
+      "sala": "Sala 7",
+      "horarios": [
+        "14:00",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010399",
+      "sala": "Sala 10",
+      "horarios": [
+        "16:00",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00008662",
+      "sala": "Sala 7",
+      "horarios": [
+        "16:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010122",
+      "sala": "Sala 2",
+      "horarios": [
+        "14:45"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010255",
+      "sala": "Sala 9",
+      "horarios": [
+        "20:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010271",
+      "sala": "Sala 10",
+      "horarios": [
+        "18:15"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010270",
+      "sala": "Sala 8",
+      "horarios": [
+        "14:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00009482",
+      "sala": "Sala 1",
+      "horarios": [
+        "15:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010363",
+      "sala": "Sala 10",
+      "horarios": [
+        "14:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010151",
+      "sala": "Sala 2",
+      "horarios": [
+        "17:30",
+        "20:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00009857",
+      "sala": "Sala 8",
+      "horarios": [
+        "16:30",
+        "18:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010241",
+      "sala": "Sala 5",
+      "horarios": [
+        "14:15",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00009789",
+      "sala": "Sala 5",
+      "horarios": [
+        "16:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00007898",
+      "sala": "Sala 6",
+      "horarios": [
+        "16:00",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010213",
+      "sala": "Sala 4",
+      "horarios": [
+        "18:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010348",
+      "sala": "Sala 3",
+      "horarios": [
+        "15:15"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010395",
+      "sala": "Sala 1",
+      "horarios": [
+        "14:00",
+        "16:30",
+        "19:05"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010396",
+      "sala": "Sala 7",
+      "horarios": [
+        "15:50",
+        "19:45"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010409",
+      "sala": "Sala 8",
+      "horarios": [
+        "13:05",
+        "16:00",
+        "19:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010410",
+      "sala": "Sala 6",
+      "horarios": [
+        "13:35",
+        "15:10"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010394",
+      "sala": "Sala 6",
+      "horarios": [
+        "16:40",
+        "18:15",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00008732",
+      "sala": "Sala 5",
+      "horarios": [
+        "13:00",
+        "15:00",
+        "17:10",
+        "19:10"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010399",
+      "sala": "Sala 2",
+      "horarios": [
+        "13:15",
+        "15:25",
+        "17:40",
+        "19:50"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00009482",
+      "sala": "Sala 7",
+      "horarios": [
+        "14:00",
+        "18:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010151",
+      "sala": "Sala 3",
+      "horarios": [
+        "13:25",
+        "16:15",
+        "19:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010401",
+      "sala": "Sala 4",
+      "horarios": [
+        "14:30",
+        "17:00",
+        "19:30"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010395",
+      "sala": "Sala 7",
+      "horarios": [
+        "13:00",
+        "15:30",
+        "18:00",
+        "20:40"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010396",
+      "sala": "Sala 8",
+      "horarios": [
+        "14:10",
+        "16:10",
+        "18:10",
+        "20:10"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010273",
+      "sala": "Sala 5",
+      "horarios": [
+        "13:50",
+        "15:50",
+        "17:50",
+        "19:50"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010409",
+      "sala": "Sala 12",
+      "horarios": [
+        "14:00",
+        "17:00",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010410",
+      "sala": "Sala 4",
+      "horarios": [
+        "15:00",
+        "18:40"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010394",
+      "sala": "Sala 4",
+      "horarios": [
+        "13:20",
+        "16:40",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010184",
+      "sala": "Sala 11",
+      "horarios": [
+        "14:30",
+        "16:20",
+        "18:30",
+        "20:20"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010398",
+      "sala": "Sala 1",
+      "horarios": [
+        "14:20",
+        "16:40",
+        "19:00"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00008662",
+      "sala": "Sala 6",
+      "horarios": [
+        "13:40",
+        "16:00",
+        "18:20",
+        "20:30"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00009309",
+      "sala": "Sala 2",
+      "horarios": [
+        "13:10",
+        "15:10",
+        "17:10",
+        "19:10"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010270",
+      "sala": "Sala 9",
+      "horarios": [
+        "14:50",
+        "16:50",
+        "18:50",
+        "20:50"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00009482",
+      "sala": "Sala 3",
+      "horarios": [
+        "13:30",
+        "15:30",
+        "17:30",
+        "19:30"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-21",
+      "pelicula": "HO00010401",
+      "sala": "Sala 10",
+      "horarios": [
+        "14:40",
+        "17:20",
+        "19:40"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010393",
+      "sala": "Sala 6",
+      "horarios": [
+        "14:00",
+        "18:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010267",
+      "sala": "Sala 9",
+      "horarios": [
+        "18:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010175",
+      "sala": "Sala 8",
+      "horarios": [
+        "20:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00009552",
+      "sala": "Sala 4",
+      "horarios": [
+        "20:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00009528",
+      "sala": "Sala 5",
+      "horarios": [
+        "18:45"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010400",
+      "sala": "Sala 3",
+      "horarios": [
+        "18:00",
+        "20:45"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010409",
+      "sala": "Sala 1",
+      "horarios": [
+        "17:00",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010394",
+      "sala": "Sala 9",
+      "horarios": [
+        "16:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00009609",
+      "sala": "Sala 4",
+      "horarios": [
+        "15:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010305",
+      "sala": "Sala 7",
+      "horarios": [
+        "18:45"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010398",
+      "sala": "Sala 7",
+      "horarios": [
+        "14:00",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010399",
+      "sala": "Sala 10",
+      "horarios": [
+        "16:00",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00008662",
+      "sala": "Sala 7",
+      "horarios": [
+        "16:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010122",
+      "sala": "Sala 2",
+      "horarios": [
+        "14:45"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010255",
+      "sala": "Sala 9",
+      "horarios": [
+        "20:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010271",
+      "sala": "Sala 10",
+      "horarios": [
+        "18:15"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010270",
+      "sala": "Sala 8",
+      "horarios": [
+        "14:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00009482",
+      "sala": "Sala 1",
+      "horarios": [
+        "15:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010363",
+      "sala": "Sala 10",
+      "horarios": [
+        "14:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010151",
+      "sala": "Sala 2",
+      "horarios": [
+        "17:30",
+        "20:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00009857",
+      "sala": "Sala 8",
+      "horarios": [
+        "16:30",
+        "18:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010241",
+      "sala": "Sala 5",
+      "horarios": [
+        "14:15",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00009789",
+      "sala": "Sala 5",
+      "horarios": [
+        "16:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00007898",
+      "sala": "Sala 6",
+      "horarios": [
+        "16:00",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010213",
+      "sala": "Sala 4",
+      "horarios": [
+        "18:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010348",
+      "sala": "Sala 3",
+      "horarios": [
+        "15:15"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010395",
+      "sala": "Sala 1",
+      "horarios": [
+        "14:00",
+        "16:30",
+        "19:05"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010396",
+      "sala": "Sala 7",
+      "horarios": [
+        "15:50",
+        "19:45"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010409",
+      "sala": "Sala 8",
+      "horarios": [
+        "13:05",
+        "16:00",
+        "19:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010410",
+      "sala": "Sala 6",
+      "horarios": [
+        "13:35",
+        "15:10"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010394",
+      "sala": "Sala 6",
+      "horarios": [
+        "16:40",
+        "18:15",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00008732",
+      "sala": "Sala 5",
+      "horarios": [
+        "13:00",
+        "15:00",
+        "17:10",
+        "19:10"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010399",
+      "sala": "Sala 2",
+      "horarios": [
+        "13:15",
+        "15:25",
+        "17:40",
+        "19:50"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00009482",
+      "sala": "Sala 7",
+      "horarios": [
+        "14:00",
+        "18:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010151",
+      "sala": "Sala 3",
+      "horarios": [
+        "13:25",
+        "16:15",
+        "19:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010401",
+      "sala": "Sala 4",
+      "horarios": [
+        "14:30",
+        "17:00",
+        "19:30"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010395",
+      "sala": "Sala 7",
+      "horarios": [
+        "13:00",
+        "15:30",
+        "18:00",
+        "20:40"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010396",
+      "sala": "Sala 8",
+      "horarios": [
+        "14:10",
+        "16:10",
+        "18:10",
+        "20:10"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010273",
+      "sala": "Sala 5",
+      "horarios": [
+        "13:50",
+        "15:50",
+        "17:50",
+        "19:50"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010409",
+      "sala": "Sala 12",
+      "horarios": [
+        "14:00",
+        "17:00",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010410",
+      "sala": "Sala 4",
+      "horarios": [
+        "15:00",
+        "18:40"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010394",
+      "sala": "Sala 4",
+      "horarios": [
+        "13:20",
+        "16:40",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010184",
+      "sala": "Sala 11",
+      "horarios": [
+        "14:30",
+        "16:20",
+        "18:30",
+        "20:20"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010398",
+      "sala": "Sala 1",
+      "horarios": [
+        "14:20",
+        "16:40",
+        "19:00"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00008662",
+      "sala": "Sala 6",
+      "horarios": [
+        "13:40",
+        "16:00",
+        "18:20",
+        "20:30"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00009309",
+      "sala": "Sala 2",
+      "horarios": [
+        "13:10",
+        "15:10",
+        "17:10",
+        "19:10"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010270",
+      "sala": "Sala 9",
+      "horarios": [
+        "14:50",
+        "16:50",
+        "18:50",
+        "20:50"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00009482",
+      "sala": "Sala 3",
+      "horarios": [
+        "13:30",
+        "15:30",
+        "17:30",
+        "19:30"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-22",
+      "pelicula": "HO00010401",
+      "sala": "Sala 10",
+      "horarios": [
+        "14:40",
+        "17:20",
+        "19:40"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010393",
+      "sala": "Sala 6",
+      "horarios": [
+        "14:00",
+        "18:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010267",
+      "sala": "Sala 9",
+      "horarios": [
+        "18:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010175",
+      "sala": "Sala 8",
+      "horarios": [
+        "20:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00009552",
+      "sala": "Sala 4",
+      "horarios": [
+        "20:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00009528",
+      "sala": "Sala 5",
+      "horarios": [
+        "18:45"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010400",
+      "sala": "Sala 3",
+      "horarios": [
+        "18:00",
+        "20:45"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010409",
+      "sala": "Sala 1",
+      "horarios": [
+        "17:00",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010394",
+      "sala": "Sala 9",
+      "horarios": [
+        "16:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00009609",
+      "sala": "Sala 4",
+      "horarios": [
+        "15:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010305",
+      "sala": "Sala 7",
+      "horarios": [
+        "18:45"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010398",
+      "sala": "Sala 7",
+      "horarios": [
+        "14:00",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010399",
+      "sala": "Sala 10",
+      "horarios": [
+        "16:00",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00008662",
+      "sala": "Sala 7",
+      "horarios": [
+        "16:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010122",
+      "sala": "Sala 2",
+      "horarios": [
+        "14:45"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010255",
+      "sala": "Sala 9",
+      "horarios": [
+        "20:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010271",
+      "sala": "Sala 10",
+      "horarios": [
+        "18:15"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010270",
+      "sala": "Sala 8",
+      "horarios": [
+        "14:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00009482",
+      "sala": "Sala 1",
+      "horarios": [
+        "15:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010363",
+      "sala": "Sala 10",
+      "horarios": [
+        "14:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010151",
+      "sala": "Sala 2",
+      "horarios": [
+        "17:30",
+        "20:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00009857",
+      "sala": "Sala 8",
+      "horarios": [
+        "16:30",
+        "18:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010241",
+      "sala": "Sala 5",
+      "horarios": [
+        "14:15",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00009789",
+      "sala": "Sala 5",
+      "horarios": [
+        "16:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00007898",
+      "sala": "Sala 6",
+      "horarios": [
+        "16:00",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010213",
+      "sala": "Sala 4",
+      "horarios": [
+        "18:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010348",
+      "sala": "Sala 3",
+      "horarios": [
+        "15:15"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010395",
+      "sala": "Sala 1",
+      "horarios": [
+        "14:00",
+        "16:30",
+        "19:05"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010396",
+      "sala": "Sala 7",
+      "horarios": [
+        "15:50",
+        "19:45"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010409",
+      "sala": "Sala 8",
+      "horarios": [
+        "13:05",
+        "16:00",
+        "19:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010410",
+      "sala": "Sala 6",
+      "horarios": [
+        "13:35",
+        "15:10"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010394",
+      "sala": "Sala 6",
+      "horarios": [
+        "16:40",
+        "18:15",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00008732",
+      "sala": "Sala 5",
+      "horarios": [
+        "13:00",
+        "15:00",
+        "17:10",
+        "19:10"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010399",
+      "sala": "Sala 2",
+      "horarios": [
+        "13:15",
+        "15:25",
+        "17:40",
+        "19:50"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00009482",
+      "sala": "Sala 7",
+      "horarios": [
+        "14:00",
+        "18:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010151",
+      "sala": "Sala 3",
+      "horarios": [
+        "13:25",
+        "16:15",
+        "19:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010401",
+      "sala": "Sala 4",
+      "horarios": [
+        "14:30",
+        "17:00",
+        "19:30"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010395",
+      "sala": "Sala 7",
+      "horarios": [
+        "13:00",
+        "15:30",
+        "18:00",
+        "20:40"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010396",
+      "sala": "Sala 8",
+      "horarios": [
+        "14:10",
+        "16:10",
+        "18:10",
+        "20:10"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010273",
+      "sala": "Sala 5",
+      "horarios": [
+        "13:50",
+        "15:50",
+        "17:50",
+        "19:50"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010409",
+      "sala": "Sala 12",
+      "horarios": [
+        "14:00",
+        "17:00",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010410",
+      "sala": "Sala 4",
+      "horarios": [
+        "15:00",
+        "18:40"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010394",
+      "sala": "Sala 4",
+      "horarios": [
+        "13:20",
+        "16:40",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010184",
+      "sala": "Sala 11",
+      "horarios": [
+        "14:30",
+        "16:20",
+        "18:30",
+        "20:20"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010398",
+      "sala": "Sala 1",
+      "horarios": [
+        "14:20",
+        "16:40",
+        "19:00"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00008662",
+      "sala": "Sala 6",
+      "horarios": [
+        "13:40",
+        "16:00",
+        "18:20",
+        "20:30"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00009309",
+      "sala": "Sala 2",
+      "horarios": [
+        "13:10",
+        "15:10",
+        "17:10",
+        "19:10"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010270",
+      "sala": "Sala 9",
+      "horarios": [
+        "14:50",
+        "16:50",
+        "18:50",
+        "20:50"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00009482",
+      "sala": "Sala 3",
+      "horarios": [
+        "13:30",
+        "15:30",
+        "17:30",
+        "19:30"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-23",
+      "pelicula": "HO00010401",
+      "sala": "Sala 10",
+      "horarios": [
+        "14:40",
+        "17:20",
+        "19:40"
       ]
     }
   ]
