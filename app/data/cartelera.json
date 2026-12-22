@@ -1,6 +1,6 @@
 {
-  "generadoEn": "2026-12-21T22:07:55.104Z",
-  "hoy": "2026-12-21",
+  "generadoEn": "2026-12-22T14:56:49.011Z",
+  "hoy": "2026-12-22",
   "sedes": [
     {
       "id": "003",
@@ -19,11 +19,11 @@
     }
   ],
   "fechas": [
-    "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
   ],
   "peliculas": {
     "HO00010393": {
@@ -162,7 +162,7 @@
       "urlImdb": "https://www.imdb.com/title/tt37538502/",
       "imdbId": "tt37538502",
       "tmdbId": 1510306,
-      "votos": 171
+      "votos": 172
     },
     "HO00010400": {
       "titulo": "Diamantes",
@@ -200,7 +200,7 @@
       "urlImdb": "https://www.imdb.com/title/tt32810496/",
       "imdbId": "tt32810496",
       "tmdbId": 1299046,
-      "votos": 2997
+      "votos": 2999
     },
     "HO00010409": {
       "titulo": "Duna: parte tres",
@@ -267,7 +267,35 @@
       "urlImdb": "https://www.imdb.com/title/tt0018773/",
       "imdbId": "tt0018773",
       "tmdbId": 28978,
-      "votos": 39217
+      "votos": 39221
+    },
+    "HO00009609": {
+      "titulo": "El sol sale para todos",
+      "tituloOriginal": "Ri gua zhong tian",
+      "director": "Cai Shangjun",
+      "pais": "China",
+      "ano": 2025,
+      "duracion": 131,
+      "filmId": "HO00009609",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00009609?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009609&cinemas=003",
+      "sinopsis": "Reconocido como uno de los cineastas chinos más relevantes de la escena actual, Cai Shangjun regresó, con este filme, a Venecia, donde se llevó la Copa Volpi a la Mejor Actriz para Xin Zhilei. La historia sigue a Meiyun, una mujer que, tras varios años, se reencuentra con Baoshu, un amor del pasado que asumió la culpa de un crimen que no cometió para salvarla de ir a la cárcel. Ante dicho encuentro Meiyun emprenderá un viaje de redención en donde la culpa los llevará a ambos al límite emocional.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "A9Q6zgBLnsk",
+      "trailers": [
+        "A9Q6zgBLnsk",
+        "5hJbqPF8IGI"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 6.5,
+      "publicoFuente": "IMDb",
+      "resenas": [],
+      "urlImdb": "https://www.imdb.com/title/tt32907482/",
+      "imdbId": "tt32907482",
+      "tmdbId": 1329673,
+      "votos": 588
     },
     "HO00010305": {
       "titulo": "Frío metal",
@@ -289,13 +317,13 @@
       "trailerFuente": "Cineteca Nacional",
       "critica": null,
       "criticaFuente": null,
-      "publico": 7.3,
+      "publico": 7,
       "publicoFuente": "IMDb",
       "resenas": [],
       "urlImdb": "https://www.imdb.com/title/tt32799258/",
       "imdbId": "tt32799258",
       "tmdbId": 1493018,
-      "votos": 32
+      "votos": 34
     },
     "HO00010398": {
       "titulo": "Josephine. Fragmentos de un crimen",
@@ -324,7 +352,7 @@
       "urlImdb": "https://www.imdb.com/title/tt32321285/",
       "imdbId": "tt32321285",
       "tmdbId": 1299329,
-      "votos": 2811
+      "votos": 2831
     },
     "HO00010399": {
       "titulo": "La cena",
@@ -351,7 +379,7 @@
       "urlImdb": "https://www.imdb.com/title/tt35657504/",
       "imdbId": "tt35657504",
       "tmdbId": 1433680,
-      "votos": 3267
+      "votos": 3269
     },
     "HO00008662": {
       "titulo": "La eterna adolescente",
@@ -378,7 +406,35 @@
       "urlImdb": "https://www.imdb.com/title/tt32192764/",
       "imdbId": "tt32192764",
       "tmdbId": 1401364,
-      "votos": 44
+      "votos": 45
+    },
+    "HO00010122": {
+      "titulo": "La venganza del Charro Negro",
+      "tituloOriginal": null,
+      "director": "Marvick Núñez",
+      "pais": "México",
+      "ano": 2026,
+      "duracion": 79,
+      "filmId": "HO00010122",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010122?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010122&cinemas=003",
+      "sinopsis": "El temido Charro Negro regresa para vengarse de Leo San Juan, obligándolo a adentrarse en el inframundo para rescatar a su hermano Nando. Este malévolo plan toma fuerza cuando todas las criaturas que Leo y sus amigos derrotaron en sus anteriores aventuras, como la Llorona y el Chupacabras, vuelven para tomar revancha. Ante dicha amenaza, el carismático grupo de amigos deberá reencontrarse, ayudar a los hermanos, enfrentar a sus enemigos del pasado y, por fin, derrotar al maligno Charro Negro.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "c-FuV_zqL_M",
+      "trailers": [
+        "c-FuV_zqL_M",
+        "AOMZA1P3aBI"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 6.9,
+      "publicoFuente": "IMDb",
+      "resenas": [],
+      "urlImdb": "https://www.imdb.com/title/tt37959568/",
+      "imdbId": "tt37959568",
+      "tmdbId": 1406492,
+      "votos": 292
     },
     "HO00010255": {
       "titulo": "Lumière ¡La aventura continúa!",
@@ -407,7 +463,7 @@
       "urlImdb": "https://www.imdb.com/title/tt10323412/",
       "imdbId": "tt10323412",
       "tmdbId": 639590,
-      "votos": 418
+      "votos": 419
     },
     "HO00010271": {
       "titulo": "Marcos. Otro mundo es posible",
@@ -429,13 +485,124 @@
       "trailerFuente": "Cineteca Nacional",
       "critica": null,
       "criticaFuente": null,
-      "publico": 7.4,
+      "publico": 7.3,
       "publicoFuente": "IMDb",
       "resenas": [],
       "urlImdb": "https://www.imdb.com/title/tt50986427/",
       "imdbId": "tt50986427",
       "tmdbId": 1841173,
-      "votos": 179
+      "votos": 183
+    },
+    "HO00010270": {
+      "titulo": "Mi amigo el sol",
+      "tituloOriginal": "Mi Amigo el Sol",
+      "director": "Alejandra Pérez González",
+      "pais": "México",
+      "ano": 2026,
+      "duracion": 80,
+      "filmId": "HO00010270",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010270?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010270&cinemas=003",
+      "sinopsis": "Xóchitl vive en la Ciudad de México junto a su abuela y su padre Diego, un hombre que hace de todo para darle un mejor futuro. Xóchitl pasa sus días soñando con el arte, un anhelo que su padre desaprueba, obligándola a pintar un enorme mural prehispánico en secreto. Su obra resulta ser tan poderosa que abre un portal místico hacia Tollan, el reino de los dioses, donde es elegida para convertirse en el Sexto Sol. Esta propuesta es una entrañable aventura familiar que nos invita a reconectar con nuestra cultura.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "SGQu9VFhUU0",
+      "trailers": [
+        "SGQu9VFhUU0"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 7.7,
+      "publicoFuente": "IMDb",
+      "resenas": [],
+      "urlImdb": "https://www.imdb.com/title/tt22393352/",
+      "imdbId": "tt22393352",
+      "tmdbId": 1414544,
+      "votos": 18
+    },
+    "HO00009482": {
+      "titulo": "Mi robot y yo",
+      "tituloOriginal": "Space Cadet",
+      "director": "Eric San (aka Kid Koala",
+      "pais": null,
+      "ano": null,
+      "duracion": null,
+      "filmId": "HO00009482",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00009482?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009482&cinemas=003",
+      "sinopsis": "Celeste fue criada por un robot, quien la acompañó desde que ella deseaba conocer el espacio. Al llegar a la adultez cumple su sueño y emprende una misión espacial, pero su protector se queda lidiando con la soledad de la Tierra. Mientras el androide vive entre la rutina y los recuerdos, el viaje de Celeste se comienza a complicar. El músico Kid Koala realiza su debut cinematográfico, adaptando la novela gráfica de su autoría, una pieza nostálgica sobre los vínculos que nos acompañan al crecer.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "EejHPOl16u0",
+      "trailers": [
+        "EejHPOl16u0",
+        "sLymaxDnVNQ",
+        "6wL3evhiN5k"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 5,
+      "publicoFuente": "IMDb",
+      "resenas": [
+        {
+          "texto": "I can’t bring myself to say that the wild, goofy, family-friendly comedy “Space Cadet” is actually a good movie, but it does deliver a lot of daffy fun.",
+          "autor": "Louisa Moore - Screen Zealots",
+          "url": "https://www.themoviedb.org/review/67ef8681ede8d82f3bad0a6d"
+        }
+      ],
+      "urlImdb": "https://www.imdb.com/title/tt21469794/",
+      "imdbId": "tt21469794",
+      "tmdbId": 1019411,
+      "votos": 11256
+    },
+    "HO00010363": {
+      "titulo": "Mi vecino Totoro SUB",
+      "tituloOriginal": "となりのトトロ",
+      "director": "Hayao Miyazaki",
+      "pais": "Japón",
+      "ano": 1988,
+      "duracion": 86,
+      "filmId": "HO00010363",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010363?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010363&cinemas=003",
+      "sinopsis": "Satsuki y Mei son dos hermanitas que junto a su padre se mudan a una vieja casa de campo, mientras su madre se encuentra hospitalizada. Durante una exploración por el bosque, Mei descubre a los Totoros, unas increíbles criaturas que resultan ser espíritus guardianes del lugar. Su hermana, incrédula al inicio, termina por aventurarse junto a Mei en un viaje mágico con estos entrañables seres; ayudándolas a sobrellevar la ausencia temporal de su madre y a fortalecer su maravillosa hermandad.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "DNrRRj91Wf0",
+      "trailers": [
+        "DNrRRj91Wf0",
+        "BjeBG8Xrci8",
+        "_nv94fL_IA8",
+        "2XUolyeNBHY",
+        "xCtRJOWZCmM",
+        "I0103wkhQ-c",
+        "srW-wajSxog"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 8.1,
+      "publicoFuente": "IMDb",
+      "resenas": [
+        {
+          "texto": "\"Childhood\" in a movie. This is just perfection - a perfect way to while away time and reconnect with your youth.",
+          "autor": "sykobanana",
+          "url": "https://www.themoviedb.org/review/5ec0827ed2147c0022b1f551"
+        },
+        {
+          "texto": "(SPOILER ALERT) I was delighted to see this subtle/multi-layered tale unfold, which seemed to play well to both a childhood audience, keen on likable characters/compelling imagination, and…",
+          "autor": "20thCentury",
+          "url": "https://www.themoviedb.org/review/5f153a6e78570e00325c4b1b"
+        },
+        {
+          "texto": "Aggressively cute. <em'My Neighbor Totoro'</em holds an extremely hearty story, one told via impeccably beautiful animation.",
+          "autor": "r96sk",
+          "url": "https://www.themoviedb.org/review/65b5058358efd3017cca6daa"
+        }
+      ],
+      "urlImdb": "https://www.imdb.com/title/tt0096283/",
+      "imdbId": "tt0096283",
+      "tmdbId": 8392,
+      "votos": 445385
     },
     "HO00010151": {
       "titulo": "Minotauro",
@@ -513,7 +680,7 @@
       "trailerFuente": "Cineteca Nacional",
       "critica": null,
       "criticaFuente": null,
-      "publico": 8.4,
+      "publico": 8.3,
       "publicoFuente": "IMDb",
       "resenas": [
         {
@@ -535,7 +702,7 @@
       "urlImdb": "https://www.imdb.com/title/tt44766123/",
       "imdbId": "tt44766123",
       "tmdbId": 1755291,
-      "votos": 12127
+      "votos": 12259
     },
     "HO00009789": {
       "titulo": "Punto de fuga",
@@ -618,471 +785,7 @@
       "urlImdb": "https://www.imdb.com/title/tt36472181/",
       "imdbId": "tt36472181",
       "tmdbId": 1401106,
-      "votos": 1380
-    },
-    "HO00010395": {
-      "titulo": "¡Behemoth! Una vida en piezas",
-      "tituloOriginal": "¡Behemoth!",
-      "director": "Tony Gilroy",
-      "pais": "Estados Unidos",
-      "ano": 2026,
-      "duracion": 124,
-      "filmId": "HO00010395",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010395?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010395&cinemas=001",
-      "sinopsis": "Pedro Pascal interpreta al virtuoso Alex Serian, un violonchelista heredero de un imponente legado familiar de músicos. Tras romper su tormentosa relación amorosa y vivir veinte años de giras mundiales, decide abandonar la orquesta de Chicago para volver a Los Ángeles y cuidar de su madre. Su regreso se convierte en una reflexión entre su pasado y presente, donde el antiguo niño prodigio enfrentará el reto de elegir su propio destino y buscará revivir su pasión con la composición de bandas sonoras.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "7d3pCKN3b-U",
-      "trailers": [
-        "7d3pCKN3b-U",
-        "p0dTx_S9PCs",
-        "6WsEIbus8AY",
-        "oFHK51-fQH0",
-        "eutvQs_UVds",
-        "kYD_z2fbn1k",
-        "dlSfGslM_iY",
-        "jhW9Si7glAQ",
-        "DNyEL8WoxsY",
-        "2dUGnlLoSeU",
-        "1Ta3QcYyhrk",
-        "FB0Vg_zjv1o",
-        "zPeDylHG7k4",
-        "2N5kgL4Ay8c",
-        "9QsvGXsHing",
-        "uMipyQSEOJs",
-        "hzZDdl9C5J8",
-        "De59Eh13zg8",
-        "h4U49V7daAA",
-        "AU-RKacXbZ0",
-        "NbhaXZT-cO0",
-        "I6tMFYT9s7E",
-        "xOiIgN2n2v8",
-        "nlHocRZln8c",
-        "TrMGdrCJ5Ck"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 7.2,
-      "publicoFuente": "IMDb",
-      "resenas": [
-        {
-          "texto": "Check out my full review @ https://www.manuelsbento.com/behemoth-2026-a-restrained-pedro-pascal-and-a-nine-composer-score-make-tony-gilroys-drama-worth-seeing/ Rating: B BEHEMOTH!",
-          "autor": "Manuel São Bento",
-          "url": "https://www.themoviedb.org/review/6b0de7aaeb6a6420bbc1ceda"
-        }
-      ],
-      "urlImdb": "https://www.imdb.com/title/tt36415529/",
-      "imdbId": "tt36415529",
-      "tmdbId": 1452168,
-      "votos": 6059
-    },
-    "HO00010396": {
-      "titulo": "Diplo en el reino de los dibujos perdidos",
-      "tituloOriginal": "Smok Diplodok",
-      "director": "Wojtek Wawszczyk",
-      "pais": "Polonia",
-      "ano": 2024,
-      "duracion": 94,
-      "filmId": "HO00010396",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010396?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010396&cinemas=001",
-      "sinopsis": "Diplodocus es un pequeño dinosaurio que vive dentro de los cómics de una artista en decadencia, Ted, quien presionado por el trabajo decide borrar sus diseños anteriores, desatando un caos dentro de los mundos animados que ha creado, además de borrar a los padres de Diplodocus. El infantil reptil descubre su habilidad para teletransportarse, conociendo al mago Hocus Pocus y a unos científicos con quienes comenzará una aventura para encontrar la explicación a la enorme mancha que los quiere eliminar.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "-2PupUVYvT4",
-      "trailers": [
-        "-2PupUVYvT4",
-        "cU5RwlN6c8k",
-        "KJP0JcBl92g",
-        "TzqccbOMJ50"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 6.1,
-      "publicoFuente": "IMDb",
-      "resenas": [
-        {
-          "texto": "Animation artist (Piotr Polak) is struggling to find a new idea for his publisher (Helena Englert) after she rejected his latest idea around a cheeky and curious green dinosaur called…",
-          "autor": "CinemaSerf",
-          "url": "https://www.themoviedb.org/review/68e909cc64aaf7911f5f6875"
-        }
-      ],
-      "urlImdb": "https://www.imdb.com/title/tt27850528/",
-      "imdbId": "tt27850528",
-      "tmdbId": 947478,
-      "votos": 363
-    },
-    "HO00008732": {
-      "titulo": "Hombres íntegros",
-      "tituloOriginal": "Hombres Íntegros",
-      "director": "Alejandro Andrade",
-      "pais": "México",
-      "ano": 2024,
-      "duracion": 89,
-      "filmId": "HO00008732",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00008732?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00008732&cinemas=001",
-      "sinopsis": "Alf, un adolescente privilegiado, regresa a la escuela católica después de un año sabático. Al volver, comienza a sentir atracción por Oliver, un alumno nuevo. Para eliminar rumores sobre su orientación sexual, Alf vuelve a convivir con sus antiguos amigos, unos jóvenes prepotentes que terminan convirtiéndose en criminales. Mezclando thriller y drama, Hombres íntegros es una obra necesaria que comparte una reflexión en torno al machismo, la impunidad y cómo se ha normalizado en la sociedad.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "AkMRc5RtoNA",
-      "trailers": [
-        "AkMRc5RtoNA",
-        "PA15ctlUadk"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 6,
-      "publicoFuente": "IMDb",
-      "resenas": [
-        {
-          "texto": "Teenage “Alf” (Andres Revo) has returned to his wealthy parent’s home in Mexico after a gap year in the USA, but he is unsettled.",
-          "autor": "CinemaSerf",
-          "url": "https://www.themoviedb.org/review/69ab061ed68737c16a8c8816"
-        }
-      ],
-      "urlImdb": "https://www.imdb.com/title/tt32276913/",
-      "imdbId": "tt32276913",
-      "tmdbId": 1233094,
-      "votos": 264
-    },
-    "HO00009482": {
-      "titulo": "Mi robot y yo",
-      "tituloOriginal": "Space Cadet",
-      "director": "Eric San (aka Kid Koala",
-      "pais": null,
-      "ano": null,
-      "duracion": null,
-      "filmId": "HO00009482",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00009482?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009482&cinemas=001",
-      "sinopsis": "Celeste fue criada por un robot, quien la acompañó desde que ella deseaba conocer el espacio. Al llegar a la adultez cumple su sueño y emprende una misión espacial, pero su protector se queda lidiando con la soledad de la Tierra. Mientras el androide vive entre la rutina y los recuerdos, el viaje de Celeste se comienza a complicar. El músico Kid Koala realiza su debut cinematográfico, adaptando la novela gráfica de su autoría, una pieza nostálgica sobre los vínculos que nos acompañan al crecer.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "EejHPOl16u0",
-      "trailers": [
-        "EejHPOl16u0",
-        "sLymaxDnVNQ",
-        "6wL3evhiN5k"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 5,
-      "publicoFuente": "IMDb",
-      "resenas": [
-        {
-          "texto": "I can’t bring myself to say that the wild, goofy, family-friendly comedy “Space Cadet” is actually a good movie, but it does deliver a lot of daffy fun.",
-          "autor": "Louisa Moore - Screen Zealots",
-          "url": "https://www.themoviedb.org/review/67ef8681ede8d82f3bad0a6d"
-        }
-      ],
-      "urlImdb": "https://www.imdb.com/title/tt21469794/",
-      "imdbId": "tt21469794",
-      "tmdbId": 1019411,
-      "votos": 11254
-    },
-    "HO00010401": {
-      "titulo": "Palestina 36",
-      "tituloOriginal": "Palestine 36",
-      "director": "Annemarie Jacir",
-      "pais": "Palestina-Reino Unido-Francia-Dinamarca-Noruega-Catar-Arabia Saudita-Jordania-Emiratos Árabes Unidos",
-      "ano": 2025,
-      "duracion": 119,
-      "filmId": "HO00010401",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010401?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010401&cinemas=001",
-      "sinopsis": "¿Qué tan grande es la deuda histórica? Palestina 36, de la cineasta Annemarie Jacir, está ambientada durante la Gran Revuelta Árabe de 1936 contra el Mandato británico en Palestina. A través de la memoria histórica, la resistencia y las heridas de un pueblo, la película nos acerca a una realidad marcada por el despojo, la violencia y la lucha constante por conservar la identidad y el derecho a existir. La directora crea así una denuncia a la historia pues, aunque han pasado 90 años desde aquellos acontecimientos, no pueden entenderse como un episodio aislado, sino como parte de un proceso histórico cuyas consecuencias siguen atravesando la vida de millones de palestinos.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "-VohQHC5TYI",
-      "trailers": [
-        "-VohQHC5TYI",
-        "MbJ9QYYJQlk",
-        "f8XUZZ2xsls",
-        "14H4J8bewDY",
-        "H2sRCNXtIrw",
-        "wWtwnae_5UI"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 7.4,
-      "publicoFuente": "IMDb",
-      "resenas": [
-        {
-          "texto": "With the British Empire trying to reconcile it’s own Palestinian agenda with those of the indigenous cotton farmers and a burgeoning, homeless, Jewish population arriving with expectations…",
-          "autor": "CinemaSerf",
-          "url": "https://www.themoviedb.org/review/69280ea87485f78501a75d57"
-        },
-        {
-          "texto": "By Oren Kessler, author of the book 'Palestine 1936' I have a number of quarrels with this film but I’ve limited myself to three of its most egregious failings: The utter distortion of how…",
-          "autor": "Puffypoofy",
-          "url": "https://www.themoviedb.org/review/6970aab668b90dd9fd26f0c1"
-        },
-        {
-          "texto": "It is difficult to imagine that it's been about 90 years since the events depicted in this landmark historical film, yet the evil Zionist acts depicted in it have only gotten more evil, in…",
-          "autor": "druscilla_of_old",
-          "url": "https://www.themoviedb.org/review/6aa688f577ac7180e5ecbcf7"
-        }
-      ],
-      "urlImdb": "https://www.imdb.com/title/tt29271622/",
-      "imdbId": "tt29271622",
-      "tmdbId": 1432596,
-      "votos": 8853
-    },
-    "HO00010273": {
-      "titulo": "Doce lunas",
-      "tituloOriginal": null,
-      "director": "Victoria Franco",
-      "pais": "México",
-      "ano": 2025,
-      "duracion": 97,
-      "filmId": "HO00010273",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010273?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010273&cinemas=002",
-      "sinopsis": "Doce lunas, la ópera prima de la mexicana Victoria Franco, ejecuta una reflexión acerca del papel de la mujer privilegiada en la sociedad y las presiones a las que se ven sometidas. Seguimos a Sofía, interpretada por Ana de la Reguera, una arquitecta que atraviesa una crisis depresiva y de adicciones después de su última pérdida gestacional, lo que la lleva a sumergirse en un abismo personal sumamente profundo.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "fAUDpnKv3g8",
-      "trailers": [
-        "fAUDpnKv3g8"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 5.9,
-      "publicoFuente": "IMDb",
-      "resenas": [],
-      "urlImdb": "https://www.imdb.com/title/tt36590015/",
-      "imdbId": "tt36590015",
-      "tmdbId": 1464753,
-      "votos": 52
-    },
-    "HO00010410": {
-      "titulo": "El circo DOB",
-      "tituloOriginal": "The Circus",
-      "director": "Charles Chaplin",
-      "pais": "Estados Unidos",
-      "ano": 1928,
-      "duracion": 72,
-      "filmId": "HO00010410",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010410?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010410&cinemas=002",
-      "sinopsis": "La última película muda que el célebre Charles Chaplin realizó sigue la historia de un vagabundo que un día es confundido con un carterista. Al huir de la policía, llega accidentalmente a un circo en donde todos creen que la torpe escena es un número de comedia. Gracias a su facilidad para generar risas en el público, el vagabundo Charlot es contratado como payaso y se queda a trabajar ahí, donde rápidamente se enamora de una bellísima jinete a la que intentará conquistar a toda costa. Chaplin dirigió este filme mientras su matrimonio y su estabilidad emocional se desquebrajaban, ocasionando que, al finalizar la grabación, el actor, director, guionista, productor y músico pasara años sin querer volver a mencionarla, a pesar de ello, el filme le valió el premio honorífico de la academia.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "V0mfJ0RXvV0",
-      "trailers": [
-        "V0mfJ0RXvV0",
-        "FTZfMBREBtc",
-        "YEIzkT1eFgc"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 8.1,
-      "publicoFuente": "IMDb",
-      "resenas": [
-        {
-          "texto": "When I'm faced with challenges in my life, I am somewhat heartened by something I learned as a child, that an oyster has to be irritated by a grain of sand in order to eventually make a…",
-          "autor": "talisencrw",
-          "url": "https://www.themoviedb.org/review/570d946ec3a3680a3900070f"
-        },
-        {
-          "texto": "This is definitely my favourite Charlie Chaplin outing for the “Tramp” as he alights at the circus and discovers that he has quite a penchant for entertaining the crowds.",
-          "autor": "CinemaSerf",
-          "url": "https://www.themoviedb.org/review/68e94696c0813c3376aa1b80"
-        }
-      ],
-      "urlImdb": "https://www.imdb.com/title/tt0018773/",
-      "imdbId": "tt0018773",
-      "tmdbId": 28978,
-      "votos": 39217
-    },
-    "HO00010184": {
-      "titulo": "Hasta un momento más tarde",
-      "tituloOriginal": null,
-      "director": "Pablo Tamez Sierra",
-      "pais": "México",
-      "ano": 2025,
-      "duracion": 88,
-      "filmId": "HO00010184",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010184?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010184&cinemas=002",
-      "sinopsis": "Hasta un momento más tarde retrata la relación entre Romayne Wheeler, un pianista estadounidense que vive en la Sierra Tarahumara, y Romeyno Gutiérrez, su ahijado rarámuri, quien descubre el piano y cambia su futuro para siempre. Con una mirada cercana, este documental observa cómo la música y la búsqueda de pertenencia unen y, al mismo tiempo, tensionan la relación entre ambos pianistas. El director Pablo Tamez Sierra crea un retrato íntimo sobre los vínculos complejos, los sueños compartidos y la comunidad.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "F4ZyRNRDNv8",
-      "trailers": [
-        "F4ZyRNRDNv8",
-        "kWXd5FS3O1c"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 7.6,
-      "publicoFuente": "IMDb",
-      "resenas": [],
-      "urlImdb": "https://www.imdb.com/title/tt37952580/",
-      "imdbId": "tt37952580",
-      "tmdbId": 1602021,
-      "votos": 18
-    },
-    "HO00009309": {
-      "titulo": "Las hijas del viento",
-      "tituloOriginal": null,
-      "director": "José Camacho",
-      "pais": "México",
-      "ano": 2025,
-      "duracion": 79,
-      "filmId": "HO00009309",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00009309?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009309&cinemas=002",
-      "sinopsis": "El documental Las hijas del viento, nos presenta a Daniela, Adriana y Mónica, tres mujeres deportistas con discapacidad visual quienes sueñan con llegar a los juegos paralímpicos. A través de esta inspiradora historia, las atletas comparten cómo han enfrentado desafíos cotidianos, las grandes metas que tienen por cumplir y el valioso protagonismo que el deporte ha tenido en sus vidas, ya que correr se convirtió en la motivación para superar sus límites y descubrir sus verdaderas fortalezas.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "38-75bV_Sb4",
-      "trailers": [
-        "38-75bV_Sb4"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": null,
-      "publicoFuente": null,
-      "resenas": [],
-      "urlImdb": "https://www.imdb.com/title/tt35629771/",
-      "imdbId": "tt35629771",
-      "tmdbId": 1340270,
-      "votos": 1
-    },
-    "HO00010270": {
-      "titulo": "Mi amigo el sol",
-      "tituloOriginal": "Mi Amigo el Sol",
-      "director": "Alejandra Pérez González",
-      "pais": "México",
-      "ano": 2026,
-      "duracion": 80,
-      "filmId": "HO00010270",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010270?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010270&cinemas=002",
-      "sinopsis": "Xóchitl vive en la Ciudad de México junto a su abuela y su padre Diego, un hombre que hace de todo para darle un mejor futuro. Xóchitl pasa sus días soñando con el arte, un anhelo que su padre desaprueba, obligándola a pintar un enorme mural prehispánico en secreto. Su obra resulta ser tan poderosa que abre un portal místico hacia Tollan, el reino de los dioses, donde es elegida para convertirse en el Sexto Sol. Esta propuesta es una entrañable aventura familiar que nos invita a reconectar con nuestra cultura.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "SGQu9VFhUU0",
-      "trailers": [
-        "SGQu9VFhUU0"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 7.7,
-      "publicoFuente": "IMDb",
-      "resenas": [],
-      "urlImdb": "https://www.imdb.com/title/tt22393352/",
-      "imdbId": "tt22393352",
-      "tmdbId": 1414544,
-      "votos": 18
-    },
-    "HO00009609": {
-      "titulo": "El sol sale para todos",
-      "tituloOriginal": "Ri gua zhong tian",
-      "director": "Cai Shangjun",
-      "pais": "China",
-      "ano": 2025,
-      "duracion": 131,
-      "filmId": "HO00009609",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00009609?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009609&cinemas=003",
-      "sinopsis": "Reconocido como uno de los cineastas chinos más relevantes de la escena actual, Cai Shangjun regresó, con este filme, a Venecia, donde se llevó la Copa Volpi a la Mejor Actriz para Xin Zhilei. La historia sigue a Meiyun, una mujer que, tras varios años, se reencuentra con Baoshu, un amor del pasado que asumió la culpa de un crimen que no cometió para salvarla de ir a la cárcel. Ante dicho encuentro Meiyun emprenderá un viaje de redención en donde la culpa los llevará a ambos al límite emocional.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "A9Q6zgBLnsk",
-      "trailers": [
-        "A9Q6zgBLnsk",
-        "5hJbqPF8IGI"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 6.5,
-      "publicoFuente": "IMDb",
-      "resenas": [],
-      "urlImdb": "https://www.imdb.com/title/tt32907482/",
-      "imdbId": "tt32907482",
-      "tmdbId": 1329673,
-      "votos": 588
-    },
-    "HO00010122": {
-      "titulo": "La venganza del Charro Negro",
-      "tituloOriginal": null,
-      "director": "Marvick Núñez",
-      "pais": "México",
-      "ano": 2026,
-      "duracion": 79,
-      "filmId": "HO00010122",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010122?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010122&cinemas=003",
-      "sinopsis": "El temido Charro Negro regresa para vengarse de Leo San Juan, obligándolo a adentrarse en el inframundo para rescatar a su hermano Nando. Este malévolo plan toma fuerza cuando todas las criaturas que Leo y sus amigos derrotaron en sus anteriores aventuras, como la Llorona y el Chupacabras, vuelven para tomar revancha. Ante dicha amenaza, el carismático grupo de amigos deberá reencontrarse, ayudar a los hermanos, enfrentar a sus enemigos del pasado y, por fin, derrotar al maligno Charro Negro.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "c-FuV_zqL_M",
-      "trailers": [
-        "c-FuV_zqL_M",
-        "AOMZA1P3aBI"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 6.9,
-      "publicoFuente": "IMDb",
-      "resenas": [],
-      "urlImdb": "https://www.imdb.com/title/tt37959568/",
-      "imdbId": "tt37959568",
-      "tmdbId": 1406492,
-      "votos": 292
-    },
-    "HO00010363": {
-      "titulo": "Mi vecino Totoro SUB",
-      "tituloOriginal": "となりのトトロ",
-      "director": "Hayao Miyazaki",
-      "pais": "Japón",
-      "ano": 1988,
-      "duracion": 86,
-      "filmId": "HO00010363",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010363?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010363&cinemas=003",
-      "sinopsis": "Satsuki y Mei son dos hermanitas que junto a su padre se mudan a una vieja casa de campo, mientras su madre se encuentra hospitalizada. Durante una exploración por el bosque, Mei descubre a los Totoros, unas increíbles criaturas que resultan ser espíritus guardianes del lugar. Su hermana, incrédula al inicio, termina por aventurarse junto a Mei en un viaje mágico con estos entrañables seres; ayudándolas a sobrellevar la ausencia temporal de su madre y a fortalecer su maravillosa hermandad.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "DNrRRj91Wf0",
-      "trailers": [
-        "DNrRRj91Wf0",
-        "BjeBG8Xrci8",
-        "_nv94fL_IA8",
-        "2XUolyeNBHY",
-        "xCtRJOWZCmM",
-        "I0103wkhQ-c",
-        "srW-wajSxog"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 8.1,
-      "publicoFuente": "IMDb",
-      "resenas": [
-        {
-          "texto": "\"Childhood\" in a movie. This is just perfection - a perfect way to while away time and reconnect with your youth.",
-          "autor": "sykobanana",
-          "url": "https://www.themoviedb.org/review/5ec0827ed2147c0022b1f551"
-        },
-        {
-          "texto": "(SPOILER ALERT) I was delighted to see this subtle/multi-layered tale unfold, which seemed to play well to both a childhood audience, keen on likable characters/compelling imagination, and…",
-          "autor": "20thCentury",
-          "url": "https://www.themoviedb.org/review/5f153a6e78570e00325c4b1b"
-        },
-        {
-          "texto": "Aggressively cute. <em'My Neighbor Totoro'</em holds an extremely hearty story, one told via impeccably beautiful animation.",
-          "autor": "r96sk",
-          "url": "https://www.themoviedb.org/review/65b5058358efd3017cca6daa"
-        }
-      ],
-      "urlImdb": "https://www.imdb.com/title/tt0096283/",
-      "imdbId": "tt0096283",
-      "tmdbId": 8392,
-      "votos": 445328
+      "votos": 1391
     },
     "HO00010348": {
       "titulo": "Wildwood: El Bosque Salvaje SUB",
@@ -1164,7 +867,304 @@
       "urlImdb": "https://www.imdb.com/title/tt2056785/",
       "imdbId": "tt2056785",
       "tmdbId": 791523,
-      "votos": 47350
+      "votos": 48037
+    },
+    "HO00010395": {
+      "titulo": "¡Behemoth! Una vida en piezas",
+      "tituloOriginal": "¡Behemoth!",
+      "director": "Tony Gilroy",
+      "pais": "Estados Unidos",
+      "ano": 2026,
+      "duracion": 124,
+      "filmId": "HO00010395",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010395?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010395&cinemas=001",
+      "sinopsis": "Pedro Pascal interpreta al virtuoso Alex Serian, un violonchelista heredero de un imponente legado familiar de músicos. Tras romper su tormentosa relación amorosa y vivir veinte años de giras mundiales, decide abandonar la orquesta de Chicago para volver a Los Ángeles y cuidar de su madre. Su regreso se convierte en una reflexión entre su pasado y presente, donde el antiguo niño prodigio enfrentará el reto de elegir su propio destino y buscará revivir su pasión con la composición de bandas sonoras.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "7d3pCKN3b-U",
+      "trailers": [
+        "7d3pCKN3b-U",
+        "p0dTx_S9PCs",
+        "6WsEIbus8AY",
+        "oFHK51-fQH0",
+        "eutvQs_UVds",
+        "kYD_z2fbn1k",
+        "dlSfGslM_iY",
+        "jhW9Si7glAQ",
+        "DNyEL8WoxsY",
+        "2dUGnlLoSeU",
+        "1Ta3QcYyhrk",
+        "FB0Vg_zjv1o",
+        "zPeDylHG7k4",
+        "2N5kgL4Ay8c",
+        "9QsvGXsHing",
+        "uMipyQSEOJs",
+        "hzZDdl9C5J8",
+        "De59Eh13zg8",
+        "h4U49V7daAA",
+        "AU-RKacXbZ0",
+        "NbhaXZT-cO0",
+        "I6tMFYT9s7E",
+        "xOiIgN2n2v8",
+        "nlHocRZln8c",
+        "TrMGdrCJ5Ck"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 7.2,
+      "publicoFuente": "IMDb",
+      "resenas": [
+        {
+          "texto": "Check out my full review @ https://www.manuelsbento.com/behemoth-2026-a-restrained-pedro-pascal-and-a-nine-composer-score-make-tony-gilroys-drama-worth-seeing/ Rating: B BEHEMOTH!",
+          "autor": "Manuel São Bento",
+          "url": "https://www.themoviedb.org/review/6b0de7aaeb6a6420bbc1ceda"
+        }
+      ],
+      "urlImdb": "https://www.imdb.com/title/tt36415529/",
+      "imdbId": "tt36415529",
+      "tmdbId": 1452168,
+      "votos": 6165
+    },
+    "HO00010396": {
+      "titulo": "Diplo en el reino de los dibujos perdidos",
+      "tituloOriginal": "Smok Diplodok",
+      "director": "Wojtek Wawszczyk",
+      "pais": "Polonia",
+      "ano": 2024,
+      "duracion": 94,
+      "filmId": "HO00010396",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010396?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010396&cinemas=001",
+      "sinopsis": "Diplodocus es un pequeño dinosaurio que vive dentro de los cómics de una artista en decadencia, Ted, quien presionado por el trabajo decide borrar sus diseños anteriores, desatando un caos dentro de los mundos animados que ha creado, además de borrar a los padres de Diplodocus. El infantil reptil descubre su habilidad para teletransportarse, conociendo al mago Hocus Pocus y a unos científicos con quienes comenzará una aventura para encontrar la explicación a la enorme mancha que los quiere eliminar.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "-2PupUVYvT4",
+      "trailers": [
+        "-2PupUVYvT4",
+        "cU5RwlN6c8k",
+        "KJP0JcBl92g",
+        "TzqccbOMJ50"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 6.1,
+      "publicoFuente": "IMDb",
+      "resenas": [
+        {
+          "texto": "Animation artist (Piotr Polak) is struggling to find a new idea for his publisher (Helena Englert) after she rejected his latest idea around a cheeky and curious green dinosaur called…",
+          "autor": "CinemaSerf",
+          "url": "https://www.themoviedb.org/review/68e909cc64aaf7911f5f6875"
+        }
+      ],
+      "urlImdb": "https://www.imdb.com/title/tt27850528/",
+      "imdbId": "tt27850528",
+      "tmdbId": 947478,
+      "votos": 364
+    },
+    "HO00010410": {
+      "titulo": "El circo DOB",
+      "tituloOriginal": "The Circus",
+      "director": "Charles Chaplin",
+      "pais": "Estados Unidos",
+      "ano": 1928,
+      "duracion": 72,
+      "filmId": "HO00010410",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010410?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010410&cinemas=001",
+      "sinopsis": "La última película muda que el célebre Charles Chaplin realizó sigue la historia de un vagabundo que un día es confundido con un carterista. Al huir de la policía, llega accidentalmente a un circo en donde todos creen que la torpe escena es un número de comedia. Gracias a su facilidad para generar risas en el público, el vagabundo Charlot es contratado como payaso y se queda a trabajar ahí, donde rápidamente se enamora de una bellísima jinete a la que intentará conquistar a toda costa. Chaplin dirigió este filme mientras su matrimonio y su estabilidad emocional se desquebrajaban, ocasionando que, al finalizar la grabación, el actor, director, guionista, productor y músico pasara años sin querer volver a mencionarla, a pesar de ello, el filme le valió el premio honorífico de la academia.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "V0mfJ0RXvV0",
+      "trailers": [
+        "V0mfJ0RXvV0",
+        "FTZfMBREBtc",
+        "YEIzkT1eFgc"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 8.1,
+      "publicoFuente": "IMDb",
+      "resenas": [
+        {
+          "texto": "When I'm faced with challenges in my life, I am somewhat heartened by something I learned as a child, that an oyster has to be irritated by a grain of sand in order to eventually make a…",
+          "autor": "talisencrw",
+          "url": "https://www.themoviedb.org/review/570d946ec3a3680a3900070f"
+        },
+        {
+          "texto": "This is definitely my favourite Charlie Chaplin outing for the “Tramp” as he alights at the circus and discovers that he has quite a penchant for entertaining the crowds.",
+          "autor": "CinemaSerf",
+          "url": "https://www.themoviedb.org/review/68e94696c0813c3376aa1b80"
+        }
+      ],
+      "urlImdb": "https://www.imdb.com/title/tt0018773/",
+      "imdbId": "tt0018773",
+      "tmdbId": 28978,
+      "votos": 39221
+    },
+    "HO00008732": {
+      "titulo": "Hombres íntegros",
+      "tituloOriginal": "Hombres Íntegros",
+      "director": "Alejandro Andrade",
+      "pais": "México",
+      "ano": 2024,
+      "duracion": 89,
+      "filmId": "HO00008732",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00008732?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00008732&cinemas=001",
+      "sinopsis": "Alf, un adolescente privilegiado, regresa a la escuela católica después de un año sabático. Al volver, comienza a sentir atracción por Oliver, un alumno nuevo. Para eliminar rumores sobre su orientación sexual, Alf vuelve a convivir con sus antiguos amigos, unos jóvenes prepotentes que terminan convirtiéndose en criminales. Mezclando thriller y drama, Hombres íntegros es una obra necesaria que comparte una reflexión en torno al machismo, la impunidad y cómo se ha normalizado en la sociedad.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "AkMRc5RtoNA",
+      "trailers": [
+        "AkMRc5RtoNA",
+        "PA15ctlUadk"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 6,
+      "publicoFuente": "IMDb",
+      "resenas": [
+        {
+          "texto": "Teenage “Alf” (Andres Revo) has returned to his wealthy parent’s home in Mexico after a gap year in the USA, but he is unsettled.",
+          "autor": "CinemaSerf",
+          "url": "https://www.themoviedb.org/review/69ab061ed68737c16a8c8816"
+        }
+      ],
+      "urlImdb": "https://www.imdb.com/title/tt32276913/",
+      "imdbId": "tt32276913",
+      "tmdbId": 1233094,
+      "votos": 267
+    },
+    "HO00010401": {
+      "titulo": "Palestina 36",
+      "tituloOriginal": "Palestine 36",
+      "director": "Annemarie Jacir",
+      "pais": "Palestina-Reino Unido-Francia-Dinamarca-Noruega-Catar-Arabia Saudita-Jordania-Emiratos Árabes Unidos",
+      "ano": 2025,
+      "duracion": 119,
+      "filmId": "HO00010401",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010401?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010401&cinemas=001",
+      "sinopsis": "¿Qué tan grande es la deuda histórica? Palestina 36, de la cineasta Annemarie Jacir, está ambientada durante la Gran Revuelta Árabe de 1936 contra el Mandato británico en Palestina. A través de la memoria histórica, la resistencia y las heridas de un pueblo, la película nos acerca a una realidad marcada por el despojo, la violencia y la lucha constante por conservar la identidad y el derecho a existir. La directora crea así una denuncia a la historia pues, aunque han pasado 90 años desde aquellos acontecimientos, no pueden entenderse como un episodio aislado, sino como parte de un proceso histórico cuyas consecuencias siguen atravesando la vida de millones de palestinos.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "-VohQHC5TYI",
+      "trailers": [
+        "-VohQHC5TYI",
+        "MbJ9QYYJQlk",
+        "f8XUZZ2xsls",
+        "14H4J8bewDY",
+        "H2sRCNXtIrw",
+        "wWtwnae_5UI"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 7.4,
+      "publicoFuente": "IMDb",
+      "resenas": [
+        {
+          "texto": "With the British Empire trying to reconcile it’s own Palestinian agenda with those of the indigenous cotton farmers and a burgeoning, homeless, Jewish population arriving with expectations…",
+          "autor": "CinemaSerf",
+          "url": "https://www.themoviedb.org/review/69280ea87485f78501a75d57"
+        },
+        {
+          "texto": "By Oren Kessler, author of the book 'Palestine 1936' I have a number of quarrels with this film but I’ve limited myself to three of its most egregious failings: The utter distortion of how…",
+          "autor": "Puffypoofy",
+          "url": "https://www.themoviedb.org/review/6970aab668b90dd9fd26f0c1"
+        },
+        {
+          "texto": "It is difficult to imagine that it's been about 90 years since the events depicted in this landmark historical film, yet the evil Zionist acts depicted in it have only gotten more evil, in…",
+          "autor": "druscilla_of_old",
+          "url": "https://www.themoviedb.org/review/6aa688f577ac7180e5ecbcf7"
+        }
+      ],
+      "urlImdb": "https://www.imdb.com/title/tt29271622/",
+      "imdbId": "tt29271622",
+      "tmdbId": 1432596,
+      "votos": 8857
+    },
+    "HO00010273": {
+      "titulo": "Doce lunas",
+      "tituloOriginal": null,
+      "director": "Victoria Franco",
+      "pais": "México",
+      "ano": 2025,
+      "duracion": 97,
+      "filmId": "HO00010273",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010273?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010273&cinemas=002",
+      "sinopsis": "Doce lunas, la ópera prima de la mexicana Victoria Franco, ejecuta una reflexión acerca del papel de la mujer privilegiada en la sociedad y las presiones a las que se ven sometidas. Seguimos a Sofía, interpretada por Ana de la Reguera, una arquitecta que atraviesa una crisis depresiva y de adicciones después de su última pérdida gestacional, lo que la lleva a sumergirse en un abismo personal sumamente profundo.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "fAUDpnKv3g8",
+      "trailers": [
+        "fAUDpnKv3g8"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 5.9,
+      "publicoFuente": "IMDb",
+      "resenas": [],
+      "urlImdb": "https://www.imdb.com/title/tt36590015/",
+      "imdbId": "tt36590015",
+      "tmdbId": 1464753,
+      "votos": 52
+    },
+    "HO00010184": {
+      "titulo": "Hasta un momento más tarde",
+      "tituloOriginal": null,
+      "director": "Pablo Tamez Sierra",
+      "pais": "México",
+      "ano": 2025,
+      "duracion": 88,
+      "filmId": "HO00010184",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010184?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010184&cinemas=002",
+      "sinopsis": "Hasta un momento más tarde retrata la relación entre Romayne Wheeler, un pianista estadounidense que vive en la Sierra Tarahumara, y Romeyno Gutiérrez, su ahijado rarámuri, quien descubre el piano y cambia su futuro para siempre. Con una mirada cercana, este documental observa cómo la música y la búsqueda de pertenencia unen y, al mismo tiempo, tensionan la relación entre ambos pianistas. El director Pablo Tamez Sierra crea un retrato íntimo sobre los vínculos complejos, los sueños compartidos y la comunidad.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "F4ZyRNRDNv8",
+      "trailers": [
+        "F4ZyRNRDNv8",
+        "kWXd5FS3O1c"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 7.6,
+      "publicoFuente": "IMDb",
+      "resenas": [],
+      "urlImdb": "https://www.imdb.com/title/tt37952580/",
+      "imdbId": "tt37952580",
+      "tmdbId": 1602021,
+      "votos": 18
+    },
+    "HO00009309": {
+      "titulo": "Las hijas del viento",
+      "tituloOriginal": null,
+      "director": "José Camacho",
+      "pais": "México",
+      "ano": 2025,
+      "duracion": 79,
+      "filmId": "HO00009309",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00009309?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009309&cinemas=002",
+      "sinopsis": "El documental Las hijas del viento, nos presenta a Daniela, Adriana y Mónica, tres mujeres deportistas con discapacidad visual quienes sueñan con llegar a los juegos paralímpicos. A través de esta inspiradora historia, las atletas comparten cómo han enfrentado desafíos cotidianos, las grandes metas que tienen por cumplir y el valioso protagonismo que el deporte ha tenido en sus vidas, ya que correr se convirtió en la motivación para superar sus límites y descubrir sus verdaderas fortalezas.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "38-75bV_Sb4",
+      "trailers": [
+        "38-75bV_Sb4"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": null,
+      "publicoFuente": null,
+      "resenas": [],
+      "urlImdb": "https://www.imdb.com/title/tt35629771/",
+      "imdbId": "tt35629771",
+      "tmdbId": 1340270,
+      "votos": 1
     },
     "HO00010402": {
       "titulo": "Cobarde",
@@ -1195,7 +1195,7 @@
       "urlImdb": "https://www.imdb.com/title/tt39328391/",
       "imdbId": "tt39328391",
       "tmdbId": 1437981,
-      "votos": 2400
+      "votos": 2434
     },
     "HO00010269": {
       "titulo": "Mi vecino Totoro DOB",
@@ -1244,7 +1244,7 @@
       "urlImdb": "https://www.imdb.com/title/tt0096283/",
       "imdbId": "tt0096283",
       "tmdbId": 8392,
-      "votos": 445328
+      "votos": 445385
     },
     "HO00007014": {
       "titulo": "Un reino para todos nosotros",
@@ -1302,450 +1302,12 @@
       "urlImdb": "https://www.imdb.com/title/tt32429174/",
       "imdbId": "tt32429174",
       "tmdbId": 1399462,
-      "votos": 2837
+      "votos": 2844
     }
   },
   "funciones": [
     {
       "sede": "003",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00010393",
-      "sala": "Sala 6",
-      "horarios": [
-        "14:00",
-        "18:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00010267",
-      "sala": "Sala 9",
-      "horarios": [
-        "18:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00010175",
-      "sala": "Sala 8",
-      "horarios": [
-        "20:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00009552",
-      "sala": "Sala 4",
-      "horarios": [
-        "20:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00009528",
-      "sala": "Sala 5",
-      "horarios": [
-        "18:45"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00010400",
-      "sala": "Sala 3",
-      "horarios": [
-        "18:00",
-        "20:45"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00010409",
-      "sala": "Sala 1",
-      "horarios": [
-        "17:00",
-        "20:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00010394",
-      "sala": "Sala 9",
-      "horarios": [
-        "16:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00010305",
-      "sala": "Sala 7",
-      "horarios": [
-        "18:45"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00010398",
-      "sala": "Sala 7",
-      "horarios": [
-        "14:00",
-        "21:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00010399",
-      "sala": "Sala 10",
-      "horarios": [
-        "16:00",
-        "21:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00008662",
-      "sala": "Sala 7",
-      "horarios": [
-        "16:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00010255",
-      "sala": "Sala 9",
-      "horarios": [
-        "20:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00010271",
-      "sala": "Sala 10",
-      "horarios": [
-        "18:15"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00010151",
-      "sala": "Sala 2",
-      "horarios": [
-        "17:30",
-        "20:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00009857",
-      "sala": "Sala 8",
-      "horarios": [
-        "16:30",
-        "18:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00010241",
-      "sala": "Sala 5",
-      "horarios": [
-        "14:15",
-        "21:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00009789",
-      "sala": "Sala 5",
-      "horarios": [
-        "16:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00007898",
-      "sala": "Sala 6",
-      "horarios": [
-        "16:00",
-        "20:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00010213",
-      "sala": "Sala 4",
-      "horarios": [
-        "18:00"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00010395",
-      "sala": "Sala 1",
-      "horarios": [
-        "14:00",
-        "16:30",
-        "19:05"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00010396",
-      "sala": "Sala 7",
-      "horarios": [
-        "15:50",
-        "19:45"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00010409",
-      "sala": "Sala 8",
-      "horarios": [
-        "13:05",
-        "16:00",
-        "19:00"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00010394",
-      "sala": "Sala 6",
-      "horarios": [
-        "16:40",
-        "18:15",
-        "20:00"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00008732",
-      "sala": "Sala 5",
-      "horarios": [
-        "13:00",
-        "15:00",
-        "17:10",
-        "19:10"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00010399",
-      "sala": "Sala 2",
-      "horarios": [
-        "13:15",
-        "15:25",
-        "17:40",
-        "19:50"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00009482",
-      "sala": "Sala 7",
-      "horarios": [
-        "14:00",
-        "18:00"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00010151",
-      "sala": "Sala 3",
-      "horarios": [
-        "13:25",
-        "16:15",
-        "19:00"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00010401",
-      "sala": "Sala 4",
-      "horarios": [
-        "14:30",
-        "17:00",
-        "19:30"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00010395",
-      "sala": "Sala 7",
-      "horarios": [
-        "13:00",
-        "15:30",
-        "18:00",
-        "20:40"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00010396",
-      "sala": "Sala 8",
-      "horarios": [
-        "14:10",
-        "16:10",
-        "18:10",
-        "20:10"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00010273",
-      "sala": "Sala 5",
-      "horarios": [
-        "13:50",
-        "15:50",
-        "17:50",
-        "19:50"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00010409",
-      "sala": "Sala 12",
-      "horarios": [
-        "14:00",
-        "17:00",
-        "20:00"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00010410",
-      "sala": "Sala 4",
-      "horarios": [
-        "15:00",
-        "18:40"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00010394",
-      "sala": "Sala 4",
-      "horarios": [
-        "13:20",
-        "16:40",
-        "21:00"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00010184",
-      "sala": "Sala 11",
-      "horarios": [
-        "14:30",
-        "16:20",
-        "18:30",
-        "20:20"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00010398",
-      "sala": "Sala 1",
-      "horarios": [
-        "14:20",
-        "16:40",
-        "19:00"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00008662",
-      "sala": "Sala 6",
-      "horarios": [
-        "13:40",
-        "16:00",
-        "18:20",
-        "20:30"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00009309",
-      "sala": "Sala 2",
-      "horarios": [
-        "13:10",
-        "15:10",
-        "17:10",
-        "19:10"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00010270",
-      "sala": "Sala 9",
-      "horarios": [
-        "14:50",
-        "16:50",
-        "18:50",
-        "20:50"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00009482",
-      "sala": "Sala 3",
-      "horarios": [
-        "13:30",
-        "15:30",
-        "17:30",
-        "19:30"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00010401",
-      "sala": "Sala 10",
-      "horarios": [
-        "14:40",
-        "17:20",
-        "19:40"
-      ]
-    },
-    {
-      "sede": "003",
       "fecha": "2026-12-22",
       "pelicula": "HO00010393",
       "sala": "Sala 6",
@@ -3884,16 +3446,139 @@
     },
     {
       "sede": "003",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00009609",
-      "sala": "Sala 4",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010393",
+      "sala": "Sala 6",
       "horarios": [
-        "15:00"
+        "14:00",
+        "18:00"
       ]
     },
     {
       "sede": "003",
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010267",
+      "sala": "Sala 9",
+      "horarios": [
+        "18:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010175",
+      "sala": "Sala 8",
+      "horarios": [
+        "17:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00009552",
+      "sala": "Sala 4",
+      "horarios": [
+        "20:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010402",
+      "sala": "Sala 7",
+      "horarios": [
+        "13:45",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00009528",
+      "sala": "Sala 5",
+      "horarios": [
+        "14:15",
+        "18:45"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010400",
+      "sala": "Sala 3",
+      "horarios": [
+        "18:00",
+        "20:45"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010409",
+      "sala": "Sala 1",
+      "horarios": [
+        "17:00",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010410",
+      "sala": "Sala 9",
+      "horarios": [
+        "14:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010394",
+      "sala": "Sala 9",
+      "horarios": [
+        "16:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010305",
+      "sala": "Sala 7",
+      "horarios": [
+        "16:15"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010398",
+      "sala": "Sala 7",
+      "horarios": [
+        "18:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010399",
+      "sala": "Sala 10",
+      "horarios": [
+        "16:00",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00008662",
+      "sala": "Sala 4",
+      "horarios": [
+        "18:15"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-28",
       "pelicula": "HO00010122",
       "sala": "Sala 2",
       "horarios": [
@@ -3902,16 +3587,34 @@
     },
     {
       "sede": "003",
-      "fecha": "2026-12-21",
-      "pelicula": "HO00010270",
-      "sala": "Sala 8",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010255",
+      "sala": "Sala 9",
       "horarios": [
-        "14:30"
+        "20:30"
       ]
     },
     {
       "sede": "003",
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010271",
+      "sala": "Sala 10",
+      "horarios": [
+        "18:15"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010270",
+      "sala": "Sala 8",
+      "horarios": [
+        "15:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-28",
       "pelicula": "HO00009482",
       "sala": "Sala 1",
       "horarios": [
@@ -3920,7 +3623,7 @@
     },
     {
       "sede": "003",
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-28",
       "pelicula": "HO00010363",
       "sala": "Sala 10",
       "horarios": [
@@ -3929,7 +3632,56 @@
     },
     {
       "sede": "003",
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010151",
+      "sala": "Sala 2",
+      "horarios": [
+        "17:30",
+        "20:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00009857",
+      "sala": "Sala 8",
+      "horarios": [
+        "19:00",
+        "20:45"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010241",
+      "sala": "Sala 6",
+      "horarios": [
+        "16:00",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00009789",
+      "sala": "Sala 5",
+      "horarios": [
+        "16:30",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010213",
+      "sala": "Sala 4",
+      "horarios": [
+        "15:45"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2026-12-28",
       "pelicula": "HO00010348",
       "sala": "Sala 3",
       "horarios": [
@@ -3938,12 +3690,289 @@
     },
     {
       "sede": "001",
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010395",
+      "sala": "Sala 1",
+      "horarios": [
+        "14:15",
+        "16:45",
+        "19:20"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010267",
+      "sala": "Sala 6",
+      "horarios": [
+        "17:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010396",
+      "sala": "Sala 7",
+      "horarios": [
+        "15:50",
+        "19:45"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010409",
+      "sala": "Sala 8",
+      "horarios": [
+        "13:15",
+        "16:15",
+        "19:10"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-28",
       "pelicula": "HO00010410",
       "sala": "Sala 6",
       "horarios": [
-        "13:35",
+        "13:35"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010394",
+      "sala": "Sala 6",
+      "horarios": [
         "15:10"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00008732",
+      "sala": "Sala 5",
+      "horarios": [
+        "13:20",
+        "15:20",
+        "17:15",
+        "19:15"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010399",
+      "sala": "Sala 2",
+      "horarios": [
+        "13:00",
+        "15:10",
+        "17:25",
+        "19:35"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010255",
+      "sala": "Sala 6",
+      "horarios": [
+        "19:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00009482",
+      "sala": "Sala 7",
+      "horarios": [
+        "14:00",
+        "18:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010151",
+      "sala": "Sala 3",
+      "horarios": [
+        "13:10",
+        "16:00",
+        "18:50"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010401",
+      "sala": "Sala 4",
+      "horarios": [
+        "14:00",
+        "16:30",
+        "19:00"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010395",
+      "sala": "Sala 2",
+      "horarios": [
+        "15:20",
+        "17:50",
+        "20:40"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010267",
+      "sala": "Sala 4",
+      "horarios": [
+        "17:00"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00009858",
+      "sala": "Sala 6",
+      "horarios": [
+        "14:40",
+        "17:20",
+        "19:40"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010402",
+      "sala": "Sala 10",
+      "horarios": [
+        "13:00",
+        "15:30",
+        "18:00",
+        "20:30"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010396",
+      "sala": "Sala 9",
+      "horarios": [
+        "14:10",
+        "16:10",
+        "18:10",
+        "20:10"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010409",
+      "sala": "Sala 12",
+      "horarios": [
+        "14:00",
+        "17:00",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010410",
+      "sala": "Sala 4",
+      "horarios": [
+        "13:20"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010394",
+      "sala": "Sala 4",
+      "horarios": [
+        "15:00"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010398",
+      "sala": "Sala 1",
+      "horarios": [
+        "14:20",
+        "16:40",
+        "19:00"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00008662",
+      "sala": "Sala 8",
+      "horarios": [
+        "13:40",
+        "15:50",
+        "18:20",
+        "20:30"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00009309",
+      "sala": "Sala 3",
+      "horarios": [
+        "13:10",
+        "15:10",
+        "17:10",
+        "19:10"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010255",
+      "sala": "Sala 4",
+      "horarios": [
+        "19:00"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010270",
+      "sala": "Sala 11",
+      "horarios": [
+        "14:50",
+        "16:50",
+        "19:20"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00009482",
+      "sala": "Sala 5",
+      "horarios": [
+        "13:30",
+        "15:30",
+        "17:30",
+        "19:30"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2026-12-28",
+      "pelicula": "HO00010401",
+      "sala": "Sala 7",
+      "horarios": [
+        "13:50",
+        "16:10",
+        "18:30",
+        "20:50"
       ]
     }
   ]
