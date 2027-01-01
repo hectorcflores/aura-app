@@ -1,6 +1,6 @@
 {
-  "generadoEn": "2026-12-30T20:48:53.057Z",
-  "hoy": "2026-12-30",
+  "generadoEn": "2027-01-01T15:47:09.479Z",
+  "hoy": "2027-01-01",
   "sedes": [
     {
       "id": "003",
@@ -19,12 +19,13 @@
     }
   ],
   "fechas": [
-    "2026-12-30",
     "2027-01-01",
     "2027-01-02",
     "2027-01-03",
     "2027-01-04",
-    "2027-01-05"
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07"
   ],
   "peliculas": {
     "HO00010393": {
@@ -79,7 +80,7 @@
       "urlImdb": "https://www.imdb.com/title/tt5954462/",
       "imdbId": "tt5954462",
       "tmdbId": 411003,
-      "votos": 1904
+      "votos": 1906
     },
     "HO00010175": {
       "titulo": "Ávia. El jardín de la memoria",
@@ -107,34 +108,6 @@
       "imdbId": "tt37949592",
       "tmdbId": 1541982,
       "votos": 12
-    },
-    "HO00009552": {
-      "titulo": "Ceniza en la boca",
-      "tituloOriginal": null,
-      "director": "Diego Luna",
-      "pais": "México-Españ",
-      "ano": 2026,
-      "duracion": 97,
-      "filmId": "HO00009552",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00009552?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009552&cinemas=003",
-      "sinopsis": "Lucila y su hermano menor, Diego, abandonan México para reencontrarse en España con su madre, quien lleva ocho años trabajando indocumentada para sostenerlos. Al llegar, la hostil realidad del desarraigo y la precariedad laboral resultan mucho más asfixiantes de lo que proyectaban en sus sueños. El director Diego Luna orquesta un íntimo melodrama de corte social basado en la novela homónima, que indaga con crudeza en la carga de la protagonista, las grietas de la migración y la ruptura familiar.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "gYFzvN9e0dc",
-      "trailers": [
-        "gYFzvN9e0dc",
-        "YPil4DMIE-0"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 6.2,
-      "publicoFuente": "IMDb",
-      "resenas": [],
-      "urlImdb": "https://www.imdb.com/title/tt35717186/",
-      "imdbId": "tt35717186",
-      "tmdbId": 1623608,
-      "votos": 209
     },
     "HO00010402": {
       "titulo": "Cobarde",
@@ -164,7 +137,7 @@
       "urlImdb": "https://www.imdb.com/title/tt39328391/",
       "imdbId": "tt39328391",
       "tmdbId": 1437981,
-      "votos": 2809
+      "votos": 2963
     },
     "HO00009528": {
       "titulo": "Con Hassan en Gaza",
@@ -231,7 +204,7 @@
       "urlImdb": "https://www.imdb.com/title/tt32810496/",
       "imdbId": "tt32810496",
       "tmdbId": 1299046,
-      "votos": 3021
+      "votos": 3030
     },
     "HO00010409": {
       "titulo": "Duna: parte tres",
@@ -259,46 +232,6 @@
       "imdbId": null,
       "tmdbId": 1811898,
       "votos": 0
-    },
-    "HO00010410": {
-      "titulo": "El circo DOB",
-      "tituloOriginal": "The Circus",
-      "director": "Charles Chaplin",
-      "pais": "Estados Unidos",
-      "ano": 1928,
-      "duracion": 72,
-      "filmId": "HO00010410",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010410?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010410&cinemas=003",
-      "sinopsis": "La última película muda que el célebre Charles Chaplin realizó sigue la historia de un vagabundo que un día es confundido con un carterista. Al huir de la policía, llega accidentalmente a un circo en donde todos creen que la torpe escena es un número de comedia. Gracias a su facilidad para generar risas en el público, el vagabundo Charlot es contratado como payaso y se queda a trabajar ahí, donde rápidamente se enamora de una bellísima jinete a la que intentará conquistar a toda costa. Chaplin dirigió este filme mientras su matrimonio y su estabilidad emocional se desquebrajaban, ocasionando que, al finalizar la grabación, el actor, director, guionista, productor y músico pasara años sin querer volver a mencionarla, a pesar de ello, el filme le valió el premio honorífico de la academia.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "V0mfJ0RXvV0",
-      "trailers": [
-        "V0mfJ0RXvV0",
-        "FTZfMBREBtc",
-        "YEIzkT1eFgc"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 8.1,
-      "publicoFuente": "IMDb",
-      "resenas": [
-        {
-          "texto": "When I'm faced with challenges in my life, I am somewhat heartened by something I learned as a child, that an oyster has to be irritated by a grain of sand in order to eventually make a…",
-          "autor": "talisencrw",
-          "url": "https://www.themoviedb.org/review/570d946ec3a3680a3900070f"
-        },
-        {
-          "texto": "This is definitely my favourite Charlie Chaplin outing for the “Tramp” as he alights at the circus and discovers that he has quite a penchant for entertaining the crowds.",
-          "autor": "CinemaSerf",
-          "url": "https://www.themoviedb.org/review/68e94696c0813c3376aa1b80"
-        }
-      ],
-      "urlImdb": "https://www.imdb.com/title/tt0018773/",
-      "imdbId": "tt0018773",
-      "tmdbId": 28978,
-      "votos": 39256
     },
     "HO00010394": {
       "titulo": "El circo SUB",
@@ -338,7 +271,7 @@
       "urlImdb": "https://www.imdb.com/title/tt0018773/",
       "imdbId": "tt0018773",
       "tmdbId": 28978,
-      "votos": 39256
+      "votos": 39264
     },
     "HO00010305": {
       "titulo": "Frío metal",
@@ -360,13 +293,13 @@
       "trailerFuente": "Cineteca Nacional",
       "critica": null,
       "criticaFuente": null,
-      "publico": 7,
+      "publico": 6.8,
       "publicoFuente": "IMDb",
       "resenas": [],
       "urlImdb": "https://www.imdb.com/title/tt32799258/",
       "imdbId": "tt32799258",
       "tmdbId": 1493018,
-      "votos": 34
+      "votos": 35
     },
     "HO00010398": {
       "titulo": "Josephine. Fragmentos de un crimen",
@@ -395,7 +328,7 @@
       "urlImdb": "https://www.imdb.com/title/tt32321285/",
       "imdbId": "tt32321285",
       "tmdbId": 1299329,
-      "votos": 2980
+      "votos": 3036
     },
     "HO00010399": {
       "titulo": "La cena",
@@ -422,7 +355,7 @@
       "urlImdb": "https://www.imdb.com/title/tt35657504/",
       "imdbId": "tt35657504",
       "tmdbId": 1433680,
-      "votos": 3299
+      "votos": 3303
     },
     "HO00008662": {
       "titulo": "La eterna adolescente",
@@ -449,35 +382,34 @@
       "urlImdb": "https://www.imdb.com/title/tt32192764/",
       "imdbId": "tt32192764",
       "tmdbId": 1401364,
-      "votos": 48
+      "votos": 50
     },
-    "HO00010122": {
-      "titulo": "La venganza del Charro Negro",
+    "HO00010254": {
+      "titulo": "Look Back",
       "tituloOriginal": null,
-      "director": "Marvick Núñez",
-      "pais": "México",
+      "director": "Hirokazu Kore-eda",
+      "pais": "Japón",
       "ano": 2026,
-      "duracion": 79,
-      "filmId": "HO00010122",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010122?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010122&cinemas=003",
-      "sinopsis": "El temido Charro Negro regresa para vengarse de Leo San Juan, obligándolo a adentrarse en el inframundo para rescatar a su hermano Nando. Este malévolo plan toma fuerza cuando todas las criaturas que Leo y sus amigos derrotaron en sus anteriores aventuras, como la Llorona y el Chupacabras, vuelven para tomar revancha. Ante dicha amenaza, el carismático grupo de amigos deberá reencontrarse, ayudar a los hermanos, enfrentar a sus enemigos del pasado y, por fin, derrotar al maligno Charro Negro.",
+      "duracion": 100,
+      "filmId": "HO00010254",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010254?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010254&cinemas=003",
+      "sinopsis": "Fujino, una estudiante extrovertida, publica mangas en el periódico escolar. Su vida cambia cuando descubre que comparte espacio con Kyomoto, una chica solitaria con ansiedad social. Un día se conocen en persona y descubren que comparten la misma pasión creativa. A partir de ese momento, forman una amistad que las acompaña a lo largo de trece años mientras navegan por los sueños, los desafíos y los momentos más duros del proceso de convertirse en mangakas [autoras de mangas]. Su vínculo se pone a prueba cuando un trágico suceso las obliga a replantearse su camino y su forma de entender el arte. Estrenada la en 83° Muestra de Venecia, la más reciente película del cineasta japonés Hirokazu Kore-eda construye un bello retrato de la infancia, la vocación artística y el éxito compartido entre amigas.",
       "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "c-FuV_zqL_M",
+      "trailer": "7A33_0b4I7A",
       "trailers": [
-        "c-FuV_zqL_M",
-        "AOMZA1P3aBI"
+        "7A33_0b4I7A"
       ],
       "trailerFuente": "Cineteca Nacional",
       "critica": null,
       "criticaFuente": null,
-      "publico": 6.9,
-      "publicoFuente": "IMDb",
+      "publico": null,
+      "publicoFuente": null,
       "resenas": [],
-      "urlImdb": "https://www.imdb.com/title/tt37959568/",
-      "imdbId": "tt37959568",
-      "tmdbId": 1406492,
-      "votos": 294
+      "urlImdb": null,
+      "imdbId": null,
+      "tmdbId": 1825943,
+      "votos": 0
     },
     "HO00010255": {
       "titulo": "Lumière ¡La aventura continúa!",
@@ -534,7 +466,7 @@
       "urlImdb": "https://www.imdb.com/title/tt50986427/",
       "imdbId": "tt50986427",
       "tmdbId": 1841173,
-      "votos": 200
+      "votos": 206
     },
     "HO00010270": {
       "titulo": "Mi amigo el sol",
@@ -561,7 +493,7 @@
       "urlImdb": "https://www.imdb.com/title/tt22393352/",
       "imdbId": "tt22393352",
       "tmdbId": 1414544,
-      "votos": 19
+      "votos": 20
     },
     "HO00009482": {
       "titulo": "Mi robot y yo",
@@ -596,7 +528,56 @@
       "urlImdb": "https://www.imdb.com/title/tt21469794/",
       "imdbId": "tt21469794",
       "tmdbId": 1019411,
-      "votos": 11267
+      "votos": 11273
+    },
+    "HO00010363": {
+      "titulo": "Mi vecino Totoro SUB",
+      "tituloOriginal": "となりのトトロ",
+      "director": "Hayao Miyazaki",
+      "pais": "Japón",
+      "ano": 1988,
+      "duracion": 86,
+      "filmId": "HO00010363",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010363?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010363&cinemas=003",
+      "sinopsis": "Satsuki y Mei son dos hermanitas que junto a su padre se mudan a una vieja casa de campo, mientras su madre se encuentra hospitalizada. Durante una exploración por el bosque, Mei descubre a los Totoros, unas increíbles criaturas que resultan ser espíritus guardianes del lugar. Su hermana, incrédula al inicio, termina por aventurarse junto a Mei en un viaje mágico con estos entrañables seres; ayudándolas a sobrellevar la ausencia temporal de su madre y a fortalecer su maravillosa hermandad.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "DNrRRj91Wf0",
+      "trailers": [
+        "DNrRRj91Wf0",
+        "BjeBG8Xrci8",
+        "_nv94fL_IA8",
+        "2XUolyeNBHY",
+        "xCtRJOWZCmM",
+        "I0103wkhQ-c",
+        "srW-wajSxog"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 8.1,
+      "publicoFuente": "IMDb",
+      "resenas": [
+        {
+          "texto": "\"Childhood\" in a movie. This is just perfection - a perfect way to while away time and reconnect with your youth.",
+          "autor": "sykobanana",
+          "url": "https://www.themoviedb.org/review/5ec0827ed2147c0022b1f551"
+        },
+        {
+          "texto": "(SPOILER ALERT) I was delighted to see this subtle/multi-layered tale unfold, which seemed to play well to both a childhood audience, keen on likable characters/compelling imagination, and…",
+          "autor": "20thCentury",
+          "url": "https://www.themoviedb.org/review/5f153a6e78570e00325c4b1b"
+        },
+        {
+          "texto": "Aggressively cute. <em'My Neighbor Totoro'</em holds an extremely hearty story, one told via impeccably beautiful animation.",
+          "autor": "r96sk",
+          "url": "https://www.themoviedb.org/review/65b5058358efd3017cca6daa"
+        }
+      ],
+      "urlImdb": "https://www.imdb.com/title/tt0096283/",
+      "imdbId": "tt0096283",
+      "tmdbId": 8392,
+      "votos": 446108
     },
     "HO00010151": {
       "titulo": "Minotauro",
@@ -696,7 +677,7 @@
       "urlImdb": "https://www.imdb.com/title/tt44766123/",
       "imdbId": "tt44766123",
       "tmdbId": 1755291,
-      "votos": 13058
+      "votos": 13272
     },
     "HO00009789": {
       "titulo": "Punto de fuga",
@@ -752,156 +733,60 @@
       "urlImdb": "https://www.imdb.com/title/tt36472181/",
       "imdbId": "tt36472181",
       "tmdbId": 1401106,
-      "votos": 1451
+      "votos": 1460
     },
-    "HO00010348": {
-      "titulo": "Wildwood: El Bosque Salvaje SUB",
-      "tituloOriginal": "Wildwood: El bosque salvaje SUB",
-      "director": "Travis Knight",
-      "pais": "Estados Unidos",
+    "HO00010416": {
+      "titulo": "Werwulf",
+      "tituloOriginal": null,
+      "director": "Robert Eggers",
+      "pais": "Reino Unido-Estados Unidos",
       "ano": 2026,
-      "duracion": 132,
-      "filmId": "HO00010348",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010348?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010348&cinemas=003",
-      "sinopsis": "Cuando su hermano menor es secuestrado por una parvada de cuervos, Prue Mckeel inicia una desesperada misión de rescate. Acompañada por su leal amigo Curtis, Prue se adentra en un mundo de animales parlantes, bandidos y poderosos personajes motivados por la ambición. Para lograr salvar a su hermanito y proteger el futuro de Wildwood, la protagonista tendrá que arriesgarlo todo. Rompiendo el récord de duración en stop-motion, esta cinta crea una aventura épica sobre el amor, el sacrificio y la magia.",
+      "duracion": 120,
+      "filmId": "HO00010416",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010416?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010416&cinemas=003",
+      "sinopsis": "Un campesino en la Inglaterra medieval es víctima de una maldición que lo transforma en un sanguinario hombre lobo, mientras lucha por proteger a su familia y salvar su alma de un cazador implacable. Robert Eggers vuelve al terror gótico de época con su particular estilo asentado en el rigor histórico y una atmósfera inquietante, haciendo de esta película su obra más visceral hasta la fecha. Werwulf es una desgarradora historia sobre la devoción, la condenación y el demonio que todos llevamos dentro.",
       "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "PMvMsuiFVKQ",
+      "trailer": "mOkMlOOIgUA",
       "trailers": [
-        "PMvMsuiFVKQ",
-        "1KfKStJutDM",
-        "qWX1ba0f-Qg",
-        "U4Y2NcrxCT8",
-        "WUt70UreN0o",
-        "1IY1y2NH0B4",
-        "B2Cx_5_YLxQ",
-        "w6pdNIgBT0s",
-        "LF1NMUUIkNM",
-        "zZ2P4vI0-n8",
-        "XmAs9q3Md50",
-        "SNt22U9ia1M",
-        "LVTIjSelhCI",
-        "aGBz-swP9IE",
-        "I3RRLDKN0gE",
-        "AFI_iIMyrVw",
-        "TdrXTegGf0M",
-        "zPSFJQd8YMk",
-        "lvD7GO0cYN8",
-        "Co8QLut1Of0",
-        "KnINr5uVPbE",
-        "AGR8MRZck3s",
-        "IY5rrLu598I",
-        "BfeBrJWx0f8",
-        "chOQgDF_LkI",
-        "bJQGtSeLPII",
-        "GJ-iWFVVLWQ",
-        "wr1XCDrHqYM",
-        "hN3lP4Fx1qg",
-        "dtr5JL1zkiM",
-        "evd9oEf-nrI",
-        "ZNBavF4vsN8",
-        "fRIlIfLgRNQ",
-        "jIbNy4qgtdg",
-        "WF3AZrw5yNI",
-        "RSCFJpP1oZI",
-        "pf9VXMWAmLQ",
-        "O5dGmNBu-wk",
-        "POneS8h1jyU",
-        "Prv_FLWLlq8"
+        "mOkMlOOIgUA",
+        "v7D9ebpUTLw",
+        "7iJ_opZCCgo",
+        "m7oRH0jExvI",
+        "3CZMtVjrhNY",
+        "gkV-6UHbTxU",
+        "csmQLalfX4Q",
+        "SEcponM1ppg",
+        "Q9yT68NytpA",
+        "CL1EFACsWag",
+        "cmjpadVj-Vk"
       ],
       "trailerFuente": "Cineteca Nacional",
       "critica": null,
       "criticaFuente": null,
-      "publico": 8.3,
+      "publico": 7.5,
       "publicoFuente": "IMDb",
       "resenas": [
         {
-          "texto": "Check out my full review @ https://www.manuelsbento.com/wildwood-2026-laika-delivers-a-stop-motion-generational-masterpiece/ Rating: A+ WILDWOOD is a true masterpiece, and I don't use that…",
+          "texto": "Check out my full review @ https://www.manuelsbento.com/werwulf-2026-aaron-taylor-johnsons-ferocious-physical-performance-powers-eggers-medieval-horror/ Rating: B- WERWULF is Robert Eggers…",
           "autor": "Manuel São Bento",
-          "url": "https://www.themoviedb.org/review/6adb78ce5c0b39dee051a6c9"
+          "url": "https://www.themoviedb.org/review/6b2bf6ce21fd765fbf0281f3"
         },
         {
-          "texto": "Technically its a marvel, but storywise it really falls flat. The stop-motion animation is so well done and fluid it looks like it could be computer generated.",
-          "autor": "nkuk",
-          "url": "https://www.themoviedb.org/review/6adbc174fdec4c9f8ea3e92c"
+          "texto": "Set in grim 14th century England, Werwulf strips away every familiar movie monster trope to deliver an uncompromising, terrifying folk horror experience about devotion, damnation, and the…",
+          "autor": "Harish Napa Janakiraman",
+          "url": "https://www.themoviedb.org/review/6b2d9ead9d01fa5249e7ad6a"
         },
         {
-          "texto": "A Defiant Handcrafted Miracle in an Age of Plastic Cinema There is a moment early in Wildwood when the Pacific Northwest sun filters through a canopy of moss draped Douglas firs, catching…",
-          "autor": "aleo4",
-          "url": "https://www.themoviedb.org/review/6aea4caeca9aed1f7dc35326"
+          "texto": "I'm very Disappointed in this film. Robert Eggers constantly claims to be history obsessed and slowly became one of my favorite directors.",
+          "autor": "MllwAlms",
+          "url": "https://www.themoviedb.org/review/6b30c96c55004449369a53ba"
         }
       ],
-      "urlImdb": "https://www.imdb.com/title/tt2056785/",
-      "imdbId": "tt2056785",
-      "tmdbId": 791523,
-      "votos": 53033
-    },
-    "HO00010395": {
-      "titulo": "¡Behemoth! Una vida en piezas",
-      "tituloOriginal": "¡Behemoth!",
-      "director": "Tony Gilroy",
-      "pais": "Estados Unidos",
-      "ano": 2026,
-      "duracion": 124,
-      "filmId": "HO00010395",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010395?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010395&cinemas=001",
-      "sinopsis": "Pedro Pascal interpreta al virtuoso Alex Serian, un violonchelista heredero de un imponente legado familiar de músicos. Tras romper su tormentosa relación amorosa y vivir veinte años de giras mundiales, decide abandonar la orquesta de Chicago para volver a Los Ángeles y cuidar de su madre. Su regreso se convierte en una reflexión entre su pasado y presente, donde el antiguo niño prodigio enfrentará el reto de elegir su propio destino y buscará revivir su pasión con la composición de bandas sonoras.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "7d3pCKN3b-U",
-      "trailers": [
-        "7d3pCKN3b-U",
-        "p0dTx_S9PCs",
-        "6WsEIbus8AY",
-        "oFHK51-fQH0",
-        "eutvQs_UVds",
-        "kYD_z2fbn1k",
-        "dlSfGslM_iY",
-        "jhW9Si7glAQ",
-        "DNyEL8WoxsY",
-        "2dUGnlLoSeU",
-        "1Ta3QcYyhrk",
-        "FB0Vg_zjv1o",
-        "zPeDylHG7k4",
-        "2N5kgL4Ay8c",
-        "9QsvGXsHing",
-        "uMipyQSEOJs",
-        "hzZDdl9C5J8",
-        "De59Eh13zg8",
-        "h4U49V7daAA",
-        "AU-RKacXbZ0",
-        "NbhaXZT-cO0",
-        "I6tMFYT9s7E",
-        "xOiIgN2n2v8",
-        "nlHocRZln8c",
-        "TrMGdrCJ5Ck"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 7.2,
-      "publicoFuente": "IMDb",
-      "resenas": [
-        {
-          "texto": "Finding the happiness we seek in life can be elusive and challenging. Just ask Alex Serian (Pedro Pascal).",
-          "autor": "Brent Marchant",
-          "url": "https://www.themoviedb.org/review/6ae644e1936f36dd81080506"
-        },
-        {
-          "texto": "Check out my full review @ https://www.manuelsbento.com/behemoth-2026-a-restrained-pedro-pascal-and-a-nine-composer-score-make-tony-gilroys-drama-worth-seeing/ Rating: B BEHEMOTH!",
-          "autor": "Manuel São Bento",
-          "url": "https://www.themoviedb.org/review/6b0de7aaeb6a6420bbc1ceda"
-        },
-        {
-          "texto": "We open with cellist \"Alex\" (Pedro Pascal) availing himself of just about every fire escape and basement corridor in a concert venue to escape a pursuing lady/sponsor/stalker(?).",
-          "autor": "CinemaSerf",
-          "url": "https://www.themoviedb.org/review/6b2fe54220c2500d12e81429"
-        }
-      ],
-      "urlImdb": "https://www.imdb.com/title/tt36415529/",
-      "imdbId": "tt36415529",
-      "tmdbId": 1452168,
-      "votos": 6670
+      "urlImdb": "https://www.imdb.com/title/tt35514120/",
+      "imdbId": "tt35514120",
+      "tmdbId": 1421903,
+      "votos": 10797
     },
     "HO00010396": {
       "titulo": "Diplo en el reino de los dibujos perdidos",
@@ -939,6 +824,46 @@
       "tmdbId": 947478,
       "votos": 367
     },
+    "HO00010410": {
+      "titulo": "El circo DOB",
+      "tituloOriginal": "The Circus",
+      "director": "Charles Chaplin",
+      "pais": "Estados Unidos",
+      "ano": 1928,
+      "duracion": 72,
+      "filmId": "HO00010410",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010410?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010410&cinemas=001",
+      "sinopsis": "La última película muda que el célebre Charles Chaplin realizó sigue la historia de un vagabundo que un día es confundido con un carterista. Al huir de la policía, llega accidentalmente a un circo en donde todos creen que la torpe escena es un número de comedia. Gracias a su facilidad para generar risas en el público, el vagabundo Charlot es contratado como payaso y se queda a trabajar ahí, donde rápidamente se enamora de una bellísima jinete a la que intentará conquistar a toda costa. Chaplin dirigió este filme mientras su matrimonio y su estabilidad emocional se desquebrajaban, ocasionando que, al finalizar la grabación, el actor, director, guionista, productor y músico pasara años sin querer volver a mencionarla, a pesar de ello, el filme le valió el premio honorífico de la academia.",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "V0mfJ0RXvV0",
+      "trailers": [
+        "V0mfJ0RXvV0",
+        "FTZfMBREBtc",
+        "YEIzkT1eFgc"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 8.1,
+      "publicoFuente": "IMDb",
+      "resenas": [
+        {
+          "texto": "When I'm faced with challenges in my life, I am somewhat heartened by something I learned as a child, that an oyster has to be irritated by a grain of sand in order to eventually make a…",
+          "autor": "talisencrw",
+          "url": "https://www.themoviedb.org/review/570d946ec3a3680a3900070f"
+        },
+        {
+          "texto": "This is definitely my favourite Charlie Chaplin outing for the “Tramp” as he alights at the circus and discovers that he has quite a penchant for entertaining the crowds.",
+          "autor": "CinemaSerf",
+          "url": "https://www.themoviedb.org/review/68e94696c0813c3376aa1b80"
+        }
+      ],
+      "urlImdb": "https://www.imdb.com/title/tt0018773/",
+      "imdbId": "tt0018773",
+      "tmdbId": 28978,
+      "votos": 39264
+    },
     "HO00008732": {
       "titulo": "Hombres íntegros",
       "tituloOriginal": "Hombres Íntegros",
@@ -971,7 +896,7 @@
       "urlImdb": "https://www.imdb.com/title/tt32276913/",
       "imdbId": "tt32276913",
       "tmdbId": 1233094,
-      "votos": 274
+      "votos": 275
     },
     "HO00010401": {
       "titulo": "Palestina 36",
@@ -1019,7 +944,35 @@
       "urlImdb": "https://www.imdb.com/title/tt29271622/",
       "imdbId": "tt29271622",
       "tmdbId": 1432596,
-      "votos": 8888
+      "votos": 8905
+    },
+    "HO00007014": {
+      "titulo": "Un reino para todos nosotros",
+      "tituloOriginal": "Un Reino Para Todos Nosotros",
+      "director": "Miguel Angel Uriega",
+      "pais": "México-Colombia",
+      "ano": 2023,
+      "duracion": 85,
+      "filmId": "HO00007014",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00007014?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00007014&cinemas=001",
+      "sinopsis": "Fran y Seradín son dos hermanos que sueñan con abandonar su pueblo y viajar a El Reino, un paraíso resguardado por grandes murallas y al que solo podrán acceder a través de La Bestia, una peligrosa y enorme criatura. Durante su viaje, las circunstancias se complican y son separados. Ahora, tendrán que hacer todo lo necesario para reencontrarse en esta increíble fabula que formó parte de la Selección Oficial del Cine de Guadalajara en la categoría Largometraje Internacional de An",
+      "sinopsisFuente": "Cineteca Nacional",
+      "trailer": "L5SY7S-qtYg",
+      "trailers": [
+        "L5SY7S-qtYg",
+        "jBXxzY_qa88"
+      ],
+      "trailerFuente": "Cineteca Nacional",
+      "critica": null,
+      "criticaFuente": null,
+      "publico": 7.4,
+      "publicoFuente": "IMDb",
+      "resenas": [],
+      "urlImdb": "https://www.imdb.com/title/tt22393336/",
+      "imdbId": "tt22393336",
+      "tmdbId": 1135829,
+      "votos": 32
     },
     "HO00009858": {
       "titulo": "Calle Málaga",
@@ -1049,7 +1002,7 @@
       "urlImdb": "https://www.imdb.com/title/tt32429174/",
       "imdbId": "tt32429174",
       "tmdbId": 1399462,
-      "votos": 2887
+      "votos": 2895
     },
     "HO00009309": {
       "titulo": "Las hijas del viento",
@@ -1078,161 +1031,33 @@
       "tmdbId": 1340270,
       "votos": 1
     },
-    "HO00010254": {
-      "titulo": "Look Back",
+    "HO00010122": {
+      "titulo": "La venganza del Charro Negro",
       "tituloOriginal": null,
-      "director": "Hirokazu Kore-eda",
-      "pais": "Japón",
+      "director": "Marvick Núñez",
+      "pais": "México",
       "ano": 2026,
-      "duracion": 100,
-      "filmId": "HO00010254",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010254?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010254&cinemas=003",
-      "sinopsis": "Fujino, una estudiante extrovertida, publica mangas en el periódico escolar. Su vida cambia cuando descubre que comparte espacio con Kyomoto, una chica solitaria con ansiedad social. Un día se conocen en persona y descubren que comparten la misma pasión creativa. A partir de ese momento, forman una amistad que las acompaña a lo largo de trece años mientras navegan por los sueños, los desafíos y los momentos más duros del proceso de convertirse en mangakas [autoras de mangas]. Su vínculo se pone a prueba cuando un trágico suceso las obliga a replantearse su camino y su forma de entender el arte. Estrenada la en 83° Muestra de Venecia, la más reciente película del cineasta japonés Hirokazu Kore-eda construye un bello retrato de la infancia, la vocación artística y el éxito compartido entre amigas.",
+      "duracion": 79,
+      "filmId": "HO00010122",
+      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010122?referenceScheme=Cinema&allowPlaceHolder",
+      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010122&cinemas=003",
+      "sinopsis": "El temido Charro Negro regresa para vengarse de Leo San Juan, obligándolo a adentrarse en el inframundo para rescatar a su hermano Nando. Este malévolo plan toma fuerza cuando todas las criaturas que Leo y sus amigos derrotaron en sus anteriores aventuras, como la Llorona y el Chupacabras, vuelven para tomar revancha. Ante dicha amenaza, el carismático grupo de amigos deberá reencontrarse, ayudar a los hermanos, enfrentar a sus enemigos del pasado y, por fin, derrotar al maligno Charro Negro.",
       "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "7A33_0b4I7A",
+      "trailer": "c-FuV_zqL_M",
       "trailers": [
-        "7A33_0b4I7A"
+        "c-FuV_zqL_M",
+        "AOMZA1P3aBI"
       ],
       "trailerFuente": "Cineteca Nacional",
       "critica": null,
       "criticaFuente": null,
-      "publico": null,
-      "publicoFuente": null,
-      "resenas": [],
-      "urlImdb": null,
-      "imdbId": null,
-      "tmdbId": 1825943,
-      "votos": 0
-    },
-    "HO00010363": {
-      "titulo": "Mi vecino Totoro SUB",
-      "tituloOriginal": "となりのトトロ",
-      "director": "Hayao Miyazaki",
-      "pais": "Japón",
-      "ano": 1988,
-      "duracion": 86,
-      "filmId": "HO00010363",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010363?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010363&cinemas=003",
-      "sinopsis": "Satsuki y Mei son dos hermanitas que junto a su padre se mudan a una vieja casa de campo, mientras su madre se encuentra hospitalizada. Durante una exploración por el bosque, Mei descubre a los Totoros, unas increíbles criaturas que resultan ser espíritus guardianes del lugar. Su hermana, incrédula al inicio, termina por aventurarse junto a Mei en un viaje mágico con estos entrañables seres; ayudándolas a sobrellevar la ausencia temporal de su madre y a fortalecer su maravillosa hermandad.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "DNrRRj91Wf0",
-      "trailers": [
-        "DNrRRj91Wf0",
-        "BjeBG8Xrci8",
-        "_nv94fL_IA8",
-        "2XUolyeNBHY",
-        "xCtRJOWZCmM",
-        "I0103wkhQ-c",
-        "srW-wajSxog"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 8.1,
-      "publicoFuente": "IMDb",
-      "resenas": [
-        {
-          "texto": "\"Childhood\" in a movie. This is just perfection - a perfect way to while away time and reconnect with your youth.",
-          "autor": "sykobanana",
-          "url": "https://www.themoviedb.org/review/5ec0827ed2147c0022b1f551"
-        },
-        {
-          "texto": "(SPOILER ALERT) I was delighted to see this subtle/multi-layered tale unfold, which seemed to play well to both a childhood audience, keen on likable characters/compelling imagination, and…",
-          "autor": "20thCentury",
-          "url": "https://www.themoviedb.org/review/5f153a6e78570e00325c4b1b"
-        },
-        {
-          "texto": "Aggressively cute. <em'My Neighbor Totoro'</em holds an extremely hearty story, one told via impeccably beautiful animation.",
-          "autor": "r96sk",
-          "url": "https://www.themoviedb.org/review/65b5058358efd3017cca6daa"
-        }
-      ],
-      "urlImdb": "https://www.imdb.com/title/tt0096283/",
-      "imdbId": "tt0096283",
-      "tmdbId": 8392,
-      "votos": 445935
-    },
-    "HO00010416": {
-      "titulo": "Werwulf",
-      "tituloOriginal": null,
-      "director": "Robert Eggers",
-      "pais": "Reino Unido-Estados Unidos",
-      "ano": 2026,
-      "duracion": 120,
-      "filmId": "HO00010416",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010416?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010416&cinemas=003",
-      "sinopsis": "Un campesino en la Inglaterra medieval es víctima de una maldición que lo transforma en un sanguinario hombre lobo, mientras lucha por proteger a su familia y salvar su alma de un cazador implacable. Robert Eggers vuelve al terror gótico de época con su particular estilo asentado en el rigor histórico y una atmósfera inquietante, haciendo de esta película su obra más visceral hasta la fecha. Werwulf es una desgarradora historia sobre la devoción, la condenación y el demonio que todos llevamos dentro.",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "mOkMlOOIgUA",
-      "trailers": [
-        "mOkMlOOIgUA",
-        "v7D9ebpUTLw",
-        "7iJ_opZCCgo",
-        "m7oRH0jExvI",
-        "gkV-6UHbTxU",
-        "csmQLalfX4Q",
-        "SEcponM1ppg",
-        "Q9yT68NytpA",
-        "CL1EFACsWag",
-        "cmjpadVj-Vk"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 7.5,
-      "publicoFuente": "IMDb",
-      "resenas": [
-        {
-          "texto": "Check out my full review @ https://www.manuelsbento.com/werwulf-2026-aaron-taylor-johnsons-ferocious-physical-performance-powers-eggers-medieval-horror/ Rating: B- WERWULF is Robert Eggers…",
-          "autor": "Manuel São Bento",
-          "url": "https://www.themoviedb.org/review/6b2bf6ce21fd765fbf0281f3"
-        },
-        {
-          "texto": "Set in grim 14th century England, Werwulf strips away every familiar movie monster trope to deliver an uncompromising, terrifying folk horror experience about devotion, damnation, and the…",
-          "autor": "Harish Napa Janakiraman",
-          "url": "https://www.themoviedb.org/review/6b2d9ead9d01fa5249e7ad6a"
-        },
-        {
-          "texto": "I'm very Disappointed in this film. Robert Eggers constantly claims to be history obsessed and slowly became one of my favorite directors.",
-          "autor": "MllwAlms",
-          "url": "https://www.themoviedb.org/review/6b30c96c55004449369a53ba"
-        }
-      ],
-      "urlImdb": "https://www.imdb.com/title/tt35514120/",
-      "imdbId": "tt35514120",
-      "tmdbId": 1421903,
-      "votos": 7897
-    },
-    "HO00007014": {
-      "titulo": "Un reino para todos nosotros",
-      "tituloOriginal": "Un Reino Para Todos Nosotros",
-      "director": "Miguel Angel Uriega",
-      "pais": "México-Colombia",
-      "ano": 2023,
-      "duracion": 85,
-      "filmId": "HO00007014",
-      "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00007014?referenceScheme=Cinema&allowPlaceHolder",
-      "urlCineteca": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00007014&cinemas=001",
-      "sinopsis": "Fran y Seradín son dos hermanos que sueñan con abandonar su pueblo y viajar a El Reino, un paraíso resguardado por grandes murallas y al que solo podrán acceder a través de La Bestia, una peligrosa y enorme criatura. Durante su viaje, las circunstancias se complican y son separados. Ahora, tendrán que hacer todo lo necesario para reencontrarse en esta increíble fabula que formó parte de la Selección Oficial del Cine de Guadalajara en la categoría Largometraje Internacional de An",
-      "sinopsisFuente": "Cineteca Nacional",
-      "trailer": "L5SY7S-qtYg",
-      "trailers": [
-        "L5SY7S-qtYg",
-        "jBXxzY_qa88"
-      ],
-      "trailerFuente": "Cineteca Nacional",
-      "critica": null,
-      "criticaFuente": null,
-      "publico": 7.5,
+      "publico": 6.9,
       "publicoFuente": "IMDb",
       "resenas": [],
-      "urlImdb": "https://www.imdb.com/title/tt22393336/",
-      "imdbId": "tt22393336",
-      "tmdbId": 1135829,
-      "votos": 31
+      "urlImdb": "https://www.imdb.com/title/tt37959568/",
+      "imdbId": "tt37959568",
+      "tmdbId": 1406492,
+      "votos": 296
     },
     "HO00010269": {
       "titulo": "Mi vecino Totoro DOB",
@@ -1281,502 +1106,10 @@
       "urlImdb": "https://www.imdb.com/title/tt0096283/",
       "imdbId": "tt0096283",
       "tmdbId": 8392,
-      "votos": 445935
+      "votos": 446108
     }
   },
   "funciones": [
-    {
-      "sede": "003",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010393",
-      "sala": "Sala 6",
-      "horarios": [
-        "14:00",
-        "18:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010267",
-      "sala": "Sala 9",
-      "horarios": [
-        "18:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010175",
-      "sala": "Sala 8",
-      "horarios": [
-        "17:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00009552",
-      "sala": "Sala 4",
-      "horarios": [
-        "20:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010402",
-      "sala": "Sala 7",
-      "horarios": [
-        "13:45",
-        "21:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00009528",
-      "sala": "Sala 5",
-      "horarios": [
-        "14:15",
-        "18:45"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010400",
-      "sala": "Sala 3",
-      "horarios": [
-        "18:00",
-        "20:45"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010409",
-      "sala": "Sala 1",
-      "horarios": [
-        "17:00",
-        "20:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010410",
-      "sala": "Sala 9",
-      "horarios": [
-        "14:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010394",
-      "sala": "Sala 9",
-      "horarios": [
-        "16:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010305",
-      "sala": "Sala 7",
-      "horarios": [
-        "16:15"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010398",
-      "sala": "Sala 7",
-      "horarios": [
-        "18:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010399",
-      "sala": "Sala 10",
-      "horarios": [
-        "16:00",
-        "21:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00008662",
-      "sala": "Sala 4",
-      "horarios": [
-        "18:15"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010122",
-      "sala": "Sala 2",
-      "horarios": [
-        "14:45"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010255",
-      "sala": "Sala 9",
-      "horarios": [
-        "20:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010271",
-      "sala": "Sala 10",
-      "horarios": [
-        "18:15"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010270",
-      "sala": "Sala 8",
-      "horarios": [
-        "15:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00009482",
-      "sala": "Sala 1",
-      "horarios": [
-        "15:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010151",
-      "sala": "Sala 2",
-      "horarios": [
-        "17:30",
-        "20:30"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00009857",
-      "sala": "Sala 8",
-      "horarios": [
-        "19:00",
-        "20:45"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010241",
-      "sala": "Sala 6",
-      "horarios": [
-        "16:00",
-        "20:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00009789",
-      "sala": "Sala 5",
-      "horarios": [
-        "16:30",
-        "21:00"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010213",
-      "sala": "Sala 4",
-      "horarios": [
-        "15:45"
-      ]
-    },
-    {
-      "sede": "003",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010348",
-      "sala": "Sala 3",
-      "horarios": [
-        "15:15"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010395",
-      "sala": "Sala 1",
-      "horarios": [
-        "14:15",
-        "16:45",
-        "19:20"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010267",
-      "sala": "Sala 6",
-      "horarios": [
-        "17:00"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010396",
-      "sala": "Sala 7",
-      "horarios": [
-        "15:50",
-        "19:45"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010409",
-      "sala": "Sala 8",
-      "horarios": [
-        "13:15",
-        "16:15",
-        "19:10"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010394",
-      "sala": "Sala 6",
-      "horarios": [
-        "15:10"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00008732",
-      "sala": "Sala 5",
-      "horarios": [
-        "13:20",
-        "15:20",
-        "17:15",
-        "19:15"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010399",
-      "sala": "Sala 2",
-      "horarios": [
-        "13:00",
-        "15:10",
-        "17:25",
-        "19:35"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010255",
-      "sala": "Sala 6",
-      "horarios": [
-        "19:00"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00009482",
-      "sala": "Sala 7",
-      "horarios": [
-        "14:00",
-        "18:00"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010151",
-      "sala": "Sala 3",
-      "horarios": [
-        "13:10",
-        "16:00",
-        "18:50"
-      ]
-    },
-    {
-      "sede": "001",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010401",
-      "sala": "Sala 4",
-      "horarios": [
-        "14:00",
-        "16:30",
-        "19:00"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010395",
-      "sala": "Sala 2",
-      "horarios": [
-        "15:20",
-        "17:50",
-        "20:40"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010267",
-      "sala": "Sala 4",
-      "horarios": [
-        "17:00"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00009858",
-      "sala": "Sala 6",
-      "horarios": [
-        "14:40",
-        "17:20",
-        "19:40"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010402",
-      "sala": "Sala 10",
-      "horarios": [
-        "13:00",
-        "15:30",
-        "18:00",
-        "20:30"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010396",
-      "sala": "Sala 9",
-      "horarios": [
-        "14:10",
-        "16:10",
-        "18:10",
-        "20:10"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010409",
-      "sala": "Sala 12",
-      "horarios": [
-        "14:00",
-        "17:00",
-        "20:00"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010394",
-      "sala": "Sala 4",
-      "horarios": [
-        "15:00"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010398",
-      "sala": "Sala 1",
-      "horarios": [
-        "14:20",
-        "16:40",
-        "19:00"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00009309",
-      "sala": "Sala 3",
-      "horarios": [
-        "13:10",
-        "15:10",
-        "17:10",
-        "19:10"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010255",
-      "sala": "Sala 4",
-      "horarios": [
-        "19:00"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010270",
-      "sala": "Sala 11",
-      "horarios": [
-        "14:50",
-        "16:50",
-        "19:20"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00009482",
-      "sala": "Sala 5",
-      "horarios": [
-        "13:30",
-        "15:30",
-        "17:30",
-        "19:30"
-      ]
-    },
-    {
-      "sede": "002",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010401",
-      "sala": "Sala 7",
-      "horarios": [
-        "13:50",
-        "16:10",
-        "18:30",
-        "20:50"
-      ]
-    },
     {
       "sede": "003",
       "fecha": "2027-01-01",
@@ -4332,7 +3665,196 @@
     },
     {
       "sede": "003",
-      "fecha": "2026-12-30",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010393",
+      "sala": "Sala 6",
+      "horarios": [
+        "14:00",
+        "18:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010267",
+      "sala": "Sala 9",
+      "horarios": [
+        "18:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010175",
+      "sala": "Sala 8",
+      "horarios": [
+        "20:45"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010402",
+      "sala": "Sala 7",
+      "horarios": [
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00009528",
+      "sala": "Sala 5",
+      "horarios": [
+        "14:15",
+        "18:45"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010400",
+      "sala": "Sala 4",
+      "horarios": [
+        "18:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010409",
+      "sala": "Sala 1",
+      "horarios": [
+        "14:00",
+        "17:00",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010410",
+      "sala": "Sala 9",
+      "horarios": [
+        "14:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010394",
+      "sala": "Sala 9",
+      "horarios": [
+        "16:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010305",
+      "sala": "Sala 7",
+      "horarios": [
+        "16:15"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010398",
+      "sala": "Sala 7",
+      "horarios": [
+        "18:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010399",
+      "sala": "Sala 10",
+      "horarios": [
+        "16:00",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00008662",
+      "sala": "Sala 4",
+      "horarios": [
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010122",
+      "sala": "Sala 2",
+      "horarios": [
+        "12:30",
+        "14:45"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010254",
+      "sala": "Sala 3",
+      "horarios": [
+        "18:45",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010255",
+      "sala": "Sala 9",
+      "horarios": [
+        "20:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010271",
+      "sala": "Sala 10",
+      "horarios": [
+        "18:15"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010270",
+      "sala": "Sala 8",
+      "horarios": [
+        "13:00",
+        "15:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00009482",
+      "sala": "Sala 3",
+      "horarios": [
+        "12:30",
+        "16:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010269",
+      "sala": "Sala 10",
+      "horarios": [
+        "12:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-06",
       "pelicula": "HO00010363",
       "sala": "Sala 10",
       "horarios": [
@@ -4340,33 +3862,828 @@
       ]
     },
     {
+      "sede": "003",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00009857",
+      "sala": "Sala 8",
+      "horarios": [
+        "17:00",
+        "19:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010241",
+      "sala": "Sala 6",
+      "horarios": [
+        "16:00",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00009789",
+      "sala": "Sala 5",
+      "horarios": [
+        "16:30",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010213",
+      "sala": "Sala 4",
+      "horarios": [
+        "15:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010416",
+      "sala": "Sala 2",
+      "horarios": [
+        "18:00",
+        "21:00"
+      ]
+    },
+    {
       "sede": "001",
-      "fecha": "2026-12-30",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010396",
+      "sala": "Sala 3",
+      "horarios": [
+        "16:00",
+        "19:45"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010409",
+      "sala": "Sala 8",
+      "horarios": [
+        "13:00",
+        "16:00",
+        "19:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2027-01-06",
       "pelicula": "HO00010410",
       "sala": "Sala 6",
       "horarios": [
-        "13:35"
+        "13:30",
+        "15:05"
       ]
     },
     {
-      "sede": "002",
-      "fecha": "2026-12-30",
-      "pelicula": "HO00010410",
+      "sede": "001",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010394",
+      "sala": "Sala 6",
+      "horarios": [
+        "16:40",
+        "18:15",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00008732",
+      "sala": "Sala 5",
+      "horarios": [
+        "13:20",
+        "15:20",
+        "17:15",
+        "19:15"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010399",
+      "sala": "Sala 2",
+      "horarios": [
+        "13:00",
+        "15:10",
+        "17:25",
+        "19:35"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010254",
+      "sala": "Sala 1",
+      "horarios": [
+        "13:15",
+        "15:30",
+        "17:40",
+        "19:50"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00009482",
+      "sala": "Sala 3",
+      "horarios": [
+        "14:10",
+        "18:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010401",
       "sala": "Sala 4",
       "horarios": [
-        "13:20"
+        "14:00",
+        "16:30",
+        "19:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00007014",
+      "sala": null,
+      "horarios": [
+        "13:00",
+        "16:00",
+        "18:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010416",
+      "sala": "Sala 7",
+      "horarios": [
+        "14:30",
+        "17:00",
+        "19:30"
       ]
     },
     {
       "sede": "002",
-      "fecha": "2026-12-30",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00009858",
+      "sala": "Sala 4",
+      "horarios": [
+        "14:40",
+        "17:20",
+        "19:40"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010402",
+      "sala": "Sala 6",
+      "horarios": [
+        "15:10",
+        "17:50",
+        "20:40"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010396",
+      "sala": "Sala 9",
+      "horarios": [
+        "14:10",
+        "16:10",
+        "18:10",
+        "20:10"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010409",
+      "sala": "Sala 1",
+      "horarios": [
+        "14:00",
+        "17:00",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010410",
+      "sala": "Sala 11",
+      "horarios": [
+        "15:00",
+        "18:40"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010394",
+      "sala": "Sala 11",
+      "horarios": [
+        "13:20",
+        "16:40",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010398",
+      "sala": "Sala 7",
+      "horarios": [
+        "14:20",
+        "16:40",
+        "19:00"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2027-01-06",
       "pelicula": "HO00008662",
       "sala": "Sala 8",
       "horarios": [
         "13:40",
-        "15:50",
+        "16:00",
         "18:20",
         "20:30"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00009309",
+      "sala": "Sala 3",
+      "horarios": [
+        "12:50",
+        "14:50",
+        "17:10",
+        "19:10"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010254",
+      "sala": "Sala 10",
+      "horarios": [
+        "13:10",
+        "15:20",
+        "17:40",
+        "19:50"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00009482",
+      "sala": "Sala 5",
+      "horarios": [
+        "13:30",
+        "15:40",
+        "17:30",
+        "19:30"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010401",
+      "sala": "Sala 2",
+      "horarios": [
+        "13:50",
+        "16:10",
+        "18:30",
+        "20:50"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2027-01-06",
+      "pelicula": "HO00010416",
+      "sala": "Sala 12",
+      "horarios": [
+        "13:00",
+        "15:30",
+        "18:00",
+        "20:20"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010393",
+      "sala": "Sala 6",
+      "horarios": [
+        "14:00",
+        "18:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010267",
+      "sala": "Sala 9",
+      "horarios": [
+        "18:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010175",
+      "sala": "Sala 8",
+      "horarios": [
+        "20:45"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010402",
+      "sala": "Sala 7",
+      "horarios": [
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00009528",
+      "sala": "Sala 5",
+      "horarios": [
+        "14:15",
+        "18:45"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010400",
+      "sala": "Sala 4",
+      "horarios": [
+        "18:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010409",
+      "sala": "Sala 1",
+      "horarios": [
+        "14:00",
+        "17:00",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010410",
+      "sala": "Sala 9",
+      "horarios": [
+        "14:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010394",
+      "sala": "Sala 9",
+      "horarios": [
+        "16:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010305",
+      "sala": "Sala 7",
+      "horarios": [
+        "16:15"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010398",
+      "sala": "Sala 7",
+      "horarios": [
+        "18:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010399",
+      "sala": "Sala 10",
+      "horarios": [
+        "16:00",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00008662",
+      "sala": "Sala 4",
+      "horarios": [
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010254",
+      "sala": "Sala 3",
+      "horarios": [
+        "16:30",
+        "18:45",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010255",
+      "sala": "Sala 9",
+      "horarios": [
+        "20:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010271",
+      "sala": "Sala 10",
+      "horarios": [
+        "18:15"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010270",
+      "sala": "Sala 8",
+      "horarios": [
+        "15:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00009482",
+      "sala": "Sala 3",
+      "horarios": [
+        "14:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010363",
+      "sala": "Sala 10",
+      "horarios": [
+        "14:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010151",
+      "sala": "Sala 2",
+      "horarios": [
+        "18:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00009857",
+      "sala": "Sala 8",
+      "horarios": [
+        "17:00",
+        "19:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010241",
+      "sala": "Sala 6",
+      "horarios": [
+        "16:00",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00009789",
+      "sala": "Sala 5",
+      "horarios": [
+        "16:30",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010213",
+      "sala": "Sala 4",
+      "horarios": [
+        "15:30"
+      ]
+    },
+    {
+      "sede": "003",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010416",
+      "sala": "Sala 2",
+      "horarios": [
+        "15:30",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010396",
+      "sala": "Sala 3",
+      "horarios": [
+        "16:00",
+        "19:45"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010409",
+      "sala": "Sala 8",
+      "horarios": [
+        "13:00",
+        "16:00",
+        "19:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010410",
+      "sala": "Sala 6",
+      "horarios": [
+        "13:30",
+        "15:05"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010394",
+      "sala": "Sala 6",
+      "horarios": [
+        "16:40",
+        "18:15",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00008732",
+      "sala": "Sala 5",
+      "horarios": [
+        "13:20",
+        "15:20",
+        "17:15",
+        "19:15"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010399",
+      "sala": "Sala 2",
+      "horarios": [
+        "13:00",
+        "15:10",
+        "17:25",
+        "19:35"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010254",
+      "sala": "Sala 1",
+      "horarios": [
+        "13:15",
+        "15:30",
+        "17:40",
+        "19:50"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00009482",
+      "sala": "Sala 3",
+      "horarios": [
+        "14:10",
+        "18:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010401",
+      "sala": "Sala 4",
+      "horarios": [
+        "14:00",
+        "16:30",
+        "19:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00007014",
+      "sala": null,
+      "horarios": [
+        "13:00",
+        "16:00",
+        "18:00"
+      ]
+    },
+    {
+      "sede": "001",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010416",
+      "sala": "Sala 7",
+      "horarios": [
+        "14:30",
+        "17:00",
+        "19:30"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00009858",
+      "sala": "Sala 4",
+      "horarios": [
+        "14:40",
+        "17:20",
+        "19:40"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010402",
+      "sala": "Sala 6",
+      "horarios": [
+        "15:10",
+        "17:50",
+        "20:40"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010396",
+      "sala": "Sala 9",
+      "horarios": [
+        "14:10",
+        "16:10",
+        "18:10",
+        "20:10"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010409",
+      "sala": "Sala 1",
+      "horarios": [
+        "14:00",
+        "17:00",
+        "20:00"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010410",
+      "sala": "Sala 11",
+      "horarios": [
+        "15:00",
+        "18:40"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010394",
+      "sala": "Sala 11",
+      "horarios": [
+        "13:20",
+        "16:40",
+        "21:00"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010398",
+      "sala": "Sala 7",
+      "horarios": [
+        "14:20",
+        "16:40",
+        "19:00"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00008662",
+      "sala": "Sala 8",
+      "horarios": [
+        "13:40",
+        "16:00",
+        "18:20",
+        "20:30"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00009309",
+      "sala": "Sala 3",
+      "horarios": [
+        "12:50",
+        "14:50",
+        "17:10",
+        "19:10"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010254",
+      "sala": "Sala 10",
+      "horarios": [
+        "13:10",
+        "15:20",
+        "17:40",
+        "19:50"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00009482",
+      "sala": "Sala 5",
+      "horarios": [
+        "13:30",
+        "15:40",
+        "17:30",
+        "19:30"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010401",
+      "sala": "Sala 2",
+      "horarios": [
+        "13:50",
+        "16:10",
+        "18:30",
+        "20:50"
+      ]
+    },
+    {
+      "sede": "002",
+      "fecha": "2027-01-07",
+      "pelicula": "HO00010416",
+      "sala": "Sala 12",
+      "horarios": [
+        "13:00",
+        "15:30",
+        "18:00",
+        "20:20"
       ]
     }
   ]
